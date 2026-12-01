@@ -1,0 +1,1115 @@
+.analysis-create-workflow {
+  position: relative;
+  display: flex;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  min-height: 0;
+  align-self: stretch;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--g-color-base-background);
+  color: var(--g-color-text-primary);
+}
+
+.analysis-create-workflow__top-strip {
+  display: flex;
+  min-height: 44px;
+  flex: 0 0 auto;
+  align-items: center;
+  padding: 0 28px;
+  border-bottom: 1px solid var(--g-color-line-generic);
+  background: var(--g-color-base-background);
+  box-sizing: border-box;
+}
+
+.analysis-create-workflow__breadcrumbs {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 7px;
+  color: var(--g-color-text-secondary);
+  font-size: 13px;
+  line-height: 18px;
+  white-space: nowrap;
+}
+
+.analysis-create-workflow__breadcrumbs strong {
+  color: var(--g-color-text-primary);
+  font-weight: 500;
+}
+
+.analysis-create-workflow__editor-header {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  width: 100%;
+  min-height: 56px;
+  flex: 0 0 56px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 0 28px;
+  border-bottom: 1px solid var(--g-color-line-generic);
+  background: var(--g-color-base-background);
+  box-shadow: none;
+  box-sizing: border-box;
+}
+
+.analysis-create-workflow__header-rail {
+  display: none;
+}
+
+.analysis-create-workflow__context-nav {
+  min-width: 0;
+  flex: 1 1 auto;
+  overflow: hidden;
+}
+
+.analysis-create-workflow__context-list {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  white-space: nowrap;
+}
+
+.analysis-create-workflow__context-item {
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+}
+
+.analysis-create-workflow__context-primary,
+.analysis-create-workflow__context-current {
+  display: block;
+  min-width: 0;
+  max-width: 260px;
+  overflow: hidden;
+  color: var(--g-color-text-primary);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.analysis-create-workflow__context-primary {
+  font-weight: 500;
+}
+
+.analysis-create-workflow__context-current {
+  font-weight: 400;
+}
+
+.analysis-create-workflow__context-separator {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  margin-inline: 10px;
+  color: var(--g-color-text-secondary);
+  font-size: 13px;
+  line-height: 18px;
+}
+
+.analysis-create-workflow__title-group {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.analysis-create-workflow__title-line {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 14px;
+}
+
+.analysis-create-workflow__title {
+  margin: 0;
+  color: var(--g-color-text-primary);
+  font-weight: 600;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.analysis-create-workflow__subtitle {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  max-width: min(620px, 54vw);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.analysis-create-workflow__editor-actions,
+.analysis-create-workflow__button-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.analysis-create-workflow__editor-actions {
+  flex: 0 0 auto;
+}
+
+.analysis-create-workflow__launch-pending {
+  --g-button-text-color-disabled: var(--sova-color-brand-primary);
+  --g-button-background-color-disabled: color-mix(
+    in srgb,
+    var(--sova-color-brand-primary) 11%,
+    transparent
+  );
+
+  color: var(--sova-color-brand-primary) !important;
+  opacity: 1 !important;
+}
+
+.analysis-create-workflow__launch-pending .g-loader {
+  --g-color-base-brand: var(--sova-color-brand-quiet);
+  color: var(--sova-color-brand-quiet);
+}
+
+.analysis-create-workflow__problem-button {
+  --g-button-border-color: color-mix(
+    in srgb,
+    var(--sova-color-status-danger) 48%,
+    var(--g-color-line-generic)
+  );
+  --g-button-border-color-hover: var(--sova-color-status-danger);
+  --g-button-background-color: var(--sova-color-status-danger-soft);
+  --g-button-background-color-hover: var(--sova-color-status-danger-hover-soft);
+  --g-button-text-color: var(--sova-color-status-danger-strong);
+  --g-button-text-color-hover: var(--sova-color-status-danger-strong);
+
+  border-radius: 12px !important;
+  color: var(--sova-color-status-danger-strong) !important;
+}
+
+.analysis-create-workflow__problem-popup {
+  z-index: 1200;
+}
+
+.analysis-create-workflow__problem-menu {
+  display: flex;
+  width: min(440px, calc(100vw - 40px));
+  max-height: min(560px, calc(100vh - 120px));
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--g-color-line-generic);
+  border-radius: 14px;
+  background: var(--g-color-base-background);
+  box-shadow: 0 18px 46px color-mix(in srgb, rgb(0, 0, 0) 18%, transparent);
+}
+
+.analysis-create-workflow__problem-menu-header {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px 18px 14px;
+  border-bottom: 1px solid var(--g-color-line-generic);
+}
+
+.analysis-create-workflow__problem-list {
+  display: flex;
+  min-height: 0;
+  flex-direction: column;
+  overflow-y: auto;
+  padding: 0 18px;
+}
+
+.analysis-create-workflow__problem-item {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 7px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--g-color-line-generic);
+  background: transparent;
+}
+
+.analysis-create-workflow__problem-item:last-child {
+  border-bottom: 0;
+}
+
+.analysis-create-workflow__problem-item-header {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: 10px minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.analysis-create-workflow__problem-item-header--with-action {
+  align-items: center;
+}
+
+.analysis-create-workflow__problem-severity-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--sova-color-status-warning);
+}
+
+.analysis-create-workflow__problem-item--critical
+  .analysis-create-workflow__problem-severity-dot {
+  background: var(--sova-color-status-danger);
+}
+
+.analysis-create-workflow__problem-title,
+.analysis-create-workflow__problem-message,
+.analysis-create-workflow__problem-source {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.analysis-create-workflow__problem-source {
+  white-space: nowrap;
+}
+
+.analysis-create-workflow__problem-refresh {
+  border-radius: 10px !important;
+}
+
+.analysis-create-workflow__problem-meta {
+  display: flex;
+  min-width: 0;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  color: var(--g-color-text-secondary);
+  font-size: 11px;
+  line-height: 16px;
+}
+
+.analysis-create-workflow__problem-meta span {
+  display: inline-flex;
+  max-width: 100%;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.analysis-create-workflow__editor-actions button {
+  border-radius: 12px !important;
+}
+
+.analysis-create-workflow__canvas-shell {
+  position: relative;
+  width: 100%;
+  min-height: 0;
+  flex: 1 1 auto;
+  overflow: hidden;
+  overscroll-behavior: contain;
+  touch-action: none;
+  background-color: transparent;
+}
+
+.analysis-create-workflow__canvas-shell--runtime {
+  display: grid;
+  min-height: 0;
+  grid-template-columns: minmax(0, 1fr) 392px;
+  grid-template-rows: minmax(0, 1fr);
+}
+
+.analysis-create-workflow__canvas-viewport {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  overflow: auto;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.analysis-create-workflow__canvas-shell--runtime .analysis-create-workflow__canvas-viewport {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.analysis-create-workflow__canvas-plane {
+  position: relative;
+  background-color: transparent;
+}
+
+.analysis-create-workflow__graph {
+  position: relative;
+  transform-origin: 0 0;
+  background-image: radial-gradient(
+    color-mix(in srgb, var(--g-color-text-secondary) 26%, transparent) 1px,
+    transparent 1px
+  );
+  background-position: 0 0;
+  background-size: 18px 18px;
+}
+
+.analysis-create-workflow__edges {
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.analysis-create-workflow__edge {
+  fill: none;
+  stroke: color-mix(in srgb, var(--g-color-text-secondary) 28%, transparent);
+  stroke-linecap: round;
+  stroke-width: 1.5;
+}
+
+.analysis-create-workflow__node {
+  position: absolute;
+  display: grid;
+  width: 236px;
+  min-height: 86px;
+  grid-template-columns: 28px minmax(0, 1fr);
+  align-items: start;
+  gap: 11px;
+  padding: 14px 38px 14px 14px;
+  border: 1px solid var(--g-color-line-generic);
+  border-radius: 8px;
+  background: var(--g-color-base-background);
+  box-shadow: none;
+  box-sizing: border-box;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+
+.analysis-create-workflow__node--dragging {
+  z-index: 4;
+  cursor: grabbing;
+  box-shadow: none;
+}
+
+.analysis-create-workflow__node--runtime-focused {
+  z-index: 3;
+  border-color: var(--sova-color-brand-primary);
+  box-shadow: none;
+}
+
+.analysis-create-workflow__node--blue {
+  border-color: color-mix(in srgb, var(--sova-color-brand-primary) 50%, var(--g-color-line-generic));
+}
+
+.analysis-create-workflow__node--green {
+  border-color: color-mix(in srgb, var(--g-color-base-positive-heavy) 42%, var(--g-color-line-generic));
+}
+
+.analysis-create-workflow__node--amber {
+  border-color: color-mix(in srgb, var(--g-color-base-warning-heavy) 42%, var(--g-color-line-generic));
+}
+
+.analysis-create-workflow__node--violet {
+  border-color: color-mix(in srgb, rgb(126, 96, 255) 42%, var(--g-color-line-generic));
+}
+
+.analysis-create-workflow__node-kind {
+  display: flex;
+  width: 24px;
+  height: 24px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: var(--g-color-base-generic);
+  color: var(--g-color-text-secondary);
+  box-shadow: inset 0 0 0 1px var(--g-color-line-generic);
+}
+
+.analysis-create-workflow__node-kind img {
+  display: block;
+  width: 17px;
+  height: 17px;
+  object-fit: contain;
+}
+
+.analysis-create-workflow__node-kind--start {
+  background: var(--sova-color-brand-primary-soft);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--sova-color-brand-primary) 58%, transparent);
+}
+
+.analysis-create-workflow__node-kind--tracker {
+  background: color-mix(in srgb, var(--sova-color-brand-primary) 10%, var(--g-color-base-background));
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--sova-color-brand-primary) 54%, transparent);
+}
+
+.analysis-create-workflow__node-kind--context,
+.analysis-create-workflow__node-kind--ready {
+  background: var(--g-color-base-positive-light);
+  color: var(--g-color-text-positive);
+  box-shadow: inset 0 0 0 1px var(--g-color-base-positive-heavy);
+}
+
+.analysis-create-workflow__node-kind--comment {
+  background: color-mix(in srgb, var(--g-color-base-positive-light) 78%, var(--g-color-base-background));
+  color: var(--g-color-text-positive);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--g-color-base-positive-heavy) 68%, transparent);
+}
+
+.analysis-create-workflow__node-kind--attachment {
+  background: color-mix(in srgb, rgb(126, 96, 255) 14%, var(--g-color-base-background));
+  color: rgb(126, 96, 255);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, rgb(126, 96, 255) 50%, transparent);
+}
+
+.analysis-create-workflow__node-kind--image {
+  background: color-mix(in srgb, var(--sova-color-brand-primary) 14%, var(--g-color-base-background));
+  color: var(--sova-color-brand-primary);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--sova-color-brand-primary) 52%, transparent);
+}
+
+.analysis-create-workflow__node-kind--history {
+  background: color-mix(in srgb, var(--g-color-base-warning-light) 74%, var(--g-color-base-background));
+  color: var(--g-color-text-warning);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--g-color-base-warning-heavy) 62%, transparent);
+}
+
+.analysis-create-workflow__node-kind--browser,
+.analysis-create-workflow__node-kind--publication {
+  background: color-mix(in srgb, rgb(126, 96, 255) 18%, var(--g-color-base-background));
+  color: rgb(126, 96, 255);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, rgb(126, 96, 255) 54%, transparent);
+}
+
+.analysis-create-workflow__node-kind--agent {
+  background: var(--g-color-base-warning-light);
+  color: var(--g-color-text-warning);
+  box-shadow: inset 0 0 0 1px var(--g-color-base-warning-heavy);
+}
+
+.analysis-create-workflow__node-copy {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.analysis-create-workflow__node-title {
+  color: var(--g-color-text-primary);
+  font-weight: 600;
+  line-height: 18px;
+}
+
+.analysis-create-workflow__node-subtitle {
+  display: -webkit-box;
+  overflow: hidden;
+  line-height: 17px;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.analysis-create-workflow__node-help {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 5;
+  display: inline-flex;
+  width: 20px;
+  height: 20px;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 1px solid var(--g-color-line-generic);
+  border-radius: 999px;
+  background: var(--g-color-base-background);
+  color: var(--g-color-text-secondary);
+  cursor: help;
+  font: inherit;
+  font-size: 12px;
+  line-height: 1;
+}
+
+.analysis-create-workflow__node-help:hover,
+.analysis-create-workflow__node-help:focus-visible {
+  border-color: color-mix(in srgb, var(--sova-color-brand-primary) 54%, var(--g-color-line-generic));
+  color: var(--sova-color-brand-primary);
+}
+
+.analysis-create-workflow__node-tooltip {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 8;
+  display: none;
+  width: max-content;
+  max-width: 320px;
+  padding: 10px 12px;
+  border: 1px solid var(--g-color-line-generic);
+  border-radius: 8px;
+  background: var(--g-color-base-background);
+  box-shadow: var(--sova-shadow-panel-balanced);
+  color: var(--g-color-text-primary);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  pointer-events: none;
+  text-align: left;
+  white-space: pre-wrap;
+}
+
+.analysis-create-workflow__node-help:hover .analysis-create-workflow__node-tooltip,
+.analysis-create-workflow__node-help:focus-visible .analysis-create-workflow__node-tooltip {
+  display: block;
+}
+
+.analysis-create-workflow__hint-card {
+  position: absolute;
+  bottom: 22px;
+  left: 22px;
+  z-index: 2;
+  display: flex;
+  width: min(420px, calc(100vw - 72px));
+  flex-direction: column;
+  gap: 18px;
+  padding: 22px 24px;
+  border: 1px solid var(--g-color-line-generic);
+  border-radius: 8px;
+  background: var(--g-color-base-background);
+  box-shadow: none;
+  box-sizing: border-box;
+}
+
+.analysis-create-workflow__hint-item {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: 40px minmax(0, 1fr);
+  align-items: center;
+  gap: 14px;
+}
+
+.analysis-create-workflow__hint-icon {
+  display: flex;
+  width: 40px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--g-color-line-generic);
+  border-radius: 8px;
+  background: var(--g-color-base-background);
+  color: var(--sova-color-brand-primary);
+  box-shadow: none;
+}
+
+.analysis-create-workflow__zoom {
+  position: absolute;
+  right: 22px;
+  bottom: 22px;
+  z-index: 3;
+  display: grid;
+  height: 38px;
+  grid-template-columns: 38px 58px 38px;
+  overflow: hidden;
+  border: 1px solid var(--g-color-line-generic);
+  border-radius: 8px;
+  background: var(--g-color-base-background);
+  box-shadow: none;
+}
+
+.analysis-create-workflow__canvas-shell--runtime .analysis-create-workflow__zoom {
+  right: 414px;
+}
+
+.analysis-create-workflow__runtime-sidebar {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  flex-direction: column;
+  grid-column: 2;
+  grid-row: 1;
+  overflow: hidden;
+  border-left: 1px solid var(--g-color-line-generic);
+  background: color-mix(in srgb, var(--g-color-base-background) 98%, transparent);
+  box-shadow: none;
+  box-sizing: border-box;
+}
+
+.analysis-create-workflow__runtime-header {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  gap: 5px;
+  padding: 20px 20px 16px;
+  border-bottom: 1px solid var(--g-color-line-generic);
+  box-sizing: border-box;
+}
+
+.analysis-create-workflow__runtime-header h2 {
+  margin: 0;
+  letter-spacing: 0;
+}
+
+.analysis-create-workflow__runtime-events {
+  display: flex;
+  min-height: 0;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 8px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 10px 12px 14px;
+}
+
+.analysis-create-workflow__runtime-event {
+  display: flex;
+  min-width: 0;
+  max-width: 100%;
+  flex: 0 0 auto;
+  flex-direction: column;
+  gap: 8px;
+  overflow: visible;
+  padding: 10px 0 12px;
+  border-bottom: 1px solid color-mix(in srgb, var(--g-color-line-generic) 58%, transparent);
+  background: transparent;
+  box-sizing: border-box;
+}
+
+.analysis-create-workflow__runtime-event:last-child {
+  border-bottom: 0;
+}
+
+.analysis-create-workflow__runtime-event:hover {
+  background: transparent;
+}
+
+.analysis-create-workflow__runtime-event-meta {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-left: 34px;
+  opacity: 0.68;
+}
+
+.analysis-create-workflow__runtime-event-meta .analysis-progress-listing__vlm-help {
+  margin-top: -2px;
+}
+
+.analysis-create-workflow__runtime-action-pipeline {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+}
+
+.analysis-create-workflow__runtime-action {
+  position: relative;
+  display: grid;
+  min-width: 0;
+  min-height: 0;
+  grid-template-columns: 24px minmax(0, 1fr);
+  align-items: start;
+  column-gap: 10px;
+  padding-bottom: 12px;
+  box-sizing: border-box;
+  opacity: 1;
+  transform: translateY(0);
+  animation: analysis-create-runtime-action-appear 180ms ease both;
+  animation-delay: calc(var(--analysis-create-runtime-action-index, 0) * 70ms);
+}
+
+.analysis-create-workflow__runtime-action:last-child {
+  padding-bottom: 0;
+}
+
+.analysis-create-workflow__runtime-action:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  top: 26px;
+  bottom: 4px;
+  left: 11px;
+  border-left: 1px dashed color-mix(
+    in srgb,
+    var(--g-color-line-generic) 58%,
+    var(--g-color-text-secondary)
+  );
+}
+
+.analysis-create-workflow__runtime-action-marker {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--g-color-line-generic);
+  border-radius: 999px;
+  background: var(--g-color-base-background);
+  color: var(--g-color-text-hint);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 20px;
+  box-shadow: 0 0 0 2px var(--g-color-base-background);
+  box-sizing: border-box;
+}
+
+.analysis-create-workflow__runtime-action--running
+  .analysis-create-workflow__runtime-action-marker {
+  border-color: var(--sova-color-status-info);
+  background: var(--sova-color-status-info-soft);
+}
+
+.analysis-create-workflow__runtime-action--completed
+  .analysis-create-workflow__runtime-action-marker {
+  border-color: var(--sova-color-status-success);
+  background: var(--sova-color-status-success-soft);
+  color: var(--sova-color-status-success-text);
+}
+
+.analysis-create-workflow__runtime-action--warning
+  .analysis-create-workflow__runtime-action-marker {
+  border-color: var(--sova-color-status-warning);
+  background: var(--sova-color-status-warning-soft);
+  color: var(--sova-color-status-warning-text);
+}
+
+.analysis-create-workflow__runtime-action--failed
+  .analysis-create-workflow__runtime-action-marker,
+.analysis-create-workflow__runtime-action--cancelled
+  .analysis-create-workflow__runtime-action-marker {
+  border-color: var(--sova-color-status-danger);
+  background: var(--sova-color-status-danger-soft);
+  color: var(--sova-color-status-danger-strong);
+}
+
+.analysis-create-workflow__runtime-action-loader {
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--sova-color-status-info-soft-strong);
+  border-top-color: var(--sova-color-status-info);
+  border-radius: 999px;
+  box-sizing: border-box;
+  animation: analysis-create-runtime-action-loader-spin 760ms linear infinite;
+}
+
+.analysis-create-workflow__runtime-action-copy {
+  display: flex;
+  min-width: 0;
+  max-width: 100%;
+  flex-direction: column;
+  gap: 3px;
+  padding-right: 0;
+}
+
+.analysis-create-workflow__runtime-action-title {
+  display: block;
+  min-width: 0;
+  max-width: 100%;
+  color: var(--g-color-text-primary);
+  font-weight: 500;
+  line-height: 20px;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  white-space: normal;
+}
+
+.analysis-create-workflow__runtime-action-detail {
+  display: block;
+  min-width: 0;
+  max-width: 100%;
+  line-height: 18px;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  white-space: normal;
+}
+
+@keyframes analysis-create-runtime-action-loader-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes analysis-create-runtime-action-appear {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.analysis-create-workflow__runtime-empty {
+  display: flex;
+  min-height: 220px;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 12px;
+  padding: 24px;
+  text-align: center;
+}
+
+.analysis-create-workflow__zoom button,
+.analysis-create-workflow__zoom span {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: transparent;
+  color: var(--g-color-text-primary);
+  font: inherit;
+  font-size: 13px;
+  line-height: 18px;
+}
+
+.analysis-create-workflow__zoom button {
+  cursor: pointer;
+}
+
+.analysis-create-workflow__zoom button:hover {
+  background: var(--g-color-base-simple-hover);
+}
+
+.analysis-create-workflow__preparing {
+  position: absolute;
+  inset: 0;
+  z-index: 8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 14px;
+  background: color-mix(in srgb, var(--g-color-base-background) 96%, transparent);
+  color: var(--g-color-text-primary);
+}
+
+.analysis-create-workflow__preparing-logo {
+  width: 96px;
+  height: 96px;
+  object-fit: contain;
+}
+
+.analysis-create-workflow__preparing-loader {
+  --g-color-base-brand: var(--sova-color-brand-quiet);
+}
+
+.analysis-create-workflow__draft-error {
+  position: absolute;
+  top: 70px;
+  left: 22px;
+  z-index: 9;
+  max-width: 360px;
+  padding: 10px 12px;
+  border: 1px solid var(--g-color-line-danger);
+  border-radius: 8px;
+  background: var(--g-color-base-danger-light);
+  color: var(--g-color-text-danger);
+  font-size: 13px;
+  line-height: 18px;
+}
+
+.analysis-create-workflow__drawer {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 7;
+  display: flex;
+  width: min(480px, calc(100vw - 24px));
+  min-width: 0;
+  flex-direction: column;
+  border-left: 1px solid var(--g-color-line-generic);
+  background: var(--g-color-base-background);
+  box-shadow: none;
+  transform: translateX(102%);
+  transition: transform 220ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.analysis-create-workflow__drawer--open {
+  transform: translateX(0);
+}
+
+.analysis-create-workflow__drawer-header {
+  display: flex;
+  min-height: 68px;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 0 22px;
+  border-bottom: 1px solid var(--g-color-line-generic);
+  box-sizing: border-box;
+}
+
+.analysis-create-workflow__drawer-header h2 {
+  margin: 0;
+  letter-spacing: 0;
+}
+
+.analysis-create-workflow__drawer-content {
+  min-height: 0;
+  flex: 1 1 auto;
+  overflow-y: auto;
+}
+
+.analysis-create-workflow__drawer-stack {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 22px;
+  padding: 22px;
+  box-sizing: border-box;
+}
+
+.analysis-create-workflow__drawer-section {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.analysis-create-workflow__drawer-label {
+  color: var(--g-color-text-primary);
+  font-weight: 600;
+}
+
+.analysis-create-workflow__drawer-footer {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 4px;
+}
+
+.analysis-create-workflow__brand-button {
+  border-radius: 12px !important;
+  border-color: var(--sova-color-brand-primary) !important;
+  background: var(--sova-color-brand-primary) !important;
+  color: rgb(255, 255, 255) !important;
+}
+
+.analysis-create-workflow__brand-button:hover,
+.analysis-create-workflow__brand-button:focus-visible {
+  border-color: var(--sova-color-brand-primary-hover, var(--sova-color-brand-primary)) !important;
+  background: var(--sova-color-brand-primary-hover, var(--sova-color-brand-primary)) !important;
+  color: rgb(255, 255, 255) !important;
+}
+
+.analysis-create-workflow__template-shell .analysis-create-form__workflow-step {
+  display: block;
+}
+
+.analysis-create-workflow__template-shell .analysis-create-form__step-rail,
+.analysis-create-workflow__template-shell .analysis-create-form__step-heading {
+  display: none;
+}
+
+.analysis-create-workflow__template-shell .analysis-create-form__step-content {
+  gap: 0;
+}
+
+.analysis-create-workflow__signature {
+  position: absolute;
+  right: 28px;
+  bottom: 8px;
+  z-index: 4;
+  pointer-events: none;
+}
+
+.analysis-create-workflow .analysis-create-form__drawer-panel {
+  height: auto;
+  min-height: auto;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.analysis-create-workflow .analysis-create-form__drawer-panel-header {
+  display: none;
+}
+
+.analysis-create-workflow .analysis-create-form__drawer-panel-content {
+  overflow: visible;
+  padding: 0;
+}
+
+.analysis-create-workflow .analysis-create-form__documentation-block {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.analysis-create-workflow__template-shell .analysis-create-form__template-card {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+@media (max-width: 860px) {
+  .analysis-create-workflow__editor-header {
+    min-height: 112px;
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    padding: 14px 18px;
+  }
+
+  .analysis-create-workflow__editor-actions {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .analysis-create-workflow__canvas-viewport {
+    padding-right: 24px;
+    padding-left: 24px;
+  }
+
+  .analysis-create-workflow__hint-card {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .analysis-create-workflow__canvas-plane,
+  .analysis-create-workflow__drawer {
+    transition: none;
+  }
+}
+
+.analysis-create-workflow__runtime-action-markdown {
+  color: var(--g-color-text-secondary);
+  font-size: 12px;
+  line-height: 18px;
+  gap: 4px;
+}
+
+.analysis-create-workflow__runtime-action-markdown .analysis-progress-listing__vlm-heading {
+  color: color-mix(
+    in srgb,
+    var(--g-color-text-primary) 18%,
+    var(--g-color-text-secondary)
+  );
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 17px;
+  letter-spacing: 0;
+}
+
+.analysis-create-workflow__runtime-action-markdown .analysis-progress-listing__vlm-paragraph,
+.analysis-create-workflow__runtime-action-markdown .analysis-progress-listing__vlm-list li,
+.analysis-create-workflow__runtime-action-markdown .analysis-progress-listing__vlm-blockquote {
+  color: var(--g-color-text-secondary);
+  font-weight: 400;
+  overflow-wrap: anywhere;
+}
+
+.analysis-create-workflow__runtime-action-markdown .analysis-progress-listing__vlm-codeblock,
+.analysis-create-workflow__runtime-action-markdown .analysis-progress-listing__vlm-table-scroll {
+  max-width: 100%;
+}
+
+.analysis-create-workflow__runtime-vlm-image {
+  width: 100%;
+  max-width: 100%;
+  margin-top: 2px;
+  padding-left: 34px;
+}
+
+.analysis-create-workflow__runtime-vlm-image .analysis-progress-listing__vlm-image {
+  max-height: 210px;
+}

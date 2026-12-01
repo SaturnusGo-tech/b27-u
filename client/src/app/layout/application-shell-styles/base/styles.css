@@ -1,0 +1,374 @@
+   .sova-shell {
+    min-height: 100vh;
+    background: var(--g-color-base-background);
+    color: var(--g-color-text-primary);
+  }
+  
+  .sova-shell__aside {
+    --gn-aside-header-background-color: var(--g-color-base-background);
+    --gn-aside-header-expanded-background-color: var(--g-color-base-background);
+    --gn-aside-header-collapsed-background-color: var(--g-color-base-background);
+  
+    --gn-aside-header-decoration-expanded-background-color: var(--sova-color-interaction-selected);
+    --gn-aside-header-decoration-collapsed-background-color: var(--sova-color-brand-primary-soft);
+  
+    --gn-aside-header-divider-vertical-color: var(--g-color-line-generic);
+    --gn-aside-header-divider-horizontal-color: var(--g-color-line-generic);
+  
+    --gn-aside-item-current-icon-color: var(--g-color-text-primary);
+    --gn-aside-header-item-current-icon-color: var(--g-color-text-primary);
+  
+    --gn-aside-header-item-background-color-hover: var(--sova-color-interaction-hover);
+    --gn-aside-header-item-current-background-color: var(--sova-color-interaction-selected);
+    --gn-aside-header-item-current-background-color-hover: var(--sova-color-interaction-selected-hover);
+    --gn-aside-header-item-current-text-color: var(--g-color-text-primary);
+  
+    --gn-aside-top-item-icon-color: var(--g-color-text-primary);
+    --gn-aside-top-item-current-icon-color: var(--g-color-text-primary);
+    --gn-aside-top-item-background-color-hover: var(--sova-color-interaction-hover);
+    --gn-aside-top-item-current-background-color: var(--sova-color-interaction-selected);
+    --gn-aside-top-item-current-background-color-hover: var(--sova-color-interaction-selected-hover);
+    --gn-aside-top-item-current-text-color: var(--g-color-text-primary);
+  
+    --gn-aside-main-group-item-background-color-hover: var(--sova-color-interaction-hover);
+    --gn-aside-main-group-item-current-background-color: var(--sova-color-interaction-selected-hover);
+    --gn-aside-main-group-item-current-background-color-hover: var(--sova-color-interaction-selected-hover);
+  
+    --gn-aside-bottom-item-icon-color: var(--g-color-text-primary);
+    --gn-aside-bottom-item-current-icon-color: var(--g-color-text-primary);
+    --gn-aside-bottom-item-background-color-hover: var(--sova-color-interaction-hover);
+    --gn-aside-bottom-item-current-background-color: var(--sova-color-interaction-selected);
+    --gn-aside-bottom-item-current-background-color-hover: var(--sova-color-interaction-selected-hover);
+    --gn-aside-bottom-item-current-text-color: var(--g-color-text-primary);
+  
+    --gn-aside-header-item-collapsed-radius: 10px;
+    --gn-aside-header-item-expanded-radius: 0;
+  }
+  
+  .sova-shell__aside--compact {
+    --gn-aside-header-item-current-background-color: transparent;
+    --gn-aside-header-item-current-background-color-hover: transparent;
+  
+    --gn-aside-main-group-item-current-background-color: transparent;
+    --gn-aside-main-group-item-current-background-color-hover: transparent;
+  }
+  
+  .sova-shell__brand-logo {
+    display: inline-flex;
+    flex-shrink: 0;
+  }
+  
+  .sova-shell__brand-logo img {
+    display: block;
+  }
+  
+  .sova-shell__navigation-item {
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 0;
+  }
+
+  .sova-shell__search-popup {
+    display: flex;
+    width: min(360px, calc(100vw - var(--gn-aside-header-size) - 32px));
+    max-height: min(520px, calc(100dvh - 48px));
+    flex-direction: column;
+    gap: 12px;
+    overflow: hidden;
+    padding: 14px;
+  }
+
+  .sova-shell__search-popup-list {
+    display: flex;
+    overflow: auto;
+    flex-direction: column;
+    gap: 2px;
+    padding-right: 2px;
+  }
+
+  .sova-shell__search-popup-item {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 2px;
+    padding: 10px;
+    border-radius: 6px;
+    color: var(--g-color-text-primary);
+    text-decoration: none;
+    transition:
+      background-color 140ms ease,
+      color 140ms ease;
+  }
+
+  .sova-shell__search-popup-item:hover,
+  .sova-shell__search-popup-item:focus-visible {
+    background: var(--sova-color-interaction-hover);
+    color: var(--g-color-text-primary);
+    text-decoration: none;
+  }
+
+  .sova-shell__search-popup-item:focus-visible {
+    outline: 2px solid var(--g-color-line-focus);
+    outline-offset: 2px;
+  }
+
+  .sova-shell__search-popup-item span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .sova-shell__search-popup-empty {
+    margin: 0;
+  }
+  
+  .sova-shell__navigation-item:not(.sova-shell__create-analysis-action) {
+    height: 32px;
+    min-height: 32px;
+    margin-block: 4px;
+    box-sizing: border-box;
+  }
+  
+  .sova-shell__analysis-settings-item {
+    width: 100%;
+    align-self: stretch;
+  }
+  
+  .sova-shell__analysis-history-item {
+    position: relative;
+  }
+  
+  .sova-shell__analysis-history-item--active::after {
+    position: absolute;
+    top: 7px;
+    right: 12px;
+    width: 7px;
+    height: 7px;
+    border-radius: 999px;
+    background: var(--sova-color-status-danger-strong);
+    box-shadow: 0 0 0 2px var(--g-color-base-background);
+    pointer-events: none;
+    content: "";
+  }
+  
+  .sova-shell__aside--compact
+    .sova-shell__analysis-history-item--active::after {
+    top: 6px;
+    right: 8px;
+  }
+  
+  .sova-shell__create-analysis-action {
+    --gn-aside-header-item-action-color: var(--sova-color-brand-primary);
+    --gn-aside-header-item-action-color-hover: var(--sova-color-brand-primary-hover);
+    --gn-aside-header-item-text-color: #ffffff;
+    --gn-aside-header-item-icon-color: #ffffff;
+  
+    margin-top: 18px;
+    color: #ffffff;
+    box-shadow: none !important;
+  }
+  
+  .sova-shell__create-analysis-action:hover,
+  .sova-shell__create-analysis-action:active {
+    box-shadow: none !important;
+  }
+  
+  .sova-shell__create-analysis-action:focus-visible {
+    outline: 2px solid var(--g-color-line-focus);
+    outline-offset: 2px;
+    box-shadow: none !important;
+  }
+  
+  .sova-shell__workspace {
+    min-width: 0;
+    min-height: 100vh;
+    background: var(--g-color-base-background);
+  }
+  
+  .sova-shell__topbar {
+    position: sticky;
+    top: 0;
+    z-index: 16;
+    display: flex;
+    min-height: 56px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 0 28px;
+    border-bottom: 1px solid var(--g-color-line-generic);
+    background: var(--g-color-base-background);
+  }
+  
+  .sova-shell__breadcrumbs {
+    min-width: 0;
+  }
+  
+  .sova-shell__breadcrumbs-list {
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    white-space: nowrap;
+  }
+  
+  .sova-shell__breadcrumbs-item {
+    display: inline-flex;
+    min-width: 0;
+    align-items: center;
+  }
+  
+  .sova-shell__breadcrumbs-link {
+    color: var(--g-color-text-primary);
+    text-decoration: none;
+    transition: color 140ms ease;
+  }
+  
+  .sova-shell__breadcrumbs-link:hover,
+  .sova-shell__breadcrumbs-link:focus-visible {
+    color: var(--sova-color-brand-primary);
+    text-decoration: none;
+  }
+  
+  .sova-shell__breadcrumbs-current {
+    color: var(--g-color-text-primary);
+  }
+
+  .sova-shell__breadcrumbs-inline-slot {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    margin-left: 8px;
+  }
+  
+  .sova-shell__breadcrumbs-separator {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    margin-inline: 10px;
+    color: var(--g-color-text-secondary);
+    font-size: 13px;
+    line-height: 18px;
+  }
+  
+  .sova-shell__topbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    white-space: nowrap;
+  }
+  
+  .sova-shell__analysis-submit-slot,
+  .sova-shell__analysis-session-progress-slot,
+  .sova-shell__analysis-session-overflow-slot,
+  .sova-shell__requirements-review-actions-slot,
+  .sova-shell__test-cases-actions-slot {
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    justify-content: flex-end;
+  }
+
+  .sova-shell__analysis-session-progress-slot:has(
+      .analysis-session-topbar-progress__actions--review
+    )
+    ~ .analysis-visual-trace {
+    display: none;
+  }
+  
+  .sova-shell__content {
+    width: min(1240px, calc(100vw - var(--gn-aside-header-size) - 56px));
+    margin: 0 auto;
+    padding: 30px 0 64px;
+  }
+  
+  .sova-shell__content--home {
+    width: calc(100vw - var(--gn-aside-header-size) - 24px);
+    padding: 12px 12px 20px;
+  }
+
+  .sova-shell__content--requirements-review {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .sova-shell__content--requirements-review .sova-shell__content-transition {
+    height: calc(100dvh - 56px);
+    min-height: 0;
+  }
+  
+  .sova-shell__content-transition {
+    min-width: 0;
+    animation: sova-shell-content-enter 240ms cubic-bezier(0.22, 1, 0.36, 1)
+      both;
+  }
+  
+  @keyframes sova-shell-content-enter {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+  
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @media (prefers-reduced-motion: reduce) {
+    .sova-shell__content-transition {
+      animation: none;
+    }
+  }
+  
+  @media (max-width: 1120px) {
+    .sova-shell__topbar {
+      align-items: flex-start;
+      flex-direction: column;
+      justify-content: center;
+      min-height: 74px;
+      padding: 12px 20px;
+    }
+  
+    .sova-shell__topbar-actions {
+      width: 100%;
+      justify-content: space-between;
+    }
+  
+    .sova-shell__analysis-session-progress-slot,
+    .sova-shell__analysis-session-overflow-slot,
+    .sova-shell__requirements-review-actions-slot,
+    .sova-shell__test-cases-actions-slot {
+      width: 100%;
+    }
+  
+    .sova-shell__content {
+      width: calc(100vw - var(--gn-aside-header-size) - 32px);
+      padding-top: 24px;
+    }
+  
+    .sova-shell__content--home {
+      width: calc(100vw - var(--gn-aside-header-size) - 24px);
+      padding-top: 12px;
+    }
+
+    .sova-shell__content--requirements-review {
+      width: 100%;
+      padding: 0;
+    }
+
+    .sova-shell__content--requirements-review .sova-shell__content-transition {
+      height: calc(100dvh - 74px);
+    }
+  }
+
+  @media (max-width: 720px) {
+    .sova-shell__search-popup {
+      width: calc(100vw - var(--gn-aside-header-size) - 24px);
+    }
+  }

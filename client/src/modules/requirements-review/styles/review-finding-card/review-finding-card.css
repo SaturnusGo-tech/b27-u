@@ -1,0 +1,125 @@
+.review-finding-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 10px;
+  padding: 18px 0;
+  border-top: 1px solid var(--g-color-line-generic);
+}
+
+.review-finding-card:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.review-finding-card:last-child {
+  padding-bottom: 0;
+}
+
+.review-finding-card__header {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.review-finding-card__severity {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  gap: 8px;
+  color: var(--g-color-text-secondary);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+}
+
+.review-finding-card__severity-dot {
+  width: 8px;
+  height: 8px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: var(--g-color-text-secondary);
+}
+
+.review-finding-card--critical .review-finding-card__severity-dot {
+  background: var(--sova-color-status-danger);
+}
+
+.review-finding-card--high .review-finding-card__severity-dot {
+  background: var(--sova-color-status-warning);
+}
+
+.review-finding-card--medium .review-finding-card__severity-dot {
+  background: var(--sova-color-status-info);
+}
+
+.review-finding-card--low .review-finding-card__severity-dot {
+  background: var(--sova-color-status-success);
+}
+
+.review-finding-card__severity-label {
+  color: var(--g-color-text-secondary);
+}
+
+.review-finding-card__title {
+  max-width: 68ch;
+  margin: 0;
+  color: var(--g-color-text-primary);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 22px;
+  letter-spacing: -0.01em;
+}
+
+.review-finding-card__description {
+  max-width: 70ch;
+  margin: 0;
+  color: var(--g-color-text-secondary);
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.review-finding-card__sources {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.review-finding-card__sources-label {
+  color: var(--g-color-text-secondary);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 18px;
+}
+
+
+.review-finding-card__decision-map {
+  display: grid;
+  gap: 8px;
+  max-width: 72ch;
+  margin: 2px 0 0;
+}
+
+.review-finding-card__decision {
+  display: grid;
+  gap: 3px;
+  padding-left: 10px;
+  border-left: 2px solid var(--g-color-line-generic);
+}
+
+.review-finding-card__decision-label {
+  color: var(--g-color-text-secondary);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.review-finding-card__decision-value {
+  margin: 0;
+  color: var(--g-color-text-primary);
+  font-size: 13px;
+  line-height: 20px;
+}

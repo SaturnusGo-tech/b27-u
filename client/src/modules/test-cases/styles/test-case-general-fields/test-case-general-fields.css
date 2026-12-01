@@ -1,0 +1,204 @@
+   .test-case-general-fields__editable-list {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+  }
+  
+  .test-case-general-fields__editable-row {
+    display: grid;
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr) 40px;
+    align-items: start;
+    gap: 16px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--g-color-line-generic);
+  }
+  
+  .test-case-general-fields__editable-row:first-child {
+    padding-top: 0;
+  }
+  
+  .test-case-general-fields__editable-row:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
+  
+  .test-case-general-fields__editable-content {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .test-case-general-fields__value {
+    min-width: 0;
+    color: var(--g-color-text-primary);
+    line-height: 22px;
+  }
+  
+  .test-case-general-fields__value--multiline {
+    white-space: pre-wrap;
+  }
+  
+  .test-case-general-fields__editor-shell {
+    min-width: 0;
+    padding: 8px 12px;
+    border-radius: 16px;
+    background: var(--sova-color-neutral-accent-soft);
+  }
+  
+  .test-case-general-fields__editor-shell--textarea {
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+  
+  .test-case-general-fields__inline-input,
+  .test-case-general-fields__inline-textarea {
+    width: 100%;
+  }
+  
+  .test-case-general-fields__inline-input {
+    --g-text-input-background-color: transparent;
+    --g-text-input-border-width: 0;
+    --g-text-input-focus-outline-color: transparent;
+  }
+  
+  .test-case-general-fields__inline-textarea {
+    --g-text-area-background-color: transparent;
+    --g-text-area-border-width: 0;
+    --g-text-area-focus-outline-color: transparent;
+  }
+  
+  .test-case-general-fields__edit-button {
+    --g-button-border-radius: 11px;
+    align-self: start;
+    width: 40px;
+  }
+  
+  .test-case-general-fields__select {
+    --g-select-focus-outline-color: var(--sova-color-neutral-accent-focus);
+  }
+  
+  .test-case-general-fields__select-popup {
+    --g-color-base-selection: var(--sova-color-neutral-accent-soft-hover);
+    --g-color-base-selection-hover: var(--sova-color-neutral-accent-selection-hover);
+    overflow: hidden;
+    border-radius: 14px;
+  }
+  
+  .test-case-general-fields__sources-field {
+    gap: 12px;
+    padding-top: 2px;
+  }
+  
+  .test-case-general-fields__sources {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .test-case-general-fields__source-item {
+    display: grid;
+    width: 100%;
+    min-width: 0;
+    grid-template-columns: 28px minmax(0, 1fr) 9px;
+    align-items: center;
+    gap: 12px;
+    padding: 11px 14px;
+    border-radius: 16px;
+    color: inherit;
+    text-decoration: none;
+    box-sizing: border-box;
+    background: var(--sova-color-neutral-accent-soft);
+    transition:
+      background-color 160ms ease,
+      transform 160ms ease;
+  }
+  
+  .test-case-general-fields__source-item--link:hover {
+    background: var(--sova-color-neutral-accent-soft-hover);
+    transform: translateX(1px);
+  }
+  
+  .test-case-general-fields__source-item--link:focus-visible {
+    outline: 2px solid var(--sova-color-neutral-accent-focus-visible);
+    outline-offset: 2px;
+  }
+  
+  .test-case-general-fields__source-item--static {
+    grid-template-columns: 28px minmax(0, 1fr);
+    color: var(--g-color-text-secondary);
+  }
+  
+  .test-case-general-fields__source-brand {
+    display: inline-flex;
+    width: 28px;
+    min-width: 28px;
+    height: 28px;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .test-case-general-fields__source-logo {
+    display: block;
+    width: 28px;
+    min-width: 28px;
+    height: 28px;
+    object-fit: contain;
+  }
+  
+  .test-case-general-fields__source-fallback-icon {
+    flex: 0 0 auto;
+    color: var(--sova-color-neutral-accent);
+  }
+  
+  .test-case-general-fields__source-label {
+    min-width: 0;
+    overflow: hidden;
+    color: var(--g-color-text-primary);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  
+  .test-case-general-fields__source-item--static
+    .test-case-general-fields__source-label {
+    color: var(--g-color-text-secondary);
+  }
+  
+  .test-case-general-fields__source-chevron {
+    width: 9px;
+    height: 9px;
+    flex: 0 0 auto;
+    border-right: 2px solid var(--sova-color-neutral-accent);
+    border-bottom: 2px solid var(--sova-color-neutral-accent);
+    transform: rotate(-45deg);
+  }
+  
+  @media (max-width: 720px) {
+    .test-case-general-fields__editable-row {
+      grid-template-columns: minmax(0, 1fr) 36px;
+      gap: 12px;
+    }
+  
+    .test-case-general-fields__edit-button {
+      width: 36px;
+    }
+  
+    .test-case-general-fields__source-item {
+      grid-template-columns: 24px minmax(0, 1fr) 9px;
+      gap: 10px;
+      padding: 10px 12px;
+    }
+  
+    .test-case-general-fields__source-item--static {
+      grid-template-columns: 24px minmax(0, 1fr);
+    }
+  
+    .test-case-general-fields__source-brand,
+    .test-case-general-fields__source-logo {
+      width: 24px;
+      min-width: 24px;
+      height: 24px;
+    }
+  }

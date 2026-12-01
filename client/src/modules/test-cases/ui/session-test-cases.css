@@ -1,0 +1,13 @@
+.session-test-cases {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 24px;
+  line-height: 1.5;
+}
+.session-test-cases details {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--g-color-line-generic);
+}
+.session-test-cases summary { cursor: pointer; }
+.session-test-cases li + li { margin-top: 8px; }
+.session-test-cases a { color: var(--g-color-text-link); }

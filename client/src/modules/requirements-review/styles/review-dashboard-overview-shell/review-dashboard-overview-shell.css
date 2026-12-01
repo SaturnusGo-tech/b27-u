@@ -1,0 +1,265 @@
+.review-dashboard-overview {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  flex-direction: column;
+  gap: 28px;
+}
+.review-dashboard-overview__header {
+  display: flex;
+  min-width: 0;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+}
+.review-dashboard-overview__copy {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 6px;
+}
+.review-dashboard-overview__copy > * { margin: 0; }
+.review-dashboard-overview__title { color: var(--g-color-text-primary); letter-spacing: -0.02em; }
+.review-dashboard-overview__description { max-width: none; line-height: 22px; }
+.review-dashboard-overview__sources {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: flex-start;
+  gap: 22px;
+  padding-top: 2px;
+}
+.review-dashboard-overview__source-meta {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  color: var(--g-color-text-secondary);
+  text-align: center;
+}
+.review-dashboard-overview__source-meta strong {
+  color: var(--g-color-text-primary);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 24px;
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+.review-dashboard-overview__source-label-row {
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  text-align: center;
+}
+.review-dashboard-overview__source-label {
+  color: var(--g-color-text-secondary);
+  font-size: 13px;
+  line-height: 18px;
+  text-align: center;
+  white-space: nowrap;
+}
+.review-dashboard-overview__source-help-mark { flex: 0 0 auto; color: var(--g-color-text-secondary); }
+.review-dashboard-overview__source-help-popover-shell {
+  --g-popup-background-color: var(--g-color-base-float);
+  --g-popup-border-color: var(--sova-color-neutral-button-border);
+  --g-popup-border-width: 1px;
+  --g-popup-border-radius: 18px;
+}
+.review-dashboard-overview__source-help-popover-surface { overflow: hidden; border-radius: 18px; }
+.review-dashboard-overview__source-help-popover {
+  display: flex;
+  width: min(440px, calc(100vw - 40px));
+  max-height: min(520px, calc(100vh - 72px));
+  flex-direction: column;
+  gap: 10px;
+  overflow-y: auto;
+}
+.review-dashboard-overview__source-help-title { color: var(--g-color-text-primary); }
+.review-dashboard-overview__source-help-description { line-height: 18px; }
+.review-dashboard-overview__source-help-links {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 2px;
+  padding-top: 10px;
+  border-top: 1px solid var(--g-color-line-generic);
+}
+.review-dashboard-overview__source-help-links-title,
+.review-dashboard-overview__source-help-links-empty {
+  min-width: 0;
+  line-height: 18px;
+}
+.review-dashboard-overview__source-help-reference-list {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 6px;
+}
+.review-dashboard-overview__source-help-reference-item {
+  display: grid;
+  width: 100%;
+  min-width: 0;
+  grid-template-columns: 26px minmax(0, 1fr) 8px;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 8px;
+  border-radius: 13px;
+  color: inherit;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+.review-dashboard-overview__source-help-reference-item--link:hover { background: var(--sova-color-brand-quiet-soft); }
+.review-dashboard-overview__source-help-reference-item--link:focus-visible {
+  outline: 2px solid var(--sova-color-brand-quiet-focus);
+  outline-offset: 2px;
+}
+.review-dashboard-overview__source-help-reference-item--static { grid-template-columns: 26px minmax(0, 1fr); }
+
+.review-dashboard-overview__wiki-links {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+.review-dashboard-overview__source-help-reference-logo {
+  display: block;
+  width: 26px;
+  min-width: 26px;
+  height: 26px;
+  object-fit: contain;
+}
+.review-dashboard-overview__source-help-reference-fallback-icon { flex: 0 0 auto; color: var(--sova-color-brand-quiet); }
+.review-dashboard-overview__source-help-reference-copy {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 2px;
+}
+.review-dashboard-overview__source-help-reference-label,
+.review-dashboard-overview__source-help-reference-meta {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.review-dashboard-overview__source-help-reference-label { color: var(--sova-color-status-info); }
+.review-dashboard-overview__source-help-reference-chevron {
+  width: 8px;
+  height: 8px;
+  flex: 0 0 auto;
+  border-right: 2px solid var(--sova-color-status-info);
+  border-bottom: 2px solid var(--sova-color-status-info);
+  transform: rotate(-45deg);
+}
+.review-dashboard-overview__task-summary-page {
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  color: var(--sova-color-status-info);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  text-decoration: none;
+}
+
+.review-dashboard-overview__task-summary-page:focus-visible {
+  outline: 2px solid var(--sova-color-brand-quiet-focus);
+  outline-offset: 2px;
+}
+.review-dashboard-overview__task-summary-page-logo {
+  display: block;
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+.review-dashboard-overview__task-summary-page-copy {
+  display: inline-flex;
+  min-width: 0;
+}
+.review-dashboard-overview__task-summary-page-title {
+  min-width: 0;
+  overflow: hidden;
+  color: inherit;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.review-dashboard-overview__task-summary-page-error {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  gap: 8px;
+  color: var(--sova-color-status-danger);
+  font-size: 13px;
+  line-height: 18px;
+}
+.review-dashboard-overview__source-help-reference-brand {
+  display: inline-flex;
+  width: 26px;
+  min-width: 26px;
+  height: 26px;
+  align-items: center;
+  justify-content: center;
+}
+.review-dashboard-overview__source-help-reference-item--static .review-dashboard-overview__source-help-reference-label { color: var(--g-color-text-secondary); }
+
+.review-dashboard-overview__wiki-documentation-link {
+  display: inline-flex;
+  width: fit-content;
+  max-width: 100%;
+  min-width: 0;
+  align-items: center;
+  gap: 8px;
+  color: var(--g-color-text-primary);
+  text-decoration: none;
+}
+
+.review-dashboard-overview__wiki-documentation-link:hover {
+  color: #eaebec;
+}
+
+.review-dashboard-overview__wiki-documentation-link:focus-visible {
+  outline: 2px solid var(--sova-color-brand-quiet-focus);
+  outline-offset: 2px;
+}
+
+.review-dashboard-overview__wiki-documentation-logo {
+  display: block;
+  width: 20px;
+  min-width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.review-dashboard-overview__wiki-documentation-copy {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.review-dashboard-overview__wiki-documentation-title,
+.review-dashboard-overview__wiki-documentation-description {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.review-dashboard-overview__wiki-documentation-title {
+  color: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.review-dashboard-overview__wiki-documentation-description {
+  color: var(--g-color-text-secondary);
+  font-size: 12px;
+  line-height: 16px;
+}

@@ -1,0 +1,93 @@
+.requirements-review-drawer__filter-toolbar {
+    display: flex;
+    min-width: 0;
+    align-items: flex-end;
+    justify-content: flex-start;
+    gap: 16px 18px;
+    flex-wrap: wrap;
+  }
+
+  .requirements-review-drawer__filter-control {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .requirements-review-drawer__filter-label {
+    color: var(--g-color-text-secondary);
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 18px;
+  }
+
+  .requirements-review-drawer__filter-select {
+    min-width: 0;
+    --g-select-focus-outline-color: var(--sova-color-neutral-accent-focus);
+  }
+
+  .requirements-review-drawer__filter-select--type,
+  .requirements-review-drawer__filter-select--severity {
+    width: 240px;
+  }
+
+  .requirements-review-drawer__filter-select-popup {
+    --g-color-base-selection: var(--sova-color-neutral-accent-soft-hover);
+    --g-color-base-selection-hover: var(--sova-color-neutral-accent-selection-hover);
+    overflow: hidden;
+    border-radius: 14px;
+  }
+
+  .requirements-review-drawer__zone-sections {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .requirements-review-drawer__zone-sections--filtered,
+  .requirements-review-drawer__finding-list--filtered {
+    animation: requirements-review-filter-fade 180ms ease;
+  }
+
+  .requirements-review-drawer__zone-section {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 16px;
+    padding: 20px 22px;
+    border-radius: 20px;
+    background: var(--g-color-base-background);
+    box-shadow: var(--sova-shadow-surface-soft);
+  }
+
+  .requirements-review-drawer__zone-section--single {
+    padding-top: 22px;
+    padding-bottom: 22px;
+  }
+
+  .requirements-review-drawer__finding-list {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+  }
+
+  .requirements-review-drawer__empty-section {
+    margin: 0;
+    color: var(--g-color-text-secondary);
+    font-size: 14px;
+    line-height: 22px;
+  }
+
+  @keyframes requirements-review-filter-fade {
+    from {
+      opacity: 0.56;
+      transform: translateY(2px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }

@@ -1,0 +1,96 @@
+   .test-case-steps-fields__list {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 22px;
+  }
+  
+  .test-case-steps-fields__item {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 16px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid var(--g-color-line-generic);
+  }
+  
+  .test-case-steps-fields__item:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
+  
+  .test-case-steps-fields__item-head {
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  
+  .test-case-steps-fields__item-title {
+    display: inline-flex;
+    min-width: 0;
+    align-items: center;
+    gap: 10px;
+    color: var(--g-color-text-primary);
+  }
+  
+  .test-case-steps-fields__index {
+    display: inline-flex;
+    width: 26px;
+    min-width: 26px;
+    height: 26px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: var(--sova-color-neutral-accent-strong);
+    background: var(--sova-color-neutral-accent-soft-hover);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+  }
+  
+  .test-case-steps-fields__grid {
+    display: grid;
+    min-width: 0;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+  
+  .test-case-steps-fields__textarea-shell {
+    min-width: 0;
+    padding: 10px 12px;
+    border-radius: 16px;
+    background: var(--sova-color-neutral-accent-soft);
+  }
+  
+  .test-case-steps-fields__textarea {
+    width: 100%;
+    --g-text-area-background-color: transparent;
+    --g-text-area-border-width: 0;
+    --g-text-area-focus-outline-color: transparent;
+  }
+  
+  .test-case-steps-fields__add-action {
+    display: flex;
+    justify-content: flex-end;
+    padding-top: 4px;
+  }
+  
+  .test-case-steps-fields__delete-dialog {
+    border-radius: 24px;
+    overflow: hidden;
+  }
+  
+  .test-case-steps-fields__delete-dialog-text {
+    margin: 0;
+    max-width: 390px;
+    line-height: 22px;
+  }
+  
+  @media (max-width: 760px) {
+    .test-case-steps-fields__grid {
+      grid-template-columns: 1fr;
+    }
+  }

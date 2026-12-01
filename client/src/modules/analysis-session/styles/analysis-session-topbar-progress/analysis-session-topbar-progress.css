@@ -1,0 +1,320 @@
+   .analysis-session-topbar-progress {
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    justify-content: flex-end;
+  }
+  
+  .analysis-session-topbar-progress__progress-shell {
+    width: 196px;
+    min-width: 196px;
+    transform: translateY(0);
+    opacity: 1;
+    transition:
+      opacity 180ms ease,
+      transform 180ms ease;
+  }
+  
+  .analysis-session-topbar-progress--progress-leaving
+    .analysis-session-topbar-progress__progress-shell {
+    opacity: 0;
+    transform: translateY(-3px);
+  }
+  
+  .analysis-session-topbar-progress__bar {
+    --g-progress-border-radius: 999px;
+  }
+  
+  .analysis-session-topbar-progress__actions {
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    justify-content: flex-end;
+    animation: analysis-session-topbar-actions-enter 180ms ease both;
+  }
+  
+  .analysis-session-topbar-progress__result-action {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 8px;
+    border-radius: 12px;
+    --g-color-base-brand: var(--sova-color-brand-primary);
+    --g-color-base-brand-hover: var(--sova-color-brand-primary-hover);
+    --g-color-line-brand: var(--sova-color-brand-primary);
+    --g-color-text-brand: var(--sova-color-brand-primary);
+    --g-color-text-brand-contrast: rgb(255, 255, 255);
+    --g-button-background-color: var(--sova-color-brand-primary);
+    --g-button-background-color-hover: var(--sova-color-brand-primary-hover);
+    --g-button-border-color: var(--sova-color-brand-primary);
+    --g-button-border-color-hover: var(--sova-color-brand-primary-hover);
+    --g-button-text-color: rgb(255, 255, 255);
+  }
+
+  .analysis-session-topbar-progress__result-action .g-button__text {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    line-height: 20px;
+  }
+
+  .analysis-session-topbar-progress__result-action-label {
+    display: inline-flex;
+    align-items: center;
+    min-width: 0;
+    line-height: 20px;
+    white-space: nowrap;
+  }
+
+  .analysis-session-topbar-progress__result-action-chevron {
+    flex: 0 0 auto;
+    color: currentColor;
+  }
+
+  .analysis-session-topbar-progress__destination-popup {
+    overflow: hidden;
+    border: 1px solid var(--g-color-line-generic);
+    border-radius: 18px;
+    box-shadow: var(--sova-shadow-surface-floating);
+  }
+
+  .analysis-session-topbar-progress__destination-menu {
+    display: flex;
+    width: min(392px, calc(100vw - 48px));
+    flex-direction: column;
+    gap: 12px;
+    padding: 14px;
+    box-sizing: border-box;
+    background: var(--g-color-base-float);
+  }
+
+  .analysis-session-topbar-progress__destination-title {
+    margin: 0;
+    color: var(--g-color-text-primary);
+  }
+
+  .analysis-session-topbar-progress__destination-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .analysis-session-topbar-progress__destination-item {
+    display: grid;
+    width: 100%;
+    grid-template-columns: 34px minmax(0, 1fr) 18px;
+    align-items: center;
+    gap: 12px;
+    padding: 10px;
+    border: 0;
+    border-radius: 12px;
+    background: transparent;
+    color: var(--g-color-text-primary);
+    cursor: pointer;
+    font: inherit;
+    text-align: left;
+    transition:
+      background-color 140ms ease,
+      color 140ms ease;
+  }
+
+  .analysis-session-topbar-progress__destination-item:hover,
+  .analysis-session-topbar-progress__destination-item:focus-visible {
+    background: var(--g-color-base-simple-hover);
+    color: var(--sova-color-brand-primary);
+    outline: none;
+  }
+
+  .analysis-session-topbar-progress__destination-icon {
+    display: block;
+    width: 30px;
+    height: 30px;
+    justify-self: center;
+    object-fit: contain;
+    border-radius: 7px;
+  }
+
+  .analysis-session-topbar-progress__destination-copy {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .analysis-session-topbar-progress__destination-name {
+    overflow: hidden;
+    font-weight: 600;
+    line-height: 18px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .analysis-session-topbar-progress__destination-subtitle {
+    overflow: hidden;
+    color: var(--g-color-text-secondary);
+    font-size: 12px;
+    line-height: 16px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .analysis-session-topbar-progress__destination-chevron {
+    justify-self: end;
+    color: currentColor;
+  }
+  
+  @keyframes analysis-session-topbar-actions-enter {
+    from {
+      opacity: 0;
+      transform: translateY(3px);
+    }
+  
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @media (max-width: 1120px) {
+    .analysis-session-topbar-progress,
+    .analysis-session-topbar-progress__actions {
+      width: 100%;
+    }
+  
+    .analysis-session-topbar-progress__actions {
+      justify-content: flex-start;
+    }
+  }
+
+.analysis-session-topbar-progress__live-actions {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.analysis-session-topbar-progress__retry-trigger {
+  min-width: 76px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.analysis-session-topbar-progress__retry-popup {
+  overflow: hidden;
+  border: 1px solid var(--g-color-line-generic);
+  border-radius: 18px;
+  box-shadow: var(--sova-shadow-surface-floating);
+}
+
+.analysis-session-topbar-progress__retry-popup-content {
+  display: flex;
+  width: min(360px, calc(100vw - 48px));
+  flex-direction: column;
+  gap: 14px;
+  padding: 16px;
+  box-sizing: border-box;
+  background: var(--g-color-base-float);
+}
+
+.analysis-session-topbar-progress__retry-popup-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.analysis-session-topbar-progress__retry-popup-copy p {
+  margin: 0;
+  line-height: 20px;
+}
+
+.analysis-session-topbar-progress__retry-popup-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.analysis-session-topbar-progress__retry-popup-action,
+.analysis-session-topbar-progress__retry-popup-all {
+  width: 100%;
+  justify-content: space-between;
+  border-radius: 12px;
+}
+
+.analysis-session-topbar-progress__retry-popup-action span,
+.analysis-session-topbar-progress__retry-popup-all span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.analysis-session-topbar-progress__retry-popup-play-icon {
+  flex: 0 0 auto;
+  color: var(--sova-color-status-success-strong);
+}
+
+.analysis-session-topbar-progress__retry-popup-retry-icon {
+  flex: 0 0 auto;
+  color: var(--sova-color-status-info);
+}
+
+.analysis-session-topbar-overflow {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+}
+
+.analysis-session-topbar-overflow__trigger {
+  width: 28px;
+  min-width: 28px;
+  height: 28px;
+  border-radius: 10px;
+}
+
+.analysis-session-topbar-overflow__dots {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 12px;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1;
+  transform: translateY(-1px);
+}
+
+.analysis-session-topbar-overflow__popup {
+  overflow: hidden;
+  border: 1px solid var(--g-color-line-generic);
+  border-radius: 16px;
+  box-shadow: var(--sova-shadow-surface-floating);
+}
+
+.analysis-session-topbar-overflow__menu {
+  display: flex;
+  width: 196px;
+  flex-direction: column;
+  gap: 4px;
+  padding: 8px;
+  box-sizing: border-box;
+  background: var(--g-color-base-float);
+}
+
+.analysis-session-topbar-overflow__title {
+  padding: 2px 8px 6px;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.analysis-session-topbar-overflow__cancel {
+  justify-content: flex-start;
+  border-radius: 10px;
+  color: var(--g-color-text-primary);
+  font-weight: 500;
+  gap: 8px;
+}
+
+.analysis-session-topbar-overflow__cancel:hover {
+  color: var(--g-color-text-primary);
+  background: var(--g-color-base-simple-hover);
+}

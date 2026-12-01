@@ -1,0 +1,82 @@
+@media (max-width: 960px) {
+    .requirements-review-screen__workspace {
+      padding-right: 28px;
+      padding-left: 28px;
+    }
+
+    .requirements-review-drawer__zone-priority-visual {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 720px) {
+    .requirements-review-drawer__header {
+      padding: 22px 20px 20px;
+    }
+
+    .requirements-review-drawer__body {
+      gap: 26px;
+      padding: 26px 20px 36px;
+    }
+
+    .requirements-review-drawer__summary-metrics,
+    .requirements-review-drawer__summary-metrics--zone {
+      grid-template-columns: 1fr;
+    }
+
+    .requirements-review-drawer__findings-header,
+    .requirements-review-drawer__zone-section-header,
+    .requirements-review-drawer__filter-toolbar {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+
+    .requirements-review-drawer__filter-control,
+    .requirements-review-drawer__filter-select--type,
+    .requirements-review-drawer__filter-select--severity {
+      width: 100%;
+    }
+
+    .requirements-review-drawer__zone-priority-chart {
+      width: 200px;
+      height: 200px;
+      min-width: 200px;
+      min-height: 200px;
+    }
+
+    .requirements-review-drawer__question-rationale-card {
+      width: 100%;
+      min-height: 0;
+      margin-inline: 0;
+      padding: 28px 68px 24px 22px;
+      border-radius: 22px;
+    }
+
+    .requirements-review-drawer__question-rationale-warning-icon {
+      top: 20px;
+      right: 20px;
+      width: 34px;
+      height: 34px;
+    }
+
+    .requirements-review-drawer__question-rationale-warning {
+      top: -24px;
+      right: 20px;
+      width: 52px;
+      height: 52px;
+      border-radius: 18px;
+    }
+
+    .requirements-review-drawer__source-item-link,
+    .requirements-review-drawer__source-item-static {
+      grid-template-columns: 24px minmax(0, 1fr);
+      gap: 10px;
+    }
+
+    .requirements-review-drawer__source-brand,
+    .requirements-review-drawer__source-logo {
+      width: 24px;
+      min-width: 24px;
+      height: 24px;
+    }
+  }

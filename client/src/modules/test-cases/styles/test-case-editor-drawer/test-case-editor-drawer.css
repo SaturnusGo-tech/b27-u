@@ -1,0 +1,284 @@
+   .test-case-editor-drawer {
+    display: flex;
+    width: 100%;
+    min-height: 100%;
+    flex-direction: column;
+    background: var(--g-color-base-background);
+    color: var(--g-color-text-primary);
+  }
+  
+  .test-case-editor-drawer__header {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    display: flex;
+    width: 100%;
+    min-width: 0;
+    min-height: 98px;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 24px 32px 22px;
+    border-bottom: 1px solid var(--g-color-line-generic);
+    box-sizing: border-box;
+    background: var(--g-color-base-background);
+  }
+  
+  .test-case-editor-drawer__header-copy {
+    display: flex;
+    min-width: 0;
+    flex: 1 1 auto;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .test-case-editor-drawer__meta {
+    display: flex;
+    min-width: 0;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .test-case-editor-drawer__eyebrow,
+  .test-case-editor-drawer__title {
+    margin: 0;
+  }
+  
+  .test-case-editor-drawer__meta-divider {
+    width: 1px;
+    height: 14px;
+    flex: 0 0 1px;
+    background: var(--g-color-line-generic);
+  }
+  
+  .test-case-editor-drawer__id,
+  .test-case-editor-drawer__state {
+    color: var(--g-color-text-secondary);
+    font-size: 13px;
+    line-height: 18px;
+  }
+  
+  .test-case-editor-drawer__id {
+    font-variant-numeric: tabular-nums;
+  }
+  
+  .test-case-editor-drawer__state {
+    display: inline-flex;
+    min-width: 0;
+    align-items: center;
+    gap: 6px;
+  }
+  
+  .test-case-editor-drawer__state::before {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    flex: 0 0 6px;
+    border-radius: 50%;
+    background: var(--g-color-text-secondary);
+    content: "";
+  }
+  
+  .test-case-editor-drawer__state--dirty::before {
+    background: var(--sova-color-status-warning-strong);
+  }
+  
+  .test-case-editor-drawer__state--saving::before {
+    background: var(--sova-color-status-info);
+  }
+  
+  .test-case-editor-drawer__state--success::before {
+    background: var(--sova-color-status-success-strong);
+  }
+  
+  .test-case-editor-drawer__state--error::before {
+    background: var(--sova-color-status-danger);
+  }
+  
+  .test-case-editor-drawer__title {
+    max-width: 632px;
+    color: var(--g-color-text-primary);
+    letter-spacing: -0.03em;
+    overflow-wrap: break-word;
+  }
+  
+  .test-case-editor-drawer__body {
+    display: flex;
+    width: 100%;
+    min-width: 0;
+    flex: 1 1 auto;
+    flex-direction: column;
+    gap: 30px;
+    padding: 30px 32px 42px;
+    box-sizing: border-box;
+  }
+  
+  .test-case-editor-drawer__footer {
+    position: sticky;
+    bottom: 0;
+    z-index: 2;
+    display: flex;
+    width: 100%;
+    min-width: 0;
+    justify-content: flex-end;
+    padding: 16px 32px 18px;
+    border-top: 1px solid var(--g-color-line-generic);
+    box-sizing: border-box;
+    background: var(--g-color-base-background);
+  }
+  
+  .test-case-editor-drawer__footer-actions {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .test-case-editor-drawer__save-action {
+    flex: 0 0 auto;
+    --g-color-base-brand: var(--sova-color-brand-primary);
+    --g-color-base-brand-hover: var(--sova-color-brand-primary-hover);
+    --g-color-line-brand: var(--sova-color-brand-primary);
+    --g-color-text-brand: var(--sova-color-brand-primary);
+    --g-color-text-brand-contrast: rgb(255, 255, 255);
+  }
+  
+  .test-case-editor-section {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .test-case-editor-drawer__body
+    > .test-case-editor-section:not(:first-of-type) {
+    padding-top: 28px;
+    border-top: 1px solid var(--g-color-line-generic);
+  }
+  
+  .test-case-general-fields {
+    gap: 18px;
+    padding: 26px 28px;
+    border-radius: 24px;
+    background: var(--g-color-base-background);
+    box-shadow: var(--sova-shadow-surface-soft);
+  }
+  
+  .test-case-editor-section__header,
+  .test-case-editor-section__title-row {
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  
+  .test-case-editor-section__title {
+    margin: 0;
+    color: var(--g-color-text-primary);
+    letter-spacing: -0.02em;
+  }
+  
+  .test-case-editor-section__counter {
+    color: var(--g-color-text-secondary);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 18px;
+    font-variant-numeric: tabular-nums;
+  }
+  
+  .test-case-editor-field__error {
+    color: var(--g-color-text-danger);
+    font-size: 13px;
+    line-height: 18px;
+  }
+  
+  .test-case-editor-aux-action {
+    --g-button-text-color: var(--g-color-text-primary);
+    --g-button-text-color-hover: var(--g-color-text-primary);
+    --g-button-background-color: var(--sova-color-neutral-button-background);
+    --g-button-background-color-hover: var(--sova-color-neutral-button-background-hover);
+    --g-button-border-color: var(--sova-color-neutral-button-border);
+    --g-button-border-width: 1px;
+    --g-button-border-style: solid;
+    --g-button-focus-outline-color: var(--sova-color-neutral-accent-focus-soft);
+  }
+  
+  .test-case-editor-drawer__remove-step-popup {
+    --g-popup-background-color: var(--g-color-base-float);
+    --g-popup-border-color: var(--sova-color-neutral-button-border);
+    --g-popup-border-width: 1px;
+    --g-popup-border-radius: 20px;
+    z-index: 20;
+  }
+  
+  .test-case-editor-drawer__remove-step-popup-content {
+    display: flex;
+    width: 320px;
+    flex-direction: column;
+    gap: 18px;
+    padding: 18px 18px 16px;
+    box-sizing: border-box;
+  }
+  
+  .test-case-editor-drawer__remove-step-popup-copy {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .test-case-editor-drawer__remove-step-popup-title,
+  .test-case-editor-drawer__remove-step-popup-description {
+    margin: 0;
+  }
+  
+  .test-case-editor-drawer__remove-step-popup-description {
+    line-height: 21px;
+  }
+  
+  .test-case-editor-drawer__remove-step-popup-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+  }
+  
+  .test-case-editor-drawer__remove-step-confirm {
+    --g-button-text-color: rgb(255 255 255);
+    --g-button-text-color-hover: rgb(255 255 255);
+    --g-button-background-color: var(--sova-color-brand-primary);
+    --g-button-background-color-hover: var(--sova-color-brand-primary-hover);
+    --g-button-border-color: var(--sova-color-brand-primary);
+    --g-button-border-width: 1px;
+    --g-button-border-style: solid;
+    --g-button-focus-outline-color: var(--sova-color-brand-primary-focus);
+  }
+  
+  @media (max-width: 760px) {
+    .test-case-editor-drawer__header,
+    .test-case-editor-drawer__footer {
+      padding-right: 20px;
+      padding-left: 20px;
+    }
+  
+    .test-case-editor-drawer__body {
+      padding: 26px 20px 36px;
+    }
+  
+    .test-case-general-fields {
+      padding: 22px 20px;
+      border-radius: 22px;
+    }
+  
+    .test-case-editor-section__header,
+    .test-case-editor-section__title-row {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+  
+    .test-case-editor-drawer__remove-step-popup-content {
+      width: 292px;
+    }
+  }

@@ -1,0 +1,75 @@
+.analysis-create-form__template-applicability-dialog-shell {
+  overflow: hidden;
+  border-radius: 24px;
+  --g-color-base-brand: var(--sova-color-brand-quiet);
+  --g-color-base-brand-hover: var(--sova-color-brand-quiet-hover);
+  --g-color-line-brand: var(--sova-color-brand-quiet);
+  --g-color-text-brand: var(--sova-color-brand-quiet);
+  --g-color-text-brand-contrast: rgb(255, 255, 255);
+}
+
+.analysis-create-form__template-applicability-dialog-modal {
+  --g-modal-border-radius: 24px;
+}
+
+.analysis-create-form__template-applicability-dialog {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.analysis-create-form__template-applicability-description {
+  min-width: 0;
+  max-width: 620px;
+  margin: 0;
+  line-height: 22px;
+}
+
+.analysis-create-form__template-applicability-list {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.analysis-create-form__template-applicability-item {
+  position: relative;
+  min-width: 0;
+  padding-left: 18px;
+  line-height: 22px;
+}
+
+.analysis-create-form__template-applicability-item::before {
+  position: absolute;
+  top: 8px;
+  left: 0;
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--sova-color-brand-quiet-indicator);
+  content: "";
+}
+
+.analysis-create-form__template-applicability-actions {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 8px;
+}
+
+@media (max-width: 760px) {
+  .analysis-create-form__template-applicability-actions {
+    align-items: stretch;
+    flex-direction: column-reverse;
+  }
+
+  .analysis-create-form__template-applicability-actions > * {
+    width: 100%;
+  }
+}

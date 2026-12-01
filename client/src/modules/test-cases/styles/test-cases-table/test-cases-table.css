@@ -1,0 +1,127 @@
+   .test-cases-table {
+    width: 100%;
+    min-width: 1240px;
+    color: var(--g-color-text-primary);
+    font-size: 13px;
+    line-height: 18px;
+  }
+  
+  .test-cases-table table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+  }
+  
+  .test-cases-table th,
+  .test-cases-table td {
+    height: 74px;
+    padding-top: 0;
+    padding-bottom: 0;
+    vertical-align: middle;
+    transition:
+      background-color 140ms ease,
+      border-radius 140ms ease;
+  }
+  
+  .test-cases-table th {
+    height: 52px;
+    color: var(--g-color-text-secondary);
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  
+  .test-cases-table tbody tr {
+    background: transparent;
+  }
+  
+  .test-cases-table tbody tr:hover td {
+    background: var(--sova-color-status-info-soft-subtle);
+  }
+  
+  .test-cases-table__row--selected td,
+  .test-cases-table__row--selected:hover td {
+    background: var(--sova-color-surface-selection-strong);
+  }
+  
+  .test-cases-table tbody tr:last-child:hover td:first-child,
+  .test-cases-table__row--selected:last-child td:first-child,
+  .test-cases-table__row--selected:last-child:hover td:first-child {
+    border-bottom-left-radius: 24px;
+  }
+  
+  .test-cases-table tbody tr:last-child:hover td:last-child,
+  .test-cases-table__row--selected:last-child td:last-child,
+  .test-cases-table__row--selected:last-child:hover td:last-child {
+    border-bottom-right-radius: 24px;
+  }
+  
+  .test-cases-table__priority-label {
+    display: inline-flex;
+    max-width: 100%;
+    white-space: nowrap;
+  }
+  
+  .test-cases-table__id,
+  .test-cases-table__type,
+  .test-cases-table__title,
+  .test-cases-table__objective {
+    display: block;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  
+  .test-cases-table__id {
+    color: var(--g-color-text-primary);
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 18px;
+    font-variant-numeric: tabular-nums;
+  }
+  
+  .test-cases-table__type {
+    color: var(--g-color-text-secondary);
+    font-size: 13px;
+    line-height: 18px;
+  }
+  
+  .test-cases-table__scenario {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 5px;
+  }
+  
+  .test-cases-table__title {
+    color: var(--g-color-text-primary);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    letter-spacing: -0.01em;
+  }
+  
+  .test-cases-table__objective {
+    color: var(--g-color-text-secondary);
+    font-size: 13px;
+    line-height: 18px;
+  }
+  
+  .test-cases-table__count {
+    display: inline;
+    color: var(--g-color-text-secondary);
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 18px;
+    font-variant-numeric: tabular-nums;
+  }
+  
+  .test-cases-table__actions {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }

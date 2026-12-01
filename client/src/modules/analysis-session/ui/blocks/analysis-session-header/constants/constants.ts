@@ -1,0 +1,15 @@
+export const ANALYSIS_SESSION_HEADER_COPY = {
+  pendingTitle: "SOVA готовит анализ",
+  pendingSubtitle: "Название задачи появится после чтения Tracker",
+  openReviewButton: "Открыть ревью",
+  openCasesButton: "Открыть тест-кейсы",
+  pendingLabel: "В очереди",
+  runningLabel: "В работе",
+  completedLabel: "Готово",
+  failedLabel: "Ошибка",
+  cancelledLabel: "Отменено",
+  trackerLinkAriaLabelPrefix: "Открыть задачу в Tracker",
+  sessionIdLabel: "ID:",
+  copySessionIdTooltip: "Копировать ID",
+  copiedSessionIdTooltip: "ID скопирован",
+} as const;

@@ -1,0 +1,150 @@
+.requirements-review-drawer {
+    display: flex;
+    width: 100%;
+    min-height: 100%;
+    flex-direction: column;
+    background: var(--g-color-base-background);
+    color: var(--g-color-text-primary);
+  }
+
+  .requirements-review-drawer__header {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    display: flex;
+    width: 100%;
+    min-width: 0;
+    min-height: 92px;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 24px 32px 22px;
+    border-bottom: 1px solid var(--g-color-line-generic);
+    box-sizing: border-box;
+    background: var(--g-color-base-background);
+  }
+
+  .requirements-review-drawer__header-copy {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .requirements-review-drawer__eyebrow,
+  .requirements-review-drawer__title,
+  .requirements-review-drawer__paragraph,
+  .requirements-review-drawer__section-title,
+  .requirements-review-drawer__zone-section-title,
+  .requirements-review-drawer__question-rationale-title,
+  .requirements-review-drawer__question-rationale-text {
+    margin: 0;
+  }
+
+  .requirements-review-drawer__eyebrow {
+    letter-spacing: 0.01em;
+  }
+
+  .requirements-review-drawer__title {
+    max-width: 608px;
+    color: var(--g-color-text-primary);
+    letter-spacing: -0.03em;
+    overflow-wrap: break-word;
+  }
+
+  .requirements-review-drawer__body {
+    display: flex;
+    width: 100%;
+    min-width: 0;
+    flex-direction: column;
+    gap: 30px;
+    padding: 30px 32px 42px;
+    box-sizing: border-box;
+  }
+
+  .requirements-review-drawer__lead {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+  }
+
+  .requirements-review-drawer__paragraph {
+    max-width: 68ch;
+    line-height: 24px;
+  }
+
+  .requirements-review-drawer__section {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 14px;
+    padding-top: 26px;
+    border-top: 1px solid var(--g-color-line-generic);
+  }
+
+  .requirements-review-drawer__section:first-child {
+    padding-top: 0;
+    border-top: 0;
+  }
+
+  .requirements-review-drawer__section--question-rationale {
+    padding-top: 14px;
+    border-top: 0;
+  }
+
+  .requirements-review-drawer__section--summary,
+  .requirements-review-drawer__section--zone-summary {
+    gap: 16px;
+    padding-top: 18px;
+  }
+
+  .requirements-review-drawer__section--findings {
+    gap: 18px;
+  }
+
+  .requirements-review-drawer__section--sources {
+    gap: 12px;
+  }
+
+  .requirements-review-drawer__question-rationale-card {
+    position: relative;
+    display: flex;
+    width: calc(100% + 16px);
+    min-width: 0;
+    flex-direction: column;
+    gap: 12px;
+    min-height: 158px;
+    margin-inline: -8px;
+    padding: 30px 88px 30px 34px;
+    border-radius: 24px;
+    box-sizing: border-box;
+    background: var(--g-color-base-background);
+    box-shadow: var(--sova-shadow-panel-emphasis);
+  }
+
+  .requirements-review-drawer__question-rationale-copy {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .requirements-review-drawer__question-rationale-title {
+    color: var(--g-color-text-primary);
+    letter-spacing: -0.02em;
+  }
+
+  .requirements-review-drawer__question-rationale-text {
+    max-width: 66ch;
+    line-height: 24px;
+  }
+
+  .requirements-review-drawer__question-rationale-warning-icon {
+    position: absolute;
+    top: 22px;
+    right: 26px;
+    display: block;
+    width: 38px;
+    height: 38px;
+    color: var(--sova-color-status-warning-accent);
+  }

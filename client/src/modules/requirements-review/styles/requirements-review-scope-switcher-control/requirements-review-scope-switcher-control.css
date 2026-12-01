@@ -1,0 +1,80 @@
+.requirements-review-scope-switcher__control-shell,
+.requirements-review-scope-switcher__control {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+}
+
+.requirements-review-scope-switcher__control {
+  gap: 4px;
+}
+
+.requirements-review-scope-switcher__option-row {
+  position: relative;
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  align-items: center;
+  padding: 8px 0 8px 12px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  text-align: left;
+}
+
+.requirements-review-scope-switcher__option-row::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  bottom: 10px;
+  left: 0;
+  width: 2px;
+  border-radius: 999px;
+  background: transparent;
+  transition: background-color 160ms ease;
+}
+
+.requirements-review-scope-switcher__option-row:hover
+  .requirements-review-scope-switcher__option-key,
+.requirements-review-scope-switcher__option-row:focus-visible
+  .requirements-review-scope-switcher__option-key {
+  color: var(--sova-color-brand-primary);
+}
+
+.requirements-review-scope-switcher__option-row:focus-visible {
+  outline: 2px solid var(--sova-color-brand-quiet-focus);
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+
+.requirements-review-scope-switcher__option-row--active::before {
+  background: var(--sova-color-brand-primary);
+}
+
+.requirements-review-scope-switcher__option-row--active
+  .requirements-review-scope-switcher__option-key {
+  color: var(--g-color-text-primary);
+  font-weight: 600;
+}
+
+.requirements-review-scope-switcher__option-copy {
+  display: flex;
+  min-width: 0;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.requirements-review-scope-switcher__option-key,
+.requirements-review-scope-switcher__option-meta {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  transition: color 160ms ease;
+}
+
+.requirements-review-scope-switcher__option-meta {
+  color: var(--g-color-text-secondary);
+}

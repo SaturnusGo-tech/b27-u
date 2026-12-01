@@ -1,0 +1,194 @@
+   @media (max-width: 1180px) {
+    .analysis-create-form__workspace {
+      min-height: calc(100vh - 112px);
+      gap: 36px;
+      padding: 32px 28px 28px;
+    }
+  
+    .analysis-create-form__workflow {
+      gap: 34px;
+    }
+  
+    .analysis-create-form__workflow-step:not(
+        .analysis-create-form__workflow-step--last
+      )
+      .analysis-create-form__step-rail::after {
+      bottom: -34px;
+    }
+  }
+  
+  @media (max-width: 760px) {
+    .analysis-create-form,
+    .analysis-create-form__workspace {
+      min-height: auto;
+    }
+  
+    .analysis-create-form__workspace {
+      gap: 28px;
+      padding: 24px 20px;
+    }
+  
+    .analysis-create-form__workflow {
+      gap: 28px;
+    }
+  
+    .analysis-create-form__workflow-step {
+      grid-template-columns: 30px minmax(0, 1fr);
+      gap: 14px;
+    }
+  
+    .analysis-create-form__workflow-step:not(
+        .analysis-create-form__workflow-step--last
+      )
+      .analysis-create-form__step-rail::after {
+      top: 38px;
+      bottom: -28px;
+    }
+  
+    .analysis-create-form__step-marker {
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+    }
+  
+    .analysis-create-form__context-editor,
+    .analysis-create-form__launch-summary {
+      padding: 16px;
+      border-radius: 18px;
+      box-shadow: var(--sova-shadow-panel-compact);
+    }
+  
+    .analysis-create-form__context-header,
+    .analysis-create-form__tracker-actions,
+    .analysis-create-form__documentation-actions {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+  
+    .analysis-create-form__documentation-binding-item,
+    .analysis-create-form__documentation-binding-dialog-item {
+      grid-template-columns: 1fr;
+      align-items: stretch;
+    }
+  
+    .analysis-create-form__documentation-binding-meta {
+      flex-wrap: wrap;
+      white-space: normal;
+    }
+  
+    .analysis-create-form__summary-list {
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+  
+    .analysis-create-form__summary-help-popover {
+      width: min(340px, calc(100vw - 32px));
+    }
+  
+    .analysis-create-form__signature {
+      text-align: left;
+    }
+  
+    .analysis-create-form__drawer-panel-header {
+      min-height: 72px;
+      padding: 0 20px;
+    }
+  
+    .analysis-create-form__drawer-panel-content {
+      padding: 24px 20px 28px;
+    }
+  
+    .analysis-create-form__requirements-panel-main {
+      gap: 28px;
+    }
+  
+    .analysis-create-form__requirements-result,
+    .analysis-create-form__requirements-publication,
+    .analysis-create-form__requirements-context {
+      gap: 16px;
+    }
+  
+    .analysis-create-form__requirements-mode-row--top {
+      height: auto;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+      overflow: visible;
+      border: 0;
+      border-radius: 0;
+      background: transparent;
+    }
+  
+    .analysis-create-form__requirements-mode-row--top
+      .analysis-create-form__requirements-mode-option {
+      height: 32px;
+      border: 1px solid var(--g-color-line-generic);
+      border-radius: 8px;
+    }
+  
+    .analysis-create-form__requirements-mode-row--top
+      .analysis-create-form__requirements-mode-option:not(:last-child) {
+      border-right: 1px solid var(--g-color-line-generic);
+    }
+  
+    .analysis-create-form__requirements-mode-row--top
+      .analysis-create-form__requirements-mode-option--selected:first-child::before,
+    .analysis-create-form__requirements-mode-row--top
+      .analysis-create-form__requirements-mode-option--selected:last-child::before {
+      border-right: 1px solid var(--sova-color-brand-primary);
+      border-left: 1px solid var(--sova-color-brand-primary);
+      border-radius: 8px;
+    }
+  
+    .analysis-create-form__requirements-context-row {
+      flex-direction: column;
+      gap: 4px;
+    }
+  
+    .analysis-create-form__requirements-context-row > :last-child {
+      max-width: 100%;
+      text-align: left;
+    }
+  
+    .analysis-create-form__language-panel-row {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .analysis-create-form__task-scope-segment {
+      width: 100%;
+    }
+
+    .analysis-create-form__task-scope-segment-item {
+      min-width: 0;
+      flex: 1 1 0;
+    }
+  }
+  
+  @media (max-height: 900px) and (min-width: 1181px) {
+    .analysis-create-form__workspace {
+      gap: 30px;
+      padding: 28px 36px 28px;
+    }
+  
+    .analysis-create-form__workflow {
+      gap: 30px;
+    }
+  
+    .analysis-create-form__workflow-step:not(
+        .analysis-create-form__workflow-step--last
+      )
+      .analysis-create-form__step-rail::after {
+      bottom: -30px;
+    }
+  
+    .analysis-create-form__step-content {
+      gap: 16px;
+    }
+  
+    .analysis-create-form__context-editor,
+    .analysis-create-form__launch-summary {
+      padding: 18px;
+    }
+  }

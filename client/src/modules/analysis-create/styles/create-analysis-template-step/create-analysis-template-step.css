@@ -1,0 +1,118 @@
+   .analysis-create-form__step-marker--template {
+    background: var(--g-color-base-info-light);
+  }
+  
+  .analysis-create-form__template-heading {
+    gap: 10px;
+  }
+  
+  .analysis-create-form__template-heading-row {
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .analysis-create-form__template-heading-row > * {
+    margin: 0;
+  }
+  
+  .analysis-create-form__template-open-button {
+    display: inline-flex;
+    width: 28px;
+    min-width: 28px;
+    height: 28px;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border-radius: 999px;
+  
+    --g-button-text-color: var(--sova-color-brand-quiet);
+    --g-button-text-color-hover: var(--sova-color-brand-quiet-hover);
+    --g-button-background-color-hover: var(--sova-color-brand-quiet-soft-hover);
+  }
+  
+  .analysis-create-form__template-open-icon {
+    position: relative;
+    display: block;
+    width: 12px;
+    height: 12px;
+  }
+  
+  .analysis-create-form__template-open-icon::before,
+  .analysis-create-form__template-open-icon::after {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 12px;
+    height: 2px;
+    border-radius: 999px;
+    background: currentColor;
+    content: "";
+    transform: translateY(-50%);
+  }
+  
+  .analysis-create-form__template-open-icon::after {
+    transform: translateY(-50%) rotate(90deg);
+  }
+  
+  .analysis-create-form__template-card {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    border: 0;
+    border-radius: 20px;
+    background: var(--g-color-base-background);
+    box-shadow: var(--sova-shadow-panel-editor);
+    box-sizing: border-box;
+  }
+  
+  .analysis-create-form__template-card-header {
+    display: flex;
+    min-width: 0;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 18px;
+  }
+  
+  .analysis-create-form__template-card-title,
+  .analysis-create-form__template-card-status,
+  .analysis-create-form__template-card-description {
+    min-width: 0;
+    margin: 0;
+  }
+  
+  .analysis-create-form__template-card-status {
+    flex: 0 0 auto;
+    padding-top: 1px;
+    text-align: right;
+    white-space: nowrap;
+  }
+  
+  .analysis-create-form__template-card-description {
+    max-width: 840px;
+    line-height: 22px;
+  }
+  
+  @media (max-width: 760px) {
+    .analysis-create-form__template-heading-row {
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+  
+    .analysis-create-form__template-card {
+      padding: 18px;
+      border-radius: 18px;
+    }
+  
+    .analysis-create-form__template-card-header {
+      flex-direction: column;
+      gap: 5px;
+    }
+  
+    .analysis-create-form__template-card-status {
+      text-align: left;
+    }
+  }

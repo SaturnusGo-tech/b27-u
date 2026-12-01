@@ -1,0 +1,33 @@
+.requirements-review-header {
+  display: flex;
+  min-width: 0;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.requirements-review-header__copy {
+  display: flex;
+  min-width: 0;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.requirements-review-header__copy > * {
+  margin: 0;
+}
+
+.requirements-review-header__title {
+  color: var(--g-color-text-primary);
+  letter-spacing: -0.03em;
+}
+
+.requirements-review-header__description {
+  max-width: none;
+  line-height: 24px;
+}
+
+.requirements-review-header__generated-at {
+  line-height: 18px;
+}

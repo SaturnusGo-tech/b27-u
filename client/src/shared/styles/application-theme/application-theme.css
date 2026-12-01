@@ -1,0 +1,433 @@
+:root,
+[data-sova-theme="light"] {
+  --g-color-base-background: #fff;
+  --g-color-base-float: #fff;
+  --g-color-base-modal: var(--g-color-base-background);
+  --g-color-base-generic: rgba(0, 0, 0, 0.05);
+  --g-color-base-generic-hover: rgba(0, 0, 0, 0.08);
+  --g-color-base-simple-hover: rgba(0, 0, 0, 0.05);
+  --g-color-base-selection-solid: #ebf4fe;
+  --g-color-base-selection: rgba(82, 130, 255, 0.3);
+  --g-color-base-selection-hover: rgba(82, 130, 255, 0.4);
+
+  --g-color-line-generic: rgba(0, 0, 0, 0.1);
+  --g-color-line-generic-hover: rgba(0, 0, 0, 0.18);
+  --g-color-line-generic-active: rgba(0, 0, 0, 0.25);
+  --g-color-line-generic-accent: var(--g-color-line-generic);
+
+  --g-color-text-primary: rgba(0, 0, 0, 0.85);
+  --g-color-text-complementary: rgba(0, 0, 0, 0.7);
+  --g-color-text-secondary: rgba(0, 0, 0, 0.5);
+  --g-color-text-hint: rgba(0, 0, 0, 0.45);
+  --g-color-text-light-primary: rgba(255, 255, 255, 0.9);
+  --g-color-text-light-secondary: rgba(255, 255, 255, 0.7);
+
+  --g-color-text-link: #027bf3;
+  --g-color-text-link-hover: #004080;
+  --g-color-text-brand: #027bf3;
+  --g-color-text-brand-heavy: #004080;
+  --g-color-text-brand-contrast: #fff;
+
+  --g-color-text-info: #4768c2;
+  --g-color-text-info-heavy: #4768c2;
+  --g-color-text-positive: #19bc4d;
+  --g-color-text-positive-heavy: #168a39;
+  --g-color-text-warning: #c0600f;
+  --g-color-text-warning-heavy: #c0600f;
+  --g-color-text-danger: #c0100f;
+  --g-color-text-danger-heavy: #c0100f;
+  --g-color-text-utility: #7551b6;
+  --g-color-text-utility-heavy: #6844a6;
+  --g-color-text-misc: #586a7a;
+  --g-color-text-misc-heavy: #586a7a;
+
+  --g-color-base-brand: #027bf3;
+  --g-color-base-brand-hover: #006ed9;
+  --g-color-line-brand: #027bf3;
+
+  --g-color-base-info-light: rgba(82, 130, 255, 0.3);
+  --g-color-base-info-light-hover: rgba(82, 130, 255, 0.4);
+  --g-color-base-info-medium: #4768c2;
+  --g-color-base-positive-light: rgba(25, 188, 77, 0.12);
+  --g-color-base-positive-light-hover: rgba(25, 188, 77, 0.18);
+  --g-color-base-positive-medium: #19bc4d;
+  --g-color-base-warning-light: rgba(255, 219, 77, 0.7);
+  --g-color-base-warning-light-hover: rgba(255, 219, 77, 0.85);
+  --g-color-base-warning-medium: #c0600f;
+  --g-color-base-danger-light: rgba(255, 4, 0, 0.3);
+  --g-color-base-danger-light-hover: rgba(255, 4, 0, 0.38);
+  --g-color-base-danger-medium: #c0100f;
+  --g-color-base-utility-light: rgba(117, 81, 182, 0.12);
+  --g-color-base-utility-light-hover: rgba(117, 81, 182, 0.18);
+  --g-color-base-utility-medium: #7551b6;
+  --g-color-base-misc-light: rgba(107, 132, 153, 0.12);
+  --g-color-base-misc-light-hover: rgba(107, 132, 153, 0.2);
+  --g-color-base-misc-medium: #586a7a;
+
+  --g-color-sfx-shadow: rgba(0, 0, 0, 0.15);
+  --g-color-sfx-shadow-light: rgba(0, 0, 0, 0.07);
+  --g-color-sfx-veil: rgba(0, 0, 0, 0.55);
+
+  --ib-color-base-generic: rgba(0, 0, 0, 0.05);
+  --ib-color-base-generic-accent: rgba(0, 0, 0, 0.5);
+  --ib-base-text-color: rgba(0, 0, 0, 0.85);
+  --ib-meta-text-color: rgba(0, 0, 0, 0.5);
+  --ib-complementary-text-color: rgba(0, 0, 0, 0.7);
+  --ib-color-divider: rgba(0, 0, 0, 0.1);
+  --ib-base-background-color: #fff;
+  --ib-login-first-letter: #ff0400;
+  --ib-check-circle-icon-color: #19bc4d;
+  --ib-minor-maintenance-main-color: #586a7a;
+  --ib-minor-maintenance-light-color: rgba(107, 132, 153, 0.3);
+  --ib-major-maintenance-main-color: #c0600f;
+  --ib-major-maintenance-light-color: rgba(255, 219, 77, 0.7);
+  --ib-major-maintenance-corner-badge-text-color: #fff;
+  --ib-minor-issue-main-color: #4768c2;
+  --ib-minor-issue-light-color: rgba(82, 130, 255, 0.3);
+  --ib-major-issue-main-color: #c0100f;
+  --ib-major-issue-light-color: rgba(255, 4, 0, 0.3);
+  --ib-corner-badge-text-color: #fff;
+
+  --sova-color-brand-primary: var(--g-color-base-brand);
+  --sova-color-brand-primary-hover: var(--g-color-base-brand-hover);
+  --sova-color-brand-primary-soft: var(--g-color-base-info-light);
+  --sova-color-brand-primary-strong: rgba(2, 123, 243, 0.62);
+
+  --sova-color-brand-quiet: #027bf3;
+  --sova-color-brand-quiet-hover: #004080;
+  --sova-color-brand-quiet-soft: rgba(2, 123, 243, 0.08);
+  --sova-color-brand-quiet-soft-hover: rgba(2, 123, 243, 0.12);
+  --sova-color-brand-quiet-focus: rgba(2, 123, 243, 0.42);
+  --sova-color-brand-quiet-focus-soft: rgba(2, 123, 243, 0.28);
+
+  --sova-color-interaction-hover: var(--g-color-base-simple-hover);
+  --sova-color-interaction-selected: var(--g-color-base-selection);
+  --sova-color-interaction-selected-hover: var(--g-color-base-selection-hover);
+
+  --sova-color-outline-soft: var(--g-color-line-generic);
+  --sova-color-outline-soft-hover: var(--g-color-line-generic-hover);
+  --sova-color-outline-soft-strong: var(--g-color-line-generic-active);
+
+  --sova-color-surface-muted: rgba(0, 0, 0, 0.02);
+  --sova-color-surface-hover: var(--g-color-base-simple-hover);
+  --sova-color-surface-hover-strong: var(--g-color-base-generic-hover);
+  --sova-color-surface-active: rgba(0, 0, 0, 0.1);
+  --sova-color-surface-selection: rgba(2, 123, 243, 0.08);
+  --sova-color-surface-selection-strong: rgba(2, 123, 243, 0.12);
+
+  --sova-color-brand-quiet-indicator: rgba(2, 123, 243, 0.75);
+  --sova-color-brand-quiet-indicator-active: rgba(2, 123, 243, 0.86);
+  --sova-color-brand-primary-focus: rgba(2, 123, 243, 0.34);
+  --sova-color-brand-primary-emphasis: rgba(2, 123, 243, 0.72);
+
+  --sova-color-neutral-button-background: var(--ib-color-base-generic);
+  --sova-color-neutral-button-background-hover: rgba(0, 0, 0, 0.08);
+  --sova-color-neutral-button-border: var(--ib-color-divider);
+
+  --sova-color-neutral-accent: #586a7a;
+  --sova-color-neutral-accent-strong: #444;
+  --sova-color-neutral-accent-soft: rgba(107, 132, 153, 0.12);
+  --sova-color-neutral-accent-soft-hover: rgba(107, 132, 153, 0.2);
+  --sova-color-neutral-accent-selection-hover: rgba(107, 132, 153, 0.24);
+  --sova-color-neutral-accent-focus-soft: rgba(107, 132, 153, 0.26);
+  --sova-color-neutral-accent-focus: rgba(107, 132, 153, 0.34);
+  --sova-color-neutral-accent-focus-visible: rgba(107, 132, 153, 0.36);
+  --sova-color-neutral-accent-focus-emphasis: rgba(107, 132, 153, 0.42);
+
+  --sova-color-status-info: var(--g-color-text-info);
+  --sova-color-status-info-soft-subtle: rgba(82, 130, 255, 0.12);
+  --sova-color-status-info-soft: var(--g-color-base-info-light);
+  --sova-color-status-info-soft-strong: var(--g-color-base-info-light-hover);
+  --sova-color-status-danger: #ff4645;
+  --sova-color-status-danger-strong: var(--g-color-text-danger-heavy);
+  --sova-color-status-danger-soft: var(--g-color-base-danger-light);
+  --sova-color-status-danger-hover-soft: var(--g-color-base-danger-light-hover);
+  --sova-color-status-warning: #f19518;
+  --sova-color-status-warning-strong: var(--g-color-text-warning-heavy);
+  --sova-color-status-warning-text: var(--g-color-text-warning-heavy);
+  --sova-color-status-warning-soft: var(--g-color-base-warning-light);
+  --sova-color-status-warning-emphasis: var(--g-color-text-warning-heavy);
+  --sova-color-status-warning-accent: var(--g-color-base-warning-medium);
+  --sova-color-status-warning-marker: rgba(192, 96, 15, 0.72);
+  --sova-color-status-success: #56bd67;
+  --sova-color-status-success-strong: var(--g-color-text-positive-heavy);
+  --sova-color-status-success-hover: #13883b;
+  --sova-color-status-success-text: var(--g-color-text-positive-heavy);
+  --sova-color-status-success-soft: var(--g-color-base-positive-light);
+  --sova-color-status-success-focus: rgba(25, 188, 77, 0.42);
+  --sova-color-status-success-marker: rgba(25, 188, 77, 0.9);
+  --sova-color-chart-muted: rgba(107, 132, 153, 0.3);
+
+  --sova-color-segment-hover: var(--g-color-base-generic-hover);
+  --sova-color-segment-hover-text: #000;
+  --sova-color-theme-preview-track: #ebf4fe;
+  --sova-color-theme-preview-panel: #fff;
+  --sova-color-theme-preview-sidebar: rgba(0, 0, 0, 0.05);
+
+  --sova-shadow-surface-soft:
+    0 1px 3px rgba(0, 0, 0, 0.06),
+    0 12px 32px rgba(0, 0, 0, 0.08);
+  --sova-shadow-surface-raised:
+    0 1px 3px rgba(0, 0, 0, 0.07),
+    0 18px 42px rgba(0, 0, 0, 0.1);
+  --sova-shadow-surface-floating:
+    0 18px 42px rgba(0, 0, 0, 0.14),
+    0 4px 12px rgba(0, 0, 0, 0.08);
+  --sova-shadow-card-idle: var(--sova-shadow-surface-soft);
+  --sova-shadow-card-lifted: var(--sova-shadow-surface-raised);
+  --sova-shadow-card-completed: var(--sova-shadow-surface-soft);
+  --sova-shadow-panel-balanced: var(--sova-shadow-surface-soft);
+  --sova-shadow-panel-compact: var(--sova-shadow-surface-soft);
+  --sova-shadow-panel-editor: var(--sova-shadow-surface-raised);
+  --sova-shadow-panel-structured: var(--sova-shadow-surface-raised);
+  --sova-shadow-panel-emphasis: var(--sova-shadow-surface-raised);
+  --sova-shadow-panel-table: var(--sova-shadow-surface-soft);
+  --sova-shadow-panel-choice: var(--sova-shadow-surface-soft);
+  --sova-shadow-danger-badge:
+    0 2px 6px rgba(0, 0, 0, 0.12),
+    0 8px 18px rgba(255, 4, 0, 0.22);
+}
+
+[data-sova-theme="dark"],
+.g-root_theme_dark,
+body.g-root_theme_dark {
+  --g-color-private-white-20: rgba(255, 255, 255, 0.02);
+  --g-color-private-white-50: rgba(255, 255, 255, 0.05);
+  --g-color-private-white-70: rgba(255, 255, 255, 0.07);
+  --g-color-private-white-100: rgba(255, 255, 255, 0.1);
+  --g-color-private-white-150: rgba(255, 255, 255, 0.15);
+  --g-color-private-white-200: rgba(255, 255, 255, 0.2);
+  --g-color-private-white-250: rgba(255, 255, 255, 0.25);
+  --g-color-private-white-300: rgba(255, 255, 255, 0.3);
+  --g-color-private-white-350: rgba(255, 255, 255, 0.35);
+  --g-color-private-white-400: rgba(255, 255, 255, 0.4);
+  --g-color-private-white-450: rgba(255, 255, 255, 0.45);
+  --g-color-private-white-500: rgba(255, 255, 255, 0.5);
+  --g-color-private-white-550: rgba(255, 255, 255, 0.55);
+  --g-color-private-white-600: rgba(255, 255, 255, 0.6);
+  --g-color-private-white-650: rgba(255, 255, 255, 0.65);
+  --g-color-private-white-700: rgba(255, 255, 255, 0.7);
+  --g-color-private-white-750: rgba(255, 255, 255, 0.75);
+  --g-color-private-white-800: rgba(255, 255, 255, 0.8);
+  --g-color-private-white-850: rgba(255, 255, 255, 0.85);
+  --g-color-private-white-900: rgba(255, 255, 255, 0.9);
+  --g-color-private-white-950: rgba(255, 255, 255, 0.95);
+  --g-color-private-white-20-solid: #313037;
+  --g-color-private-white-50-solid: #38373d;
+  --g-color-private-white-70-solid: #3c3b41;
+  --g-color-private-white-100-solid: #424147;
+  --g-color-private-white-150-solid: #4d4c52;
+  --g-color-private-white-200-solid: #57565c;
+  --g-color-private-white-250-solid: #616166;
+  --g-color-private-white-300-solid: #6c6b70;
+  --g-color-private-white-350-solid: #77767a;
+  --g-color-private-white-400-solid: #818085;
+  --g-color-private-white-450-solid: #8b8b8f;
+  --g-color-private-white-500-solid: #969699;
+  --g-color-private-white-550-solid: #a0a0a3;
+  --g-color-private-white-600-solid: #ababad;
+  --g-color-private-white-650-solid: #b6b5b8;
+  --g-color-private-white-700-solid: #c0c0c2;
+  --g-color-private-white-750-solid: #cacacc;
+  --g-color-private-white-800-solid: #d5d5d6;
+  --g-color-private-white-850-solid: #dfdfe0;
+  --g-color-private-white-900-solid: #eaeaeb;
+  --g-color-private-white-950-solid: #f5f5f5;
+  --g-color-private-white-1000-solid: #fff;
+  --g-color-private-white-opaque-150: rgba(76, 75, 81, 0.95);
+
+  --g-color-private-black-20: rgba(0, 0, 0, 0.02);
+  --g-color-private-black-50: rgba(0, 0, 0, 0.05);
+  --g-color-private-black-100: rgba(0, 0, 0, 0.1);
+  --g-color-private-black-150: rgba(0, 0, 0, 0.15);
+  --g-color-private-black-200: rgba(0, 0, 0, 0.2);
+  --g-color-private-black-250: rgba(0, 0, 0, 0.25);
+  --g-color-private-black-300: rgba(0, 0, 0, 0.3);
+
+  --g-color-base-background: #2d2c33;
+  --g-color-base-float: #38373d;
+  --g-color-base-modal: var(--g-color-base-background);
+  --g-color-base-generic: rgba(255, 255, 255, 0.1);
+  --g-color-base-generic-hover: rgba(255, 255, 255, 0.15);
+  --g-color-base-simple-hover: rgba(255, 255, 255, 0.05);
+  --g-color-base-selection-solid: #424147;
+  --g-color-base-selection: rgba(99, 143, 255, 0.24);
+  --g-color-base-selection-hover: rgba(99, 143, 255, 0.32);
+
+  --g-color-text-primary: rgba(255, 255, 255, 0.9);
+  --g-color-text-light-primary: rgba(255, 255, 255, 0.9);
+  --g-color-text-complementary: rgba(255, 255, 255, 0.7);
+  --g-color-text-light-complementary: rgba(255, 255, 255, 0.9);
+  --g-color-text-secondary: rgba(255, 255, 255, 0.55);
+  --g-color-text-light-secondary: rgba(255, 255, 255, 0.55);
+  --g-color-text-hint: rgba(255, 255, 255, 0.5);
+
+  --g-color-text-link: #91b3ff;
+  --g-color-text-link-hover: #b6caff;
+  --g-color-text-brand: #91b3ff;
+  --g-color-text-brand-heavy: #b6caff;
+  --g-color-text-brand-contrast: rgba(0, 0, 0, 0.9);
+
+  --g-color-text-info: #638fff;
+  --g-color-text-info-heavy: #91b3ff;
+  --g-color-text-positive: #19bc4d;
+  --g-color-text-positive-heavy: #7cc479;
+  --g-color-text-warning: #ffd01a;
+  --g-color-text-warning-heavy: #ffcb00;
+  --g-color-text-danger: #ea5b58;
+  --g-color-text-danger-heavy: #ef7f7d;
+  --g-color-text-utility: #ec81f8;
+  --g-color-text-utility-heavy: #ec81f8;
+  --g-color-text-misc: #8099b0;
+  --g-color-text-misc-heavy: #a0b3c3;
+
+  --g-color-line-generic: rgba(255, 255, 255, 0.25);
+  --g-color-line-generic-hover: rgba(255, 255, 255, 0.3);
+  --g-color-line-generic-active: rgba(255, 255, 255, 0.4);
+  --g-color-line-generic-accent: var(--g-color-line-generic);
+  --g-color-line-brand: #91b3ff;
+
+  --g-color-base-brand: #638fff;
+  --g-color-base-brand-hover: #7ca2ff;
+  --g-color-base-info-light: rgba(82, 130, 255, 0.25);
+  --g-color-base-info-light-hover: rgba(82, 130, 255, 0.32);
+  --g-color-base-info-medium: #638fff;
+  --g-color-base-positive-light: rgba(25, 188, 77, 0.18);
+  --g-color-base-positive-light-hover: rgba(25, 188, 77, 0.24);
+  --g-color-base-positive-medium: #19bc4d;
+  --g-color-base-warning-light: rgba(255, 203, 0, 0.25);
+  --g-color-base-warning-light-hover: rgba(255, 203, 0, 0.32);
+  --g-color-base-warning-medium: #ffd01a;
+  --g-color-base-danger-light: rgba(232, 73, 69, 0.25);
+  --g-color-base-danger-light-hover: rgba(232, 73, 69, 0.32);
+  --g-color-base-danger-medium: #ea5b58;
+  --g-color-base-utility-light: rgba(236, 129, 248, 0.2);
+  --g-color-base-utility-light-hover: rgba(236, 129, 248, 0.26);
+  --g-color-base-utility-medium: #ec81f8;
+  --g-color-base-misc-light: rgba(128, 153, 176, 0.2);
+  --g-color-base-misc-light-hover: rgba(128, 153, 176, 0.26);
+  --g-color-base-misc-medium: #8099b0;
+
+  --g-color-sfx-shadow: rgba(0, 0, 0, 0.22);
+  --g-color-sfx-shadow-light: rgba(0, 0, 0, 0.12);
+  --g-color-sfx-veil: rgba(0, 0, 0, 0.72);
+
+  --ib-color-base-generic: rgba(255, 255, 255, 0.1);
+  --ib-color-base-generic-accent: rgba(255, 255, 255, 0.5);
+  --ib-base-text-color: rgba(255, 255, 255, 0.85);
+  --ib-meta-text-color: rgba(255, 255, 255, 0.5);
+  --ib-complementary-text-color: rgba(255, 255, 255, 0.7);
+  --ib-color-divider: rgba(255, 255, 255, 0.15);
+  --ib-base-background-color: #2d2c33;
+  --ib-login-first-letter: #ff0400;
+  --ib-check-circle-icon-color: #19bc4d;
+  --ib-minor-maintenance-main-color: #8099b0;
+  --ib-minor-maintenance-light-color: rgba(96, 128, 156, 0.5);
+  --ib-major-maintenance-main-color: #ffd01a;
+  --ib-major-maintenance-light-color: rgba(255, 203, 0, 0.5);
+  --ib-major-maintenance-corner-badge-text-color: rgba(0, 0, 0, 0.9);
+  --ib-minor-issue-main-color: #638fff;
+  --ib-minor-issue-light-color: rgba(82, 130, 255, 0.5);
+  --ib-major-issue-main-color: #ea5b58;
+  --ib-major-issue-light-color: rgba(232, 73, 69, 0.5);
+  --ib-corner-badge-text-color: rgba(255, 255, 255, 0.85);
+
+  --sova-color-brand-primary: var(--g-color-base-brand);
+  --sova-color-brand-primary-hover: var(--g-color-base-brand-hover);
+  --sova-color-brand-primary-soft: var(--g-color-base-info-light);
+  --sova-color-brand-primary-strong: rgba(99, 143, 255, 0.72);
+
+  --sova-color-brand-quiet: var(--g-color-text-info-heavy);
+  --sova-color-brand-quiet-hover: #b6caff;
+  --sova-color-brand-quiet-soft: rgba(99, 143, 255, 0.14);
+  --sova-color-brand-quiet-soft-hover: rgba(99, 143, 255, 0.2);
+  --sova-color-brand-quiet-focus: rgba(145, 179, 255, 0.52);
+  --sova-color-brand-quiet-focus-soft: rgba(145, 179, 255, 0.36);
+
+  --sova-color-interaction-hover: var(--g-color-base-simple-hover);
+  --sova-color-interaction-selected: var(--g-color-base-selection);
+  --sova-color-interaction-selected-hover: var(--g-color-base-selection-hover);
+
+  --sova-color-outline-soft: var(--g-color-line-generic);
+  --sova-color-outline-soft-hover: var(--g-color-line-generic-hover);
+  --sova-color-outline-soft-strong: var(--g-color-line-generic-active);
+
+  --sova-color-surface-muted: rgba(255, 255, 255, 0.02);
+  --sova-color-surface-hover: var(--g-color-base-simple-hover);
+  --sova-color-surface-hover-strong: rgba(255, 255, 255, 0.08);
+  --sova-color-surface-active: rgba(255, 255, 255, 0.11);
+  --sova-color-surface-selection: rgba(99, 143, 255, 0.12);
+  --sova-color-surface-selection-strong: rgba(99, 143, 255, 0.18);
+
+  --sova-color-brand-quiet-indicator: rgba(145, 179, 255, 0.78);
+  --sova-color-brand-quiet-indicator-active: rgba(145, 179, 255, 0.92);
+  --sova-color-brand-primary-focus: rgba(99, 143, 255, 0.46);
+  --sova-color-brand-primary-emphasis: rgba(99, 143, 255, 0.82);
+
+  --sova-color-neutral-button-background: var(--ib-color-base-generic);
+  --sova-color-neutral-button-background-hover: rgba(255, 255, 255, 0.15);
+  --sova-color-neutral-button-border: var(--ib-color-divider);
+
+  --sova-color-neutral-accent: var(--g-color-text-misc);
+  --sova-color-neutral-accent-strong: var(--g-color-text-misc-heavy);
+  --sova-color-neutral-accent-soft: rgba(128, 153, 176, 0.2);
+  --sova-color-neutral-accent-soft-hover: rgba(128, 153, 176, 0.26);
+  --sova-color-neutral-accent-selection-hover: rgba(128, 153, 176, 0.32);
+  --sova-color-neutral-accent-focus-soft: rgba(160, 179, 195, 0.32);
+  --sova-color-neutral-accent-focus: rgba(160, 179, 195, 0.44);
+  --sova-color-neutral-accent-focus-visible: rgba(160, 179, 195, 0.48);
+  --sova-color-neutral-accent-focus-emphasis: rgba(160, 179, 195, 0.54);
+
+  --sova-color-status-info: var(--g-color-text-info);
+  --sova-color-status-info-soft-subtle: rgba(82, 130, 255, 0.18);
+  --sova-color-status-info-soft: var(--g-color-base-info-light);
+  --sova-color-status-info-soft-strong: var(--g-color-base-info-light-hover);
+  --sova-color-status-danger: var(--g-color-text-danger);
+  --sova-color-status-danger-strong: var(--g-color-text-danger-heavy);
+  --sova-color-status-danger-soft: var(--g-color-base-danger-light);
+  --sova-color-status-danger-hover-soft: var(--g-color-base-danger-light-hover);
+  --sova-color-status-warning: var(--g-color-text-warning);
+  --sova-color-status-warning-strong: var(--g-color-text-warning-heavy);
+  --sova-color-status-warning-text: var(--g-color-text-warning-heavy);
+  --sova-color-status-warning-soft: var(--g-color-base-warning-light);
+  --sova-color-status-warning-emphasis: var(--g-color-text-warning-heavy);
+  --sova-color-status-warning-accent: var(--g-color-base-warning-medium);
+  --sova-color-status-warning-marker: rgba(255, 203, 0, 0.84);
+  --sova-color-status-success: var(--g-color-text-positive);
+  --sova-color-status-success-strong: var(--g-color-text-positive-heavy);
+  --sova-color-status-success-hover: #85d783;
+  --sova-color-status-success-text: var(--g-color-text-positive-heavy);
+  --sova-color-status-success-soft: var(--g-color-base-positive-light);
+  --sova-color-status-success-focus: rgba(124, 196, 121, 0.48);
+  --sova-color-status-success-marker: rgba(124, 196, 121, 0.92);
+  --sova-color-chart-muted: #57565c;
+
+  --sova-color-segment-hover: var(--g-color-base-generic);
+  --sova-color-segment-hover-text: var(--g-color-text-primary);
+  --sova-color-theme-preview-track: #313037;
+  --sova-color-theme-preview-panel: #2d2c33;
+  --sova-color-theme-preview-sidebar: #38373d;
+
+  --sova-shadow-surface-soft:
+    0 1px 2px rgba(0, 0, 0, 0.18),
+    0 8px 20px rgba(0, 0, 0, 0.2);
+  --sova-shadow-surface-raised:
+    0 1px 2px rgba(0, 0, 0, 0.2),
+    0 12px 28px rgba(0, 0, 0, 0.24);
+  --sova-shadow-surface-floating:
+    0 12px 30px rgba(0, 0, 0, 0.26),
+    0 2px 8px rgba(0, 0, 0, 0.18);
+  --sova-shadow-card-idle: var(--sova-shadow-surface-soft);
+  --sova-shadow-card-lifted: var(--sova-shadow-surface-raised);
+  --sova-shadow-card-completed: var(--sova-shadow-surface-soft);
+  --sova-shadow-panel-balanced: var(--sova-shadow-surface-soft);
+  --sova-shadow-panel-compact: var(--sova-shadow-surface-soft);
+  --sova-shadow-panel-editor: var(--sova-shadow-surface-raised);
+  --sova-shadow-panel-structured: var(--sova-shadow-surface-raised);
+  --sova-shadow-panel-emphasis: var(--sova-shadow-surface-raised);
+  --sova-shadow-panel-table: var(--sova-shadow-surface-soft);
+  --sova-shadow-panel-choice: var(--sova-shadow-surface-soft);
+  --sova-shadow-danger-badge:
+    0 1px 4px rgba(0, 0, 0, 0.22),
+    0 6px 14px rgba(232, 73, 69, 0.2);
+}

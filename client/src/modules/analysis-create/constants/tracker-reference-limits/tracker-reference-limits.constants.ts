@@ -1,0 +1,1 @@
+export const MAX_TRACKER_REFERENCES = 12;

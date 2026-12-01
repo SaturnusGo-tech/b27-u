@@ -1,0 +1,44 @@
+@media (max-width: 1180px) {
+  .review-dashboard-overview__header {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 720px) {
+  .review-dashboard-overview__sources {
+    width: 100%;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .review-dashboard-overview__source-meta {
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .review-dashboard-overview__source-meta strong,
+  .review-dashboard-overview__source-label,
+  .review-dashboard-overview__source-label-row {
+    text-align: left;
+  }
+
+  .review-dashboard-overview__source-label-row {
+    justify-content: flex-start;
+  }
+
+  .review-dashboard-overview__metric {
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .review-dashboard-overview__metric-value {
+    min-width: 42px;
+    font-size: 28px;
+  }
+
+  .review-dashboard-overview__severity-list {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 9px;
+  }
+}

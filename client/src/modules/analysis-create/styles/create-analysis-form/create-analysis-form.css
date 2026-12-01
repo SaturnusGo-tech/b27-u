@@ -1,0 +1,10 @@
+@import "../create-analysis-form-layout/create-analysis-form-layout.css";
+@import "../create-analysis-form-context/create-analysis-form-context.css";
+@import "../create-analysis-launch-summary/create-analysis-launch-summary.css";
+@import "../create-analysis-form-panels/create-analysis-form-panels.css";
+@import "../create-analysis-template-step/create-analysis-template-step.css";
+@import "../create-analysis-template-dialog/create-analysis-template-dialog.css";
+@import "../create-analysis-template-applicability-dialog/create-analysis-template-applicability-dialog.css";
+@import "../create-analysis-session-preflight-dialog/create-analysis-session-preflight-dialog.css";
+@import "../create-analysis-form-responsive/create-analysis-form-responsive.css";
+@import "../create-analysis-workflow/create-analysis-workflow.css";

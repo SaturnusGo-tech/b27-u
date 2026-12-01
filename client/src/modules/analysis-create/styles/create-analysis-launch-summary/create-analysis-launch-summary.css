@@ -1,0 +1,192 @@
+   .analysis-create-form__launch-summary {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 26px;
+    padding: 24px;
+  }
+  
+  .analysis-create-form__launch-summary-header {
+    display: flex;
+    min-width: 0;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 28px;
+  }
+  
+  .analysis-create-form__launch-summary-header-copy {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 6px;
+  }
+  
+  .analysis-create-form__launch-summary-kicker,
+  .analysis-create-form__launch-summary-title {
+    min-width: 0;
+    margin: 0;
+  }
+  
+  .analysis-create-form__launch-summary-title {
+    color: var(--g-color-text-primary);
+  }
+  
+  .analysis-create-form__launch-summary-layout {
+    display: grid;
+    min-width: 0;
+    grid-template-columns: minmax(0, 1.35fr) minmax(290px, 0.85fr);
+    gap: 32px;
+  }
+  
+  .analysis-create-form__launch-summary-primary {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 24px;
+    padding-right: 32px;
+    border-right: 1px solid var(--g-color-line-generic);
+    box-sizing: border-box;
+  }
+  
+  .analysis-create-form__launch-highlight {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .analysis-create-form__launch-highlight-label {
+    display: inline-flex;
+    min-width: 0;
+    align-items: center;
+    gap: 6px;
+  }
+  
+  .analysis-create-form__launch-highlight-value {
+    min-width: 0;
+    max-width: 720px;
+    margin: 0;
+    color: var(--g-color-text-primary);
+    line-height: 24px;
+    overflow-wrap: anywhere;
+  }
+  
+  .analysis-create-form__launch-summary-meta {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    margin: 0;
+  }
+  
+  .analysis-create-form__launch-summary-meta-row {
+    display: flex;
+    min-width: 0;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 22px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--g-color-line-generic);
+  }
+  
+  .analysis-create-form__launch-summary-meta-row:first-child {
+    padding-top: 2px;
+  }
+  
+  .analysis-create-form__launch-summary-meta-row:last-child {
+    padding-bottom: 2px;
+    border-bottom: 0;
+  }
+  
+  .analysis-create-form__launch-summary-meta-row dt,
+  .analysis-create-form__launch-summary-meta-row dd {
+    min-width: 0;
+    margin: 0;
+  }
+  
+  .analysis-create-form__launch-summary-meta-row dt {
+    flex: 0 0 auto;
+  }
+  
+  .analysis-create-form__launch-summary-meta-row dd {
+    max-width: 220px;
+    text-align: right;
+    overflow-wrap: anywhere;
+  }
+  
+  .analysis-create-form__summary-parameters-button {
+    flex: 0 0 auto;
+  
+    --g-color-base-brand: var(--sova-color-brand-primary);
+    --g-color-base-brand-hover: var(--sova-color-brand-primary);
+    --g-color-line-brand: var(--sova-color-brand-primary);
+    --g-color-text-brand: var(--sova-color-brand-primary);
+    --g-color-text-brand-contrast: rgb(255, 255, 255);
+  }
+  
+  .analysis-create-form__summary-parameters-content {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: rgb(255, 255, 255);
+  }
+  
+  .analysis-create-form__summary-parameters-icon {
+    color: rgb(255, 255, 255);
+  }
+  
+  @media (max-width: 980px) {
+    .analysis-create-form__launch-summary {
+      gap: 22px;
+    }
+  
+    .analysis-create-form__launch-summary-layout {
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+  
+    .analysis-create-form__launch-summary-primary {
+      gap: 20px;
+      padding-right: 0;
+      padding-bottom: 24px;
+      border-right: 0;
+      border-bottom: 1px solid var(--g-color-line-generic);
+    }
+  
+    .analysis-create-form__launch-summary-meta-row dd {
+      max-width: none;
+    }
+  }
+  
+  @media (max-width: 760px) {
+    .analysis-create-form__launch-summary {
+      gap: 20px;
+      padding: 18px;
+    }
+  
+    .analysis-create-form__launch-summary-header {
+      flex-direction: column;
+      gap: 16px;
+    }
+  
+    .analysis-create-form__summary-parameters-button {
+      width: 100%;
+    }
+  
+    .analysis-create-form__summary-parameters-content {
+      justify-content: center;
+    }
+  
+    .analysis-create-form__launch-highlight-value {
+      line-height: 23px;
+    }
+  
+    .analysis-create-form__launch-summary-meta-row {
+      flex-direction: column;
+      gap: 5px;
+      padding: 12px 0;
+    }
+  
+    .analysis-create-form__launch-summary-meta-row dd {
+      text-align: left;
+    }
+  }

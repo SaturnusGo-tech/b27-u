@@ -1,0 +1,181 @@
+.review-questions-panel {
+  display: grid;
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  align-self: stretch;
+  grid-template-columns: minmax(220px, 0.28fr) minmax(0, 1fr);
+  gap: 34px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  box-sizing: border-box;
+}
+
+.review-questions-panel__header {
+  display: flex;
+  min-width: 0;
+  align-self: start;
+  flex-direction: column;
+  gap: 14px;
+  padding-top: 4px;
+}
+
+.review-questions-panel__count {
+  display: block;
+  color: var(--g-color-text-primary);
+  font-size: 72px;
+  font-weight: 600;
+  line-height: 64px;
+  letter-spacing: -0.08em;
+}
+
+.review-questions-panel__copy {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.review-questions-panel__title,
+.review-questions-panel__description {
+  margin: 0;
+}
+
+.review-questions-panel__title {
+  color: var(--g-color-text-primary);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: 0;
+}
+
+.review-questions-panel__description {
+  max-width: 240px;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+}
+
+.review-questions-panel__list {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  margin: 0;
+  padding: 0 0 0 28px;
+  border-left: 1px solid var(--g-color-line-generic);
+  list-style: none;
+}
+
+.review-questions-panel__item {
+  position: relative;
+  min-width: 0;
+}
+
+.review-questions-panel__item:first-child .review-questions-panel__row {
+  padding-top: 0;
+}
+
+.review-questions-panel__item + .review-questions-panel__item {
+  border-top: 1px solid var(--g-color-line-generic);
+}
+
+.review-questions-panel__row {
+  position: relative;
+  display: grid;
+  width: 100%;
+  min-width: 0;
+  grid-template-columns: 44px minmax(0, 1fr) 18px;
+  align-items: start;
+  gap: 22px;
+  padding: 24px 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  text-align: left;
+}
+
+.review-questions-panel__rail {
+  position: absolute;
+  top: 31px;
+  left: -33px;
+  width: 9px;
+  height: 9px;
+  border: 2px solid var(--g-color-base-background);
+  border-radius: 50%;
+  background: var(--g-color-text-secondary);
+  box-sizing: border-box;
+  transition: background-color 140ms ease;
+}
+
+.review-questions-panel__item:first-child .review-questions-panel__rail {
+  top: 7px;
+}
+
+.review-questions-panel__row:hover .review-questions-panel__question,
+.review-questions-panel__row:focus-visible .review-questions-panel__question {
+  color: var(--sova-color-status-info);
+}
+
+.review-questions-panel__row:hover .review-questions-panel__rail,
+.review-questions-panel__row:focus-visible .review-questions-panel__rail {
+  background: var(--sova-color-status-info);
+}
+
+.review-questions-panel__row:hover .review-questions-panel__chevron,
+.review-questions-panel__row:focus-visible .review-questions-panel__chevron {
+  border-color: var(--sova-color-status-info);
+  transform: translateX(2px) rotate(-45deg);
+}
+
+.review-questions-panel__row:focus-visible {
+  outline: 2px solid var(--sova-color-status-info);
+  outline-offset: 8px;
+  border-radius: 12px;
+}
+
+.review-questions-panel__index {
+  color: var(--g-color-text-secondary);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 18px;
+  letter-spacing: 0.08em;
+}
+
+.review-questions-panel__row-main {
+  display: flex;
+  min-width: 0;
+  max-width: none;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.review-questions-panel__question {
+  color: var(--g-color-text-primary);
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: -0.01em;
+  transition: color 140ms ease;
+}
+
+.review-questions-panel__rationale {
+  max-width: 840px;
+  color: var(--g-color-text-secondary);
+  font-size: 14px;
+  line-height: 22px;
+  overflow-wrap: break-word;
+}
+
+.review-questions-panel__chevron {
+  width: 10px;
+  height: 10px;
+  justify-self: end;
+  margin-top: 7px;
+  border-right: 2px solid var(--g-color-text-secondary);
+  border-bottom: 2px solid var(--g-color-text-secondary);
+  transform: rotate(-45deg);
+  transition: border-color 140ms ease, transform 140ms ease;
+}

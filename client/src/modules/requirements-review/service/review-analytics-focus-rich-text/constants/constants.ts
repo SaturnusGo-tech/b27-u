@@ -1,0 +1,10 @@
+export const MIN_TABLE_COLUMNS = 2;
+export const MAX_TABLE_COLUMNS = 8;
+export const MIN_TABLE_PIPES = 3;
+export const MIN_HEADERLESS_TABLE_CELLS = 8;
+export const MIN_LOOSE_TABLE_CELLS = 4;
+export const BROKEN_OBJECT_TOKEN_PATTERN = /\[object Object\]/g;
+export const COLLAPSED_SHEET_PREFIX_PATTERN = /^(?<caption>(?:Лист|Sheet)\s*:\s*\S+)\s+(?<body>.+)$/iu;
+export const TRAILING_ROW_START_PATTERN = /^(?<header>.+?)\s+(?<value>\d{11,14})$/u;
+export const LONG_NUMBER_ROW_START_PATTERN = /\b\d{11,14}\b\s*\|/gu;
+export const PHONE_CELL_PATTERN = /(?:\+?\d[\d\s().-]{8,}\d|\b\d{10,14}\b)/u;

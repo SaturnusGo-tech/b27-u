@@ -1,0 +1,633 @@
+   #sova-analysis-requirements-panel-slot,
+   #sova-analysis-language-panel-slot {
+     display: flex;
+     width: 100%;
+     height: 100%;
+     min-width: 0;
+     min-height: 0;
+   }
+   
+   .analysis-create-form__drawer-panel {
+     display: flex;
+     width: 100%;
+     height: 100%;
+     min-width: 0;
+     min-height: 0;
+     flex: 1 1 auto;
+     flex-direction: column;
+     overflow: hidden;
+     background: var(--g-color-base-background);
+     color: var(--g-color-text-primary);
+   }
+   
+   .analysis-create-form__drawer-panel-header {
+     display: flex;
+     width: 100%;
+     min-height: 72px;
+     flex: 0 0 auto;
+     align-items: center;
+     padding: 0 32px;
+     border-bottom: 1px solid var(--g-color-line-generic);
+     box-sizing: border-box;
+   }
+   
+   .analysis-create-form__drawer-panel-content {
+     display: flex;
+     width: 100%;
+     min-width: 0;
+     min-height: 0;
+     flex: 1 1 auto;
+     flex-direction: column;
+     overflow-x: hidden;
+     overflow-y: auto;
+     padding: 36px 32px 40px;
+     box-sizing: border-box;
+   }
+   
+  .analysis-create-form__requirements-panel-main {
+     display: flex;
+     width: 100%;
+     max-width: 100%;
+     min-width: 0;
+     flex-direction: column;
+     gap: 34px;
+   }
+   
+   .analysis-create-form__requirements-result {
+     display: flex;
+     width: 100%;
+     max-width: 100%;
+     min-width: 0;
+     flex-direction: column;
+     gap: 18px;
+   }
+   
+   .analysis-create-form__requirements-result-title {
+     margin: 0;
+     color: var(--g-color-text-primary);
+     font-size: 13px;
+     font-weight: 500;
+     line-height: 18px;
+   }
+   
+   .analysis-create-form__requirements-mode-controls {
+     display: flex;
+     width: 100%;
+     max-width: 100%;
+     min-width: 0;
+     flex-direction: column;
+     align-items: flex-start;
+     gap: 10px;
+   }
+   
+   .analysis-create-form__requirements-mode-row {
+     display: inline-flex;
+     max-width: 100%;
+     min-width: 0;
+     height: 32px;
+     align-items: stretch;
+     overflow: hidden;
+     border: 1px solid var(--g-color-line-generic);
+     border-radius: 8px;
+     background: var(--g-color-base-background);
+     box-sizing: border-box;
+   }
+   
+   .analysis-create-form__requirements-mode-row--bottom {
+     width: fit-content;
+   }
+   
+   .analysis-create-form__requirements-mode-option {
+     position: relative;
+     display: inline-flex;
+     min-width: 0;
+     height: 30px;
+     align-items: center;
+     background: transparent;
+     color: var(--g-color-text-primary);
+     transition:
+       background-color 140ms ease,
+       color 140ms ease;
+   }
+   
+   .analysis-create-form__requirements-mode-row--top
+     .analysis-create-form__requirements-mode-option:not(:last-child) {
+     border-right: 1px solid var(--g-color-line-generic);
+   }
+   
+   .analysis-create-form__requirements-mode-option:hover {
+     background: var(--sova-color-interaction-hover);
+   }
+   
+   .analysis-create-form__requirements-mode-option--selected {
+     z-index: 1;
+     background: var(--sova-color-brand-primary-soft);
+   }
+   
+   .analysis-create-form__requirements-mode-option--selected:hover {
+     background: var(--sova-color-brand-primary-soft);
+   }
+   
+   .analysis-create-form__requirements-mode-option--selected::before {
+     position: absolute;
+     inset: -1px;
+     border: 1px solid var(--sova-color-brand-primary);
+     pointer-events: none;
+     content: "";
+   }
+   
+   .analysis-create-form__requirements-mode-row--top
+     .analysis-create-form__requirements-mode-option--selected:first-child::before {
+     border-right: 0;
+     border-radius: 8px 0 0 8px;
+   }
+   
+   .analysis-create-form__requirements-mode-row--top
+     .analysis-create-form__requirements-mode-option--selected:last-child::before {
+     border-left: 0;
+     border-radius: 0 8px 8px 0;
+   }
+   
+   .analysis-create-form__requirements-mode-row--bottom
+     .analysis-create-form__requirements-mode-option--selected::before {
+     border-radius: 8px;
+   }
+   
+   .analysis-create-form__requirements-mode-button {
+     display: inline-flex;
+     min-width: 0;
+     height: 30px;
+     align-items: center;
+     justify-content: center;
+     padding: 0 8px 0 13px;
+     border: 0;
+     background: transparent;
+     color: inherit;
+     cursor: pointer;
+     font: inherit;
+     font-size: 13px;
+     font-weight: 400;
+     line-height: 18px;
+     white-space: nowrap;
+   }
+   
+   .analysis-create-form__requirements-mode-button:focus-visible {
+     z-index: 2;
+     border-radius: 6px;
+     outline: 2px solid var(--g-color-line-focus);
+     outline-offset: -2px;
+   }
+   
+   .analysis-create-form__requirements-mode-label {
+     white-space: nowrap;
+   }
+   
+   .analysis-create-form__requirements-mode-help-mark {
+     flex: 0 0 auto;
+     margin-right: 10px;
+     color: var(--g-color-text-secondary);
+   }
+   
+   .analysis-create-form__requirements-mode-help-popover-shell {
+     --g-popup-background-color: var(--g-color-base-float);
+     --g-popup-border-color: var(--sova-color-neutral-button-border);
+     --g-popup-border-width: 1px;
+     --g-popup-border-radius: 18px;
+   }
+   
+   .analysis-create-form__requirements-mode-help-popover-surface {
+     overflow: hidden;
+     border-radius: 18px;
+   }
+   
+   .analysis-create-form__requirements-mode-help-popover {
+     display: flex;
+     width: min(360px, calc(100vw - 40px));
+     flex-direction: column;
+     gap: 8px;
+   }
+   
+   .analysis-create-form__requirements-mode-help-title {
+     color: var(--g-color-text-primary);
+   }
+   
+   .analysis-create-form__requirements-mode-help-description {
+     line-height: 18px;
+   }
+
+   .analysis-create-form__requirements-template-group {
+     display: flex;
+     width: min(640px, 100%);
+     max-width: 100%;
+     min-width: 0;
+     flex-direction: column;
+     gap: 14px;
+   }
+
+   .analysis-create-form__requirements-template-controls {
+     display: flex;
+     width: 100%;
+     max-width: 100%;
+     min-width: 0;
+     flex-wrap: wrap;
+     align-items: flex-start;
+     gap: 8px;
+   }
+
+   .analysis-create-form__requirements-template-row {
+     width: fit-content;
+     max-width: 100%;
+   }
+
+   .analysis-create-form__requirements-template-row
+     .analysis-create-form__requirements-mode-button {
+     max-width: 100%;
+   }
+
+   .analysis-create-form__requirements-template-row
+     .analysis-create-form__requirements-mode-label {
+     display: block;
+     min-width: 0;
+     max-width: min(320px, calc(100vw - 120px));
+     overflow: hidden;
+     text-overflow: ellipsis;
+   }
+
+   .analysis-create-form__requirements-template-state {
+     display: block;
+     max-width: 560px;
+     line-height: 18px;
+     overflow-wrap: anywhere;
+   }
+
+   .analysis-create-form__requirements-template-error {
+     display: flex;
+     max-width: 100%;
+     min-width: 0;
+     flex-direction: column;
+     align-items: flex-start;
+     gap: 8px;
+   }
+
+   .analysis-create-form__requirements-template-retry {
+     display: inline-flex;
+     align-items: center;
+     padding: 0;
+     border: 0;
+     background: transparent;
+     color: var(--sova-color-brand-primary);
+     cursor: pointer;
+     font: inherit;
+     font-size: 13px;
+     font-weight: 500;
+     line-height: 18px;
+   }
+
+   .analysis-create-form__requirements-template-retry:hover {
+     color: var(--sova-color-brand-primary-hover);
+   }
+   
+   .analysis-create-form__requirements-publication-group {
+     display: flex;
+     width: min(640px, 100%);
+     max-width: 100%;
+     min-width: 0;
+     flex-direction: column;
+     gap: 22px;
+   }
+
+   .analysis-create-form__requirements-group-header {
+     display: flex;
+     min-width: 0;
+     flex-direction: column;
+     gap: 5px;
+   }
+
+   .analysis-create-form__requirements-group-description {
+     display: block;
+     min-width: 0;
+     max-width: 560px;
+     line-height: 18px;
+     overflow-wrap: anywhere;
+   }
+
+   .analysis-create-form__requirements-publication {
+     display: flex;
+     width: 100%;
+     max-width: 100%;
+     min-width: 0;
+     flex-direction: column;
+     gap: 10px;
+   }
+
+   .analysis-create-form__requirements-wiki {
+     display: flex;
+     width: 100%;
+     max-width: 100%;
+     min-width: 0;
+     flex-direction: column;
+     gap: 10px;
+   }
+
+   .analysis-create-form__requirements-subsection-title {
+     display: block;
+     min-width: 0;
+     overflow-wrap: anywhere;
+   }
+   
+   .analysis-create-form__requirements-publication-checkbox {
+     display: inline-flex;
+     width: fit-content;
+     max-width: 100%;
+     min-width: 0;
+     align-items: center;
+     --g-color-base-brand: var(--sova-color-brand-primary);
+     --g-color-base-brand-hover: var(--sova-color-brand-primary);
+     --g-color-line-brand: var(--sova-color-brand-primary);
+     --g-color-text-brand: var(--sova-color-brand-primary);
+     --g-color-text-brand-contrast: rgb(255, 255, 255);
+   }
+   
+   .analysis-create-form__requirements-publication-checkbox
+     .g-control-label__text {
+     min-width: 0;
+   }
+   
+   .analysis-create-form__requirements-publication-label {
+     display: block;
+     min-width: 0;
+     white-space: normal;
+     overflow-wrap: break-word;
+     word-break: normal;
+   }
+
+   .analysis-create-form__wiki-consent-copy {
+     display: flex;
+     min-width: 0;
+     flex-direction: column;
+     gap: 3px;
+   }
+
+   .analysis-create-form__wiki-consent-description {
+     display: block;
+     min-width: 0;
+     max-width: 100%;
+     line-height: 18px;
+     overflow-wrap: anywhere;
+   }
+
+   .analysis-create-form__wiki-fields {
+     display: grid;
+     width: 100%;
+     max-width: 100%;
+     min-width: 0;
+     grid-template-columns: minmax(0, min(100%, 420px));
+     gap: 10px;
+   }
+
+   .analysis-create-form__wiki-field {
+     display: flex;
+     min-width: 0;
+     flex-direction: column;
+     gap: 6px;
+   }
+
+   .analysis-create-form__wiki-field--wide {
+     grid-column: auto;
+   }
+
+   .analysis-create-form__wiki-input,
+   .analysis-create-form__wiki-field .g-select-control,
+   .analysis-create-form__wiki-field .g-text-input {
+     width: 100%;
+     max-width: 100%;
+     min-width: 0;
+   }
+
+   .analysis-create-form__wiki-field .g-text-input__control {
+     min-width: 0;
+     text-overflow: ellipsis;
+   }
+
+   .analysis-create-form__wiki-title-loader {
+     color: var(--sova-color-brand-primary);
+   }
+
+   .analysis-create-form__wiki-root-hot-project,
+   .analysis-create-form__wiki-title-suggest {
+     display: inline-flex;
+     width: fit-content;
+     max-width: 100%;
+     min-width: 0;
+     align-items: baseline;
+     gap: 6px;
+     padding: 0;
+     border: 0;
+     background: transparent;
+     color: var(--g-color-text-secondary);
+     cursor: pointer;
+     font: inherit;
+     font-size: 12px;
+     line-height: 16px;
+     text-align: left;
+   }
+
+   .analysis-create-form__wiki-root-hot-project:hover,
+   .analysis-create-form__wiki-root-hot-project:focus-visible,
+   .analysis-create-form__wiki-title-suggest:hover,
+   .analysis-create-form__wiki-title-suggest:focus-visible {
+     color: var(--sova-color-brand-primary);
+     outline: none;
+   }
+
+   .analysis-create-form__wiki-title-suggest:disabled {
+     color: var(--g-color-text-hint);
+     cursor: default;
+   }
+
+   .analysis-create-form__wiki-root-hot-project-label {
+     flex: 0 0 auto;
+     color: inherit;
+   }
+
+   .analysis-create-form__wiki-root-hot-project-slug {
+     min-width: 0;
+     overflow: hidden;
+     color: var(--g-color-text-primary);
+     font-family: var(--g-font-family-monospace);
+     text-overflow: ellipsis;
+     white-space: nowrap;
+   }
+
+   @media (max-width: 960px) {
+     .analysis-create-form__wiki-fields {
+       grid-template-columns: minmax(0, 1fr);
+     }
+   }
+   
+   .analysis-create-form__requirements-context {
+     display: flex;
+     width: 100%;
+     max-width: 100%;
+     min-width: 0;
+     flex-direction: column;
+     gap: 18px;
+   }
+   
+   .analysis-create-form__requirements-context-row {
+     display: flex;
+     width: 100%;
+     min-width: 0;
+     align-items: flex-start;
+     justify-content: space-between;
+     gap: 24px;
+   }
+   
+   .analysis-create-form__requirements-context-row > :last-child {
+     max-width: 48%;
+     text-align: right;
+     white-space: normal;
+     overflow-wrap: break-word;
+   }
+   
+   .analysis-create-form__language-panel-row {
+     display: flex;
+     width: 100%;
+     max-width: 560px;
+     min-width: 0;
+     align-items: center;
+     justify-content: flex-start;
+     gap: 16px;
+   }
+
+   .analysis-create-form__language-panel-stack {
+     display: flex;
+     width: min(620px, 100%);
+     min-width: 0;
+     flex-direction: column;
+     gap: 28px;
+   }
+   
+   .analysis-create-form__language-panel-label {
+     flex: 0 0 auto;
+     color: var(--g-color-text-primary);
+     font-size: 13px;
+     font-weight: 500;
+     line-height: 18px;
+   }
+   
+   .analysis-create-form__language-segment {
+     display: inline-flex;
+     flex: 0 0 auto;
+     height: 32px;
+     align-items: stretch;
+     overflow: hidden;
+     border: 1px solid var(--g-color-line-generic);
+     border-radius: 8px;
+     background: var(--g-color-base-background);
+     box-sizing: border-box;
+   }
+   
+   .analysis-create-form__language-segment-item {
+     position: relative;
+     display: inline-flex;
+     width: 94px;
+     height: 30px;
+     flex: 0 0 94px;
+     align-items: center;
+     justify-content: center;
+     padding: 0 12px;
+     border: 0;
+     border-right: 1px solid var(--g-color-line-generic);
+     background: transparent;
+     color: var(--g-color-text-primary);
+     cursor: pointer;
+     font: inherit;
+     font-size: 13px;
+     font-weight: 400;
+     line-height: 18px;
+     white-space: nowrap;
+     transition:
+       background-color 140ms ease,
+       color 140ms ease;
+   }
+   
+   .analysis-create-form__language-segment-item:last-child {
+     border-right: 0;
+   }
+   
+   .analysis-create-form__language-segment-item:hover {
+     background: var(--sova-color-interaction-hover);
+   }
+   
+   .analysis-create-form__language-segment-item:focus-visible {
+     z-index: 2;
+     outline: 2px solid var(--g-color-line-focus);
+     outline-offset: -2px;
+   }
+   
+   .analysis-create-form__language-segment-item--selected {
+     z-index: 1;
+     background: var(--sova-color-brand-primary-soft);
+     color: var(--g-color-text-primary);
+   }
+   
+   .analysis-create-form__language-segment-item--selected::before {
+     position: absolute;
+     inset: -1px;
+     border: 1px solid var(--sova-color-brand-primary);
+     pointer-events: none;
+     content: "";
+   }
+   
+   .analysis-create-form__language-segment-item--selected:first-child::before {
+     border-right: 0;
+     border-radius: 8px 0 0 8px;
+   }
+   
+   .analysis-create-form__language-segment-item--selected:last-child::before {
+     border-left: 0;
+     border-radius: 0 8px 8px 0;
+   }
+   
+   .analysis-create-form__language-segment-item--selected:hover {
+     background: var(--sova-color-brand-primary-soft);
+   }
+
+   .analysis-create-form__task-scope-section {
+     display: flex;
+     width: 100%;
+     min-width: 0;
+     flex-direction: column;
+     align-items: flex-start;
+     gap: 14px;
+   }
+
+   .analysis-create-form__task-scope-copy {
+     display: flex;
+     max-width: 560px;
+     flex-direction: column;
+     gap: 5px;
+   }
+
+   .analysis-create-form__task-scope-title {
+     color: var(--g-color-text-primary);
+     font-size: 13px;
+     font-weight: 500;
+     line-height: 18px;
+   }
+
+   .analysis-create-form__task-scope-description {
+     margin: 0;
+     line-height: 18px;
+   }
+
+   .analysis-create-form__task-scope-segment {
+     max-width: 100%;
+   }
+
+   .analysis-create-form__task-scope-segment-item {
+     width: auto;
+     min-width: 112px;
+     flex: 0 0 auto;
+   }

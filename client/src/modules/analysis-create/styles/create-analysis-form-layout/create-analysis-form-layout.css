@@ -1,0 +1,158 @@
+/* client/src/modules/analysis-create/styles/create-analysis-form-layout/create-analysis-form-layout.css */
+
+.analysis-create-form {
+  min-height: calc(100vh - 100px);
+  background: var(--g-color-base-background);
+}
+
+.analysis-create-form__workspace {
+  display: flex;
+  width: 100%;
+  min-height: calc(100vh - 100px);
+  flex-direction: column;
+  gap: 42px;
+  padding: 38px 44px 36px;
+  box-sizing: border-box;
+  background: var(--g-color-base-background);
+}
+
+.analysis-create-form__page-header,
+.analysis-create-form__workflow,
+.analysis-create-form__signature {
+  width: min(1120px, 100%);
+  align-self: center;
+}
+
+.analysis-create-form__page-header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.analysis-create-form__page-header > * {
+  margin: 0;
+}
+
+.analysis-create-form__page-header h1 {
+  color: var(--g-color-text-primary);
+  letter-spacing: -0.03em;
+}
+
+.analysis-create-form__page-header p {
+  max-width: 780px;
+  line-height: 24px;
+}
+
+.analysis-create-form__header-submit-button {
+  --g-button-background-color: var(--g-color-base-generic);
+  --g-button-background-color-hover: var(--g-color-base-generic-hover);
+  --g-button-border-color: var(--g-color-line-generic);
+  --g-button-border-color-hover: var(--g-color-line-generic-hover);
+  --g-button-text-color: var(--g-color-text-primary);
+
+  min-width: 86px;
+}
+
+.analysis-create-form__header-actions {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 8px;
+}
+
+.analysis-create-form__header-submit-content {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.analysis-create-form__header-submit-icon {
+  display: block;
+  color: var(--sova-color-status-success-strong);
+}
+
+.analysis-create-form__workflow {
+  display: flex;
+  flex-direction: column;
+  gap: 38px;
+}
+
+.analysis-create-form__workflow-step {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr);
+  gap: 24px;
+}
+
+.analysis-create-form__step-rail {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-self: stretch;
+}
+
+.analysis-create-form__workflow-step:not(
+    .analysis-create-form__workflow-step--last
+  )
+  .analysis-create-form__step-rail::after {
+  position: absolute;
+  top: 42px;
+  bottom: -38px;
+  left: 50%;
+  width: 1px;
+  background: var(--g-color-line-generic);
+  content: "";
+  transform: translateX(-50%);
+}
+
+.analysis-create-form__step-marker {
+  display: flex;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+}
+
+.analysis-create-form__step-icon {
+  display: block;
+  color: var(--g-color-text-primary);
+}
+
+.analysis-create-form__step-marker--context {
+  background: var(--g-color-base-positive-light);
+}
+
+.analysis-create-form__step-marker--launch {
+  background: var(--g-color-base-warning-light);
+}
+
+.analysis-create-form__step-content {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.analysis-create-form__step-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.analysis-create-form__step-heading > * {
+  margin: 0;
+}
+
+.analysis-create-form__step-heading p {
+  max-width: 780px;
+  line-height: 22px;
+}
+
+.analysis-create-form__context-editor,
+.analysis-create-form__launch-summary {
+  border: 0;
+  border-radius: 20px;
+  background: var(--g-color-base-background);
+  box-shadow: var(--sova-shadow-panel-editor);
+}

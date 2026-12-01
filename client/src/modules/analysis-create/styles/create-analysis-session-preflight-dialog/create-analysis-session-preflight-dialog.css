@@ -1,0 +1,122 @@
+.analysis-create-form__session-preflight-dialog-shell {
+  overflow: hidden;
+  border-radius: 24px;
+  --g-color-base-brand: var(--sova-color-brand-quiet);
+  --g-color-base-brand-hover: var(--sova-color-brand-quiet-hover);
+  --g-color-line-brand: var(--sova-color-brand-quiet);
+  --g-color-text-brand: var(--sova-color-brand-quiet);
+  --g-color-text-brand-contrast: rgb(255, 255, 255);
+}
+
+.analysis-create-form__session-preflight-dialog-modal {
+  --g-modal-border-radius: 24px;
+}
+
+.analysis-create-form__session-preflight-dialog {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.analysis-create-form__session-preflight-description {
+  min-width: 0;
+  max-width: 680px;
+  margin: 0;
+  line-height: 22px;
+}
+
+.analysis-create-form__session-preflight-scopes {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.analysis-create-form__session-version-field {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.analysis-create-form__session-version-input {
+  width: 100%;
+}
+
+.analysis-create-form__session-version-hint {
+  max-width: 620px;
+  line-height: 18px;
+}
+
+.analysis-create-form__session-preflight-scope {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 18px;
+  background: var(--g-color-base-generic);
+}
+
+.analysis-create-form__session-preflight-scope-header {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.analysis-create-form__session-preflight-collision-list {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.analysis-create-form__session-preflight-collision-item {
+  position: relative;
+  min-width: 0;
+  padding-left: 18px;
+  line-height: 22px;
+}
+
+.analysis-create-form__session-preflight-collision-item::before {
+  position: absolute;
+  top: 8px;
+  left: 0;
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--sova-color-brand-quiet-indicator);
+  content: "";
+}
+
+.analysis-create-form__session-preflight-actions {
+  display: flex;
+  min-width: 0;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 8px;
+}
+
+@media (max-width: 760px) {
+  .analysis-create-form__session-preflight-scope-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .analysis-create-form__session-preflight-actions {
+    align-items: stretch;
+    flex-direction: column-reverse;
+  }
+
+  .analysis-create-form__session-preflight-actions > * {
+    width: 100%;
+  }
+}

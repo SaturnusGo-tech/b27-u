@@ -1,0 +1,430 @@
+.analysis-visual-trace {
+  position: relative;
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+}
+
+.analysis-visual-trace__trigger {
+  flex: 0 0 auto;
+  display: inline-flex;
+  width: auto;
+  min-width: 0;
+  height: auto;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--g-color-text-secondary);
+  cursor: pointer;
+  line-height: 0;
+}
+
+.analysis-visual-trace__trigger:hover {
+  color: var(--sova-color-brand-primary);
+}
+
+.analysis-visual-trace__trigger:focus-visible {
+  outline: 2px solid var(--sova-color-brand-primary);
+  outline-offset: 4px;
+}
+
+.analysis-visual-trace__panel {
+  position: fixed;
+  top: 64px;
+  right: 20px;
+  z-index: 40;
+  display: grid;
+  grid-template-rows: auto auto;
+  width: clamp(560px, 44vw, 920px);
+  height: auto;
+  max-height: calc(100vh - 88px);
+  overflow: hidden;
+  border: 1px solid var(--g-color-line-generic);
+  border-radius: 18px;
+  background: var(--g-color-base-background);
+  box-shadow: 0 18px 54px rgb(0 0 0 / 24%);
+  /* Плавное «прилипание» к углу после отпускания мыши. */
+  transition:
+    top 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+    left 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Во время перетаскивания окно следует за курсором без задержки. */
+.analysis-visual-trace__panel_dragging {
+  transition: none;
+}
+
+.analysis-visual-trace__panel_pip-hidden {
+  top: 64px !important;
+  right: auto !important;
+  left: 20px !important;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate3d(-120vw, 0, 0);
+}
+
+.analysis-visual-trace__panel_expanded {
+  top: var(--analysis-visual-trace-expanded-top, 8px) !important;
+  right: auto !important;
+  bottom: auto !important;
+  left: var(
+    --analysis-visual-trace-expanded-left,
+    calc(var(--gn-aside-header-size, 56px) + 8px)
+  ) !important;
+  width: var(
+    --analysis-visual-trace-expanded-width,
+    calc(100vw - var(--gn-aside-header-size, 56px) - 18px)
+  );
+  height: var(--analysis-visual-trace-expanded-height, calc(100vh - 18px));
+  max-height: calc(100vh - 16px);
+  grid-template-rows: auto minmax(0, 1fr);
+  border-radius: 20px;
+  box-shadow: 0 22px 64px rgb(0 0 0 / 28%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .analysis-visual-trace__panel {
+    transition: none;
+  }
+}
+
+/* ── Минимальная шапка ─────────────────────────────────────────────── */
+.analysis-visual-trace__header {
+  display: flex;
+  min-width: 0;
+  min-height: 36px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 0 10px 0 14px;
+  border-bottom: 1px solid var(--g-color-line-generic);
+  background: var(--g-color-base-background);
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+
+.analysis-visual-trace__header_dragging {
+  cursor: grabbing;
+}
+
+.analysis-visual-trace__header_expanded {
+  min-height: 42px;
+}
+
+.analysis-visual-trace__title-copy {
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Визуальный «хват» для перетаскивания. */
+.analysis-visual-trace__drag-grip {
+  flex: 0 0 auto;
+  width: 16px;
+  height: 8px;
+  background-image: radial-gradient(
+    currentColor 1px,
+    transparent 1.4px
+  );
+  background-size: 4px 4px;
+  background-position: center;
+  color: var(--g-color-text-hint);
+  opacity: 0.7;
+}
+
+.analysis-visual-trace__title {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.analysis-visual-trace__actions {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 10px;
+  /* Кнопки кликабельны и не таскают окно. */
+  cursor: default;
+}
+
+.analysis-visual-trace__pip-action {
+  display: inline-flex;
+  width: 28px;
+  height: 28px;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--g-color-text-primary);
+  cursor: pointer;
+}
+
+.analysis-visual-trace__pip-action:hover {
+  color: var(--sova-color-brand-primary);
+}
+
+.analysis-visual-trace__pip-action[data-active="true"] {
+  color: var(--sova-color-brand-primary);
+}
+
+.analysis-visual-trace__pip-action[data-error="true"] {
+  color: var(--g-color-text-danger);
+}
+
+.analysis-visual-trace__pip-action:disabled {
+  color: var(--g-color-text-hint);
+  cursor: default;
+  opacity: 0.45;
+}
+
+.analysis-visual-trace__pip-action svg {
+  flex: 0 0 auto;
+}
+
+.analysis-visual-trace__pip-error {
+  display: inline-block;
+  max-width: 180px;
+  overflow: hidden;
+  color: var(--g-color-text-danger);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.analysis-visual-trace__thoughts-header-action {
+  display: inline-flex;
+  min-height: 28px;
+  align-items: center;
+  gap: 6px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--g-color-text-primary);
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.analysis-visual-trace__thoughts-header-action:hover {
+  color: var(--sova-color-brand-primary);
+}
+
+.analysis-visual-trace__thoughts-header-action svg {
+  flex: 0 0 auto;
+}
+
+/* ── Вьюпорт кадра ─────────────────────────────────────────────────── */
+.analysis-visual-trace__viewport {
+  min-height: 0;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--g-color-base-background);
+  overflow: hidden;
+}
+
+.analysis-visual-trace__panel_expanded .analysis-visual-trace__viewport {
+  height: 100%;
+  aspect-ratio: auto;
+}
+
+/* Контейнер stream renderer-а. Canvas внутри не размонтируется между кадрами. */
+.analysis-visual-trace__frames {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: var(--g-color-base-background);
+}
+
+.analysis-visual-trace__panel_expanded .analysis-visual-trace__frames {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+}
+
+.analysis-visual-trace__empty {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  min-height: 220px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 24px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.analysis-visual-trace__empty-hint {
+  max-width: 280px;
+  line-height: 16px;
+}
+
+@media (max-width: 720px) {
+  /* На узких экранах окно растягивается на всю ширину; перебиваем inline-стиль
+     позиции (top/left), который остаётся после перетаскивания на десктопе. */
+  .analysis-visual-trace__panel {
+    top: 82px !important;
+    right: 12px !important;
+    left: 12px !important;
+    width: auto;
+    height: min(70vh, 620px);
+  }
+
+  .analysis-visual-trace__panel_expanded {
+    top: var(--analysis-visual-trace-expanded-top, 8px) !important;
+    right: auto !important;
+    bottom: auto !important;
+    left: var(--analysis-visual-trace-expanded-left, 8px) !important;
+    width: var(--analysis-visual-trace-expanded-width, calc(100vw - 16px));
+    height: var(--analysis-visual-trace-expanded-height, calc(100vh - 16px));
+    max-height: calc(100vh - 16px);
+  }
+}
+
+/* Финальный экран: «Sova завершает анализ и готовит требования». Показывается,
+   когда агентская часть анализа завершена (snapshot.state === "finishing"). */
+.analysis-visual-trace__finishing {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  width: 100%;
+  height: 100%;
+  padding: 32px;
+  box-sizing: border-box;
+  background: #ffffff;
+  text-align: center;
+}
+
+.analysis-visual-trace__finishing-logo {
+  width: 96px;
+  height: auto;
+}
+
+.analysis-visual-trace__finishing-text {
+  display: block;
+  width: min(360px, 100%);
+  max-width: calc(100% - 24px);
+  color: #1a1a1a;
+  line-height: 22px;
+  text-align: center;
+}
+
+/* ── Stream renderer: one stable canvas, decode-before-swap, no <img> remounts ── */
+.analysis-visual-trace__canvas-wrap {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  background: #080a0f;
+}
+
+.analysis-visual-trace__canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: #080a0f;
+}
+
+.analysis-visual-trace__canvas-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.analysis-visual-trace__cursor {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  color: rgba(48, 108, 227, 0.96);
+  filter:
+    drop-shadow(0 0 0.5px rgb(255 255 255 / 90%))
+    drop-shadow(0 5px 12px rgb(0 0 0 / 42%));
+  transform: translate(-4px, -3px);
+  transition:
+    left 0.18s linear,
+    top 0.18s linear;
+}
+
+.analysis-visual-trace__cursor svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.analysis-visual-trace__thoughts-footer {
+  position: relative;
+  display: grid;
+  align-content: center;
+  gap: 8px;
+  height: 126px;
+  min-height: 0;
+  padding: 16px 18px 18px;
+  border-top: 1px solid rgb(255 255 255 / 12%);
+  background:
+    linear-gradient(180deg, rgb(13 16 24 / 82%), rgb(8 10 16 / 96%));
+  box-shadow: 0 -18px 46px rgb(0 0 0 / 22%);
+  backdrop-filter: blur(16px);
+  box-sizing: border-box;
+  color: rgb(255 255 255 / 94%);
+}
+
+[data-sova-theme="dark"] .analysis-visual-trace__thoughts-footer,
+.g-root_theme_dark .analysis-visual-trace__thoughts-footer,
+body.g-root_theme_dark .analysis-visual-trace__thoughts-footer {
+  border-top-color: rgb(255 255 255 / 10%);
+  background:
+    linear-gradient(180deg, rgb(35 35 41 / 86%), rgb(28 28 33 / 96%));
+  box-shadow: 0 -18px 42px rgb(0 0 0 / 34%);
+}
+
+.analysis-visual-trace__thoughts-meta {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: rgb(255 255 255 / 64%);
+  text-align: center;
+}
+
+.analysis-visual-trace__thoughts-text {
+  display: block;
+  width: min(760px, 100%);
+  max-height: 6.2em;
+  margin: 0 auto;
+  overflow: hidden;
+  color: inherit;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  text-align: center;
+  white-space: normal;
+}
+
+.analysis-visual-trace__stream-waiting {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 24px;
+  box-sizing: border-box;
+  background: var(--g-color-base-background);
+  text-align: center;
+  pointer-events: none;
+}

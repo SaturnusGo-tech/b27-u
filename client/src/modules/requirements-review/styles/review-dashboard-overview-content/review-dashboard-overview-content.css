@@ -1,0 +1,121 @@
+.review-dashboard-overview__metric-strip {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  flex-direction: column;
+  border-top: 1px solid var(--g-color-line-generic);
+}
+
+.review-dashboard-overview__metric {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--g-color-line-generic);
+}
+
+.review-dashboard-overview__metric-copy {
+  display: flex;
+  min-width: 0;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.review-dashboard-overview__metric-label,
+.review-dashboard-overview__metric-caption {
+  min-width: 0;
+  text-align: left;
+}
+
+.review-dashboard-overview__metric-label {
+  color: var(--g-color-text-primary);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.review-dashboard-overview__metric-caption {
+  color: var(--g-color-text-secondary);
+  font-size: 13px;
+  line-height: 18px;
+}
+
+.review-dashboard-overview__metric-value {
+  min-width: 44px;
+  flex: 0 0 auto;
+  color: var(--g-color-text-primary);
+  font-size: clamp(20px, 1.7vw, 26px);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  text-align: right;
+}
+
+.review-dashboard-overview__severity-list {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px 26px;
+  padding-top: 2px;
+}
+
+.review-dashboard-overview__severity-item {
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+  gap: 10px;
+  color: var(--g-color-text-secondary);
+}
+
+.review-dashboard-overview__severity-mark {
+  width: 22px;
+  height: 3px;
+  flex: 0 0 auto;
+  border-radius: 999px;
+  background: var(--g-color-text-secondary);
+}
+
+.review-dashboard-overview__severity-item--critical
+  .review-dashboard-overview__severity-mark {
+  background: var(--sova-color-status-danger);
+}
+
+.review-dashboard-overview__severity-item--high
+  .review-dashboard-overview__severity-mark {
+  background: var(--sova-color-status-warning);
+}
+
+.review-dashboard-overview__severity-item--medium
+  .review-dashboard-overview__severity-mark {
+  background: var(--sova-color-status-info);
+}
+
+.review-dashboard-overview__severity-item--low
+  .review-dashboard-overview__severity-mark {
+  background: var(--sova-color-status-success);
+}
+
+.review-dashboard-overview__severity-copy {
+  display: inline-flex;
+  min-width: 0;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.review-dashboard-overview__severity-label,
+.review-dashboard-overview__severity-value {
+  color: var(--g-color-text-secondary);
+  font-size: 13px;
+  line-height: 18px;
+}
+
+.review-dashboard-overview__severity-value {
+  font-weight: 600;
+}

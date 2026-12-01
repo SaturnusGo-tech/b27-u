@@ -1,0 +1,907 @@
+   .analysis-progress-listing {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 22px;
+  }
+  
+  .analysis-progress-listing__header {
+    display: flex;
+    min-width: 0;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 22px;
+  }
+  
+  .analysis-progress-listing__copy {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 6px;
+  }
+  
+  .analysis-progress-listing__copy > * {
+    margin: 0;
+  }
+  
+  .analysis-progress-listing__title {
+    color: var(--g-color-text-primary);
+    letter-spacing: -0.02em;
+  }
+  
+  .analysis-progress-listing__description {
+    max-width: 760px;
+    line-height: 22px;
+  }
+  
+  .analysis-progress-listing__count {
+    flex: 0 0 auto;
+    color: var(--g-color-text-secondary);
+    font-size: 13px;
+    line-height: 20px;
+  }
+  
+  .analysis-progress-listing__toolbar {
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  
+  .analysis-progress-listing__search {
+    width: min(320px, 100%);
+  }
+  
+  .analysis-progress-listing__select {
+    width: 220px;
+    min-width: 0;
+    --g-select-focus-outline-color: var(--sova-color-neutral-accent-focus);
+  }
+  
+  .analysis-progress-listing__select-popup {
+    --g-color-base-selection: var(--sova-color-neutral-accent-soft-hover);
+    --g-color-base-selection-hover: var(
+      --sova-color-neutral-accent-selection-hover
+    );
+    overflow: hidden;
+    border-radius: 14px;
+  }
+  
+  .analysis-progress-listing__table-shell {
+    width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    border-radius: 18px;
+    background: var(--g-color-base-background);
+    box-shadow: var(--sova-shadow-panel-table);
+  }
+  
+  .analysis-progress-listing__table {
+    width: 100%;
+    min-width: 0;
+  }
+  
+  .analysis-progress-listing__table table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+  }
+  
+  .analysis-progress-listing__sequence {
+    color: var(--g-color-text-secondary);
+    font-family: var(--g-font-family-monospace);
+    font-size: 13px;
+    line-height: 20px;
+  }
+  
+  .analysis-progress-listing__stage {
+    display: inline-flex;
+    width: 100%;
+    min-width: 0;
+    align-items: flex-start;
+    gap: 8px;
+    padding-left: 180px;
+    color: var(--g-color-text-primary);
+    font-weight: 500;
+    line-height: 22px;
+    white-space: normal;
+    overflow-wrap: break-word;
+  }
+
+  .analysis-progress-listing__stage-label {
+    min-width: 0;
+    overflow-wrap: break-word;
+  }
+
+  .analysis-progress-listing__vlm-help {
+    display: inline-flex;
+    width: 22px;
+    height: 22px;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--g-color-text-secondary);
+    cursor: help;
+  }
+
+  .analysis-progress-listing__vlm-help:hover,
+  .analysis-progress-listing__vlm-help:focus-visible {
+    color: var(--sova-color-status-info);
+    background: var(--sova-color-status-info-soft);
+    outline: none;
+  }
+
+  .analysis-progress-listing__vlm-popover {
+    --g-popup-background-color: var(--g-color-base-float);
+    --g-popup-border-color: var(--sova-color-neutral-button-border);
+    --g-popup-border-width: 1px;
+    --g-popup-border-radius: 18px;
+    --g-popover-max-width: 580px;
+    overflow: hidden;
+    border: 1px solid var(--sova-color-neutral-button-border);
+    border-radius: 18px;
+    box-shadow: var(--sova-shadow-surface-floating);
+  }
+
+  .analysis-progress-listing__vlm-popover-content {
+    display: flex;
+    width: min(580px, calc(100vw - 48px));
+    max-height: min(620px, calc(100vh - 120px));
+    flex-direction: column;
+    gap: 14px;
+    overflow-y: auto;
+    padding: 16px;
+    box-sizing: border-box;
+    background: var(--g-color-base-float);
+  }
+
+  .analysis-progress-listing__vlm-source-card {
+    display: grid;
+    width: 100%;
+    min-width: 0;
+    grid-template-columns: 34px minmax(0, 1fr) 16px;
+    align-items: center;
+    gap: 11px;
+    padding: 9px 10px;
+    border: 1px solid color-mix(in srgb, var(--g-color-line-generic) 74%, transparent);
+    border-radius: 15px;
+    color: inherit;
+    text-decoration: none;
+    box-sizing: border-box;
+    background: color-mix(
+      in srgb,
+      var(--sova-color-brand-quiet-soft) 42%,
+      transparent
+    );
+  }
+
+  .analysis-progress-listing__vlm-source-card--link {
+    transition:
+      background-color 160ms ease,
+      border-color 160ms ease,
+      transform 160ms ease;
+  }
+
+  .analysis-progress-listing__vlm-source-card--link:hover {
+    border-color: color-mix(
+      in srgb,
+      var(--sova-color-status-info) 46%,
+      var(--sova-color-neutral-button-border)
+    );
+    background: var(--sova-color-brand-quiet-soft);
+    transform: translateY(-1px);
+  }
+
+  .analysis-progress-listing__vlm-source-card--link:focus-visible {
+    outline: 2px solid var(--sova-color-brand-quiet-focus);
+    outline-offset: 2px;
+  }
+
+  .analysis-progress-listing__vlm-source-brand {
+    display: inline-flex;
+    width: 34px;
+    min-width: 34px;
+    height: 34px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .analysis-progress-listing__vlm-source-logo {
+    display: block;
+    width: 34px;
+    min-width: 34px;
+    height: 34px;
+    object-fit: contain;
+  }
+
+  .analysis-progress-listing__vlm-source-fallback {
+    display: inline-flex;
+    width: 30px;
+    height: 30px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9px;
+    background: var(--sova-color-status-info-soft);
+    color: var(--sova-color-status-info);
+    font-weight: 700;
+  }
+
+  .analysis-progress-listing__vlm-source-copy {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .analysis-progress-listing__vlm-source-type,
+  .analysis-progress-listing__vlm-source-key {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .analysis-progress-listing__vlm-source-key {
+    color: var(--sova-color-status-info);
+    font-weight: 600;
+  }
+
+  .analysis-progress-listing__vlm-source-chevron {
+    flex: 0 0 auto;
+    color: var(--sova-color-status-info);
+  }
+
+  .analysis-progress-listing__vlm-summary {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .analysis-progress-listing__vlm-popover-title {
+    color: var(--g-color-text-primary);
+    letter-spacing: 0;
+  }
+
+  .analysis-progress-listing__vlm-popover-badges {
+    display: flex;
+    min-width: 0;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .analysis-progress-listing__vlm-popover-badge {
+    display: inline-flex;
+    max-width: 100%;
+    min-width: 0;
+    align-items: center;
+    padding: 3px 8px;
+    border-radius: 999px;
+    background: var(--g-color-base-generic);
+    color: var(--g-color-text-secondary);
+    font-size: 12px;
+    line-height: 16px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .analysis-progress-listing__vlm-popover-section {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 8px;
+    padding-top: 13px;
+    border-top: 1px solid var(--g-color-line-generic);
+  }
+
+  .analysis-progress-listing__vlm-section-label {
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+  }
+
+  .analysis-progress-listing__vlm-markdown {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 8px;
+    color: var(--g-color-text-secondary);
+    font-size: 14px;
+    line-height: 21px;
+  }
+
+  .analysis-progress-listing__vlm-markdown--ocr {
+    color: var(--g-color-text-secondary);
+    font-family: var(--g-font-family-monospace);
+    font-size: 12px;
+    line-height: 18px;
+  }
+
+  .analysis-progress-listing__vlm-markdown--context {
+    padding: 10px 11px;
+    border-radius: 13px;
+    background: color-mix(
+      in srgb,
+      var(--sova-color-brand-quiet-soft) 38%,
+      transparent
+    );
+    color: var(--g-color-text-secondary);
+    font-size: 13px;
+    line-height: 19px;
+  }
+
+  .analysis-progress-listing__vlm-markdown--observation {
+    gap: 10px;
+    color: var(--g-color-text-complementary);
+  }
+
+  .analysis-progress-listing__vlm-markdown em {
+    font-style: normal;
+  }
+
+  .analysis-progress-listing__vlm-paragraph {
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .analysis-progress-listing__vlm-list {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 7px;
+    margin: 0;
+    padding: 0 0 0 18px;
+  }
+
+  .analysis-progress-listing__vlm-list li {
+    padding-left: 2px;
+    overflow-wrap: anywhere;
+  }
+
+  .analysis-progress-listing__vlm-inline-link {
+    color: inherit;
+    font-weight: 500;
+    text-decoration: underline;
+    text-decoration-color: color-mix(in srgb, currentColor 42%, transparent);
+    text-underline-offset: 2px;
+    overflow-wrap: anywhere;
+  }
+
+  .analysis-progress-listing__vlm-inline-link:hover {
+    color: var(--g-color-text-primary);
+    text-decoration-color: currentColor;
+  }
+
+  .analysis-progress-listing__vlm-image-preview {
+    display: flex;
+    min-width: 0;
+    max-width: min(100%, 620px);
+    flex-direction: column;
+    gap: 6px;
+    margin: 8px 0 0;
+    padding-left: 34px;
+    box-sizing: border-box;
+  }
+
+  .analysis-progress-listing__vlm-image-link {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    overflow: hidden;
+    padding: 0;
+    appearance: none;
+    border: 1px solid color-mix(in srgb, var(--g-color-line-generic) 72%, transparent);
+    border-radius: 8px;
+    background: var(--g-color-base-generic);
+    color: inherit;
+    cursor: zoom-in;
+    font: inherit;
+    text-align: left;
+  }
+
+  .analysis-progress-listing__vlm-image-link:hover {
+    border-color: color-mix(in srgb, var(--sova-color-brand-quiet) 52%, transparent);
+  }
+
+  .analysis-progress-listing__vlm-image-link:focus-visible {
+    outline: 2px solid var(--sova-color-brand-quiet-focus);
+    outline-offset: 2px;
+  }
+
+  .analysis-progress-listing__vlm-image {
+    display: block;
+    width: 100%;
+    max-height: 260px;
+    object-fit: contain;
+    background: var(--g-color-base-background);
+  }
+
+  .analysis-progress-listing__vlm-image-caption {
+    margin: 0;
+    color: var(--g-color-text-secondary);
+    font-size: 12px;
+    line-height: 16px;
+    overflow-wrap: anywhere;
+  }
+
+  .analysis-progress-listing__vlm-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 1200;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px;
+    background: color-mix(in srgb, rgb(0, 0, 0) 62%, transparent);
+    backdrop-filter: blur(12px);
+    box-sizing: border-box;
+  }
+
+  .analysis-progress-listing__vlm-lightbox-panel {
+    display: flex;
+    width: min(1120px, 100%);
+    max-height: min(820px, calc(100vh - 64px));
+    min-width: 0;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid color-mix(in srgb, rgb(255, 255, 255) 18%, transparent);
+    border-radius: 24px;
+    background: color-mix(in srgb, var(--g-color-base-float) 94%, transparent);
+    box-shadow: 0 28px 80px color-mix(in srgb, rgb(0, 0, 0) 42%, transparent);
+  }
+
+  .analysis-progress-listing__vlm-lightbox-header {
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px 16px 12px 20px;
+    border-bottom: 1px solid color-mix(in srgb, var(--g-color-line-generic) 64%, transparent);
+  }
+
+  .analysis-progress-listing__vlm-lightbox-title {
+    min-width: 0;
+    margin: 0;
+    overflow: hidden;
+    color: var(--g-color-text-primary);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .analysis-progress-listing__vlm-lightbox-close {
+    display: inline-flex;
+    width: 34px;
+    height: 34px;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: 1px solid color-mix(in srgb, var(--g-color-line-generic) 76%, transparent);
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--g-color-base-generic) 88%, transparent);
+    color: var(--g-color-text-secondary);
+    cursor: pointer;
+  }
+
+  .analysis-progress-listing__vlm-lightbox-close:hover,
+  .analysis-progress-listing__vlm-lightbox-close:focus-visible {
+    color: var(--g-color-text-primary);
+    background: var(--g-color-base-simple-hover);
+    outline: none;
+  }
+
+  .analysis-progress-listing__vlm-lightbox-frame {
+    display: flex;
+    min-height: 0;
+    flex: 1 1 auto;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    background:
+      linear-gradient(
+        45deg,
+        color-mix(in srgb, var(--g-color-base-generic) 54%, transparent) 25%,
+        transparent 25%,
+        transparent 75%,
+        color-mix(in srgb, var(--g-color-base-generic) 54%, transparent) 75%
+      ),
+      linear-gradient(
+        45deg,
+        color-mix(in srgb, var(--g-color-base-generic) 54%, transparent) 25%,
+        transparent 25%,
+        transparent 75%,
+        color-mix(in srgb, var(--g-color-base-generic) 54%, transparent) 75%
+      );
+    background-position:
+      0 0,
+      10px 10px;
+    background-size: 20px 20px;
+  }
+
+  .analysis-progress-listing__vlm-lightbox-image {
+    display: block;
+    max-width: 100%;
+    max-height: calc(100vh - 176px);
+    object-fit: contain;
+    border-radius: 14px;
+    background: var(--g-color-base-background);
+  }
+
+  @media (max-width: 760px) {
+    .analysis-progress-listing__vlm-lightbox {
+      padding: 12px;
+    }
+
+    .analysis-progress-listing__vlm-lightbox-panel {
+      max-height: calc(100vh - 24px);
+      border-radius: 18px;
+    }
+
+    .analysis-progress-listing__vlm-lightbox-title {
+      white-space: normal;
+    }
+
+    .analysis-progress-listing__vlm-lightbox-frame {
+      padding: 10px;
+    }
+
+    .analysis-progress-listing__vlm-lightbox-image {
+      max-height: calc(100vh - 152px);
+    }
+  }
+
+  .analysis-progress-listing__table thead th:nth-child(4) {
+    padding-left: 180px;
+  }
+
+  .analysis-progress-listing__table tbody td:nth-child(4) {
+    padding-left: 0;
+  }
+
+  .analysis-progress-listing__status-timeline,
+  .analysis-progress-listing__event-list {
+    --analysis-progress-action-slot-min-height: auto;
+    --analysis-progress-action-slot-padding: 0px;
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 0;
+    padding: 2px 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: thin;
+    scrollbar-color: color-mix(
+      in srgb,
+      var(--g-color-text-secondary) 34%,
+      transparent
+    ) transparent;
+  }
+
+  .analysis-progress-listing__event-list::-webkit-scrollbar {
+    height: 6px;
+  }
+
+  .analysis-progress-listing__event-list::-webkit-scrollbar-thumb {
+    border-radius: 999px;
+    background: color-mix(
+      in srgb,
+      var(--g-color-text-secondary) 34%,
+      transparent
+    );
+  }
+
+  .analysis-progress-listing__status-timeline {
+    width: 100%;
+    align-items: center;
+  }
+
+  .analysis-progress-listing__status-timeline--multi,
+  .analysis-progress-listing__event-list--multi {
+    --analysis-progress-action-slot-min-height: 64px;
+    --analysis-progress-action-slot-padding: 8px;
+  }
+
+  .analysis-progress-listing__status-timeline--single,
+  .analysis-progress-listing__event-list--single {
+    --analysis-progress-action-slot-min-height: auto;
+    --analysis-progress-action-slot-padding: 0px;
+  }
+
+  .analysis-progress-listing__status-item {
+    --analysis-progress-action-line: var(--g-color-line-generic);
+    --analysis-progress-action-line: color-mix(
+      in srgb,
+      var(--g-color-line-generic) 54%,
+      var(--g-color-text-secondary)
+    );
+    position: relative;
+    display: inline-flex;
+    width: 32px;
+    min-height: var(--analysis-progress-action-slot-min-height);
+    align-items: flex-start;
+    justify-content: center;
+    padding: 0 0 var(--analysis-progress-action-slot-padding);
+    box-sizing: border-box;
+    opacity: 0;
+    transform: translateY(3px);
+    animation: analysis-progress-action-appear 220ms ease forwards;
+    animation-delay: calc(var(--analysis-progress-action-index, 0) * 70ms);
+  }
+
+  .analysis-progress-listing__status-item:last-child,
+  .analysis-progress-listing__event-item:last-child {
+    padding-bottom: 0;
+  }
+
+  .analysis-progress-listing__status-item:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: 28px;
+    bottom: 4px;
+    left: 50%;
+    border-left: 1px dashed var(--analysis-progress-action-line);
+    opacity: 0.96;
+    transform: translateX(-50%);
+  }
+
+  .analysis-progress-listing__status-marker {
+    position: relative;
+    z-index: 1;
+    display: inline-flex;
+    width: 22px;
+    height: 22px;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--g-color-line-generic);
+    border-radius: 999px;
+    background: var(--g-color-base-background);
+    color: var(--g-color-text-hint);
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 20px;
+    box-shadow: 0 0 0 2px var(--g-color-base-background);
+  }
+
+  .analysis-progress-listing__event-item {
+    display: flex;
+    min-width: max-content;
+    min-height: var(--analysis-progress-action-slot-min-height);
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 4px;
+    padding: 0 0 var(--analysis-progress-action-slot-padding);
+    box-sizing: border-box;
+    opacity: 0;
+    transform: translateY(3px);
+    animation: analysis-progress-action-appear 220ms ease forwards;
+    animation-delay: calc(var(--analysis-progress-action-index, 0) * 70ms);
+  }
+
+  .analysis-progress-listing__event-title {
+    min-width: max-content;
+    color: var(--g-color-text-primary);
+    font-weight: 500;
+    padding-right: 20px;
+    line-height: 21px;
+    overflow-wrap: normal;
+    white-space: nowrap;
+  }
+
+  .analysis-progress-listing__event-detail {
+    min-width: max-content;
+    line-height: 20px;
+    overflow-wrap: normal;
+    white-space: nowrap;
+  }
+
+  .analysis-progress-listing__status-item--running
+    .analysis-progress-listing__status-marker {
+    border-color: var(--sova-color-status-info);
+    background: var(--sova-color-status-info-soft);
+  }
+
+  .analysis-progress-listing__status-item--completed
+    .analysis-progress-listing__status-marker {
+    border-color: var(--sova-color-status-success);
+    background: var(--sova-color-status-success-soft);
+    color: var(--sova-color-status-success-text);
+  }
+
+  .analysis-progress-listing__status-item--warning
+    .analysis-progress-listing__status-marker {
+    border-color: var(--sova-color-status-warning);
+    background: var(--sova-color-status-warning-soft);
+    color: var(--sova-color-status-warning-text);
+  }
+
+  .analysis-progress-listing__status-item--failed
+    .analysis-progress-listing__status-marker,
+  .analysis-progress-listing__status-item--cancelled
+    .analysis-progress-listing__status-marker {
+    border-color: var(--sova-color-status-danger);
+    background: var(--sova-color-status-danger-soft);
+    color: var(--sova-color-status-danger-strong);
+  }
+
+  .analysis-progress-listing__status-loader {
+    width: 12px;
+    height: 12px;
+    border: 2px solid var(--sova-color-status-info-soft-strong);
+    border-top-color: var(--sova-color-status-info);
+    border-radius: 999px;
+    box-sizing: border-box;
+    animation: analysis-progress-listing-loader-spin 760ms linear infinite;
+  }
+  
+  .analysis-progress-listing__timestamp {
+    color: var(--g-color-text-secondary);
+    white-space: nowrap;
+  }
+
+  .analysis-progress-listing__event-actions {
+    display: inline-flex;
+    min-width: 24px;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+  }
+
+  .analysis-progress-listing__diagnostic-actions {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  @keyframes analysis-progress-listing-loader-spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  @keyframes analysis-progress-action-appear {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @media (max-width: 960px) {
+    .analysis-progress-listing__header {
+      flex-direction: column;
+      gap: 12px;
+    }
+  
+    .analysis-progress-listing__select,
+    .analysis-progress-listing__search {
+      width: 100%;
+    }
+  }
+
+.analysis-progress-listing__event-detail-markdown {
+  min-width: min(620px, 100%);
+  max-width: 620px;
+  color: var(--g-color-text-secondary);
+  font-size: 13px;
+  line-height: 19px;
+  white-space: normal;
+  gap: 4px;
+}
+
+.analysis-progress-listing__event-detail-markdown .analysis-progress-listing__vlm-heading {
+  color: color-mix(
+    in srgb,
+    var(--g-color-text-primary) 22%,
+    var(--g-color-text-secondary)
+  );
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 18px;
+  letter-spacing: 0;
+}
+
+.analysis-progress-listing__event-detail-markdown .analysis-progress-listing__vlm-paragraph,
+.analysis-progress-listing__event-detail-markdown .analysis-progress-listing__vlm-list li,
+.analysis-progress-listing__event-detail-markdown .analysis-progress-listing__vlm-blockquote {
+  color: var(--g-color-text-secondary);
+  font-weight: 400;
+  overflow-wrap: anywhere;
+}
+
+.analysis-progress-listing__vlm-heading {
+  margin: 0;
+  color: var(--g-color-text-primary);
+  font-weight: 650;
+  letter-spacing: 0;
+  overflow-wrap: anywhere;
+}
+
+.analysis-progress-listing__vlm-heading--1 {
+  font-size: 16px;
+  line-height: 22px;
+}
+
+.analysis-progress-listing__vlm-heading--2,
+.analysis-progress-listing__vlm-heading--3,
+.analysis-progress-listing__vlm-heading--4 {
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.analysis-progress-listing__vlm-blockquote {
+  margin: 0;
+  padding: 0 0 0 11px;
+  border-left: 2px solid color-mix(in srgb, var(--g-color-line-generic) 80%, transparent);
+  color: var(--g-color-text-secondary);
+  overflow-wrap: anywhere;
+}
+
+.analysis-progress-listing__vlm-codeblock {
+  max-width: 100%;
+  margin: 0;
+  padding: 8px 10px;
+  overflow-x: auto;
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--g-color-base-generic) 72%, transparent);
+  color: var(--g-color-text-primary);
+  font-family: var(--g-font-family-monospace);
+  font-size: 12px;
+  line-height: 18px;
+  white-space: pre;
+}
+
+.analysis-progress-listing__vlm-inline-code {
+  padding: 1px 4px;
+  border-radius: 5px;
+  background: color-mix(in srgb, var(--g-color-base-generic) 84%, transparent);
+  color: var(--g-color-text-primary);
+  font-family: var(--g-font-family-monospace);
+  font-size: 0.92em;
+}
+
+.analysis-progress-listing__vlm-rule {
+  display: block;
+  height: 1px;
+  width: 100%;
+  background: color-mix(in srgb, var(--g-color-line-generic) 72%, transparent);
+}
+
+.analysis-progress-listing__vlm-table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  border-radius: 10px;
+}
+
+.analysis-progress-listing__vlm-table {
+  width: 100%;
+  min-width: 420px;
+  border-collapse: collapse;
+  font-size: 12px;
+  line-height: 17px;
+}
+
+.analysis-progress-listing__vlm-table th,
+.analysis-progress-listing__vlm-table td {
+  padding: 6px 8px;
+  border-bottom: 1px solid color-mix(in srgb, var(--g-color-line-generic) 64%, transparent);
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.analysis-progress-listing__vlm-table th {
+  color: var(--g-color-text-primary);
+  font-weight: 650;
+  background: color-mix(in srgb, var(--g-color-base-generic) 58%, transparent);
+}
+
+.analysis-progress-listing__vlm-table td {
+  color: var(--g-color-text-secondary);
+}

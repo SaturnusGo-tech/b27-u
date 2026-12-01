@@ -1,0 +1,40 @@
+.sova-shell__content--home:has(.analysis-create-screen) {
+  width: calc(100vw - var(--gn-aside-header-size));
+  padding: 0;
+}
+
+.analysis-create-screen {
+  width: 100%;
+  height: calc(100vh - 56px);
+  min-height: 0;
+  gap: 0;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  background: var(--g-color-base-background);
+  overscroll-behavior-y: contain;
+  scrollbar-gutter: stable;
+}
+
+.analysis-create-screen--loading {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: var(--g-color-base-background);
+}
+
+.analysis-create-screen__loading-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.analysis-create-screen__loader {
+  --g-color-base-brand: var(--sova-color-brand-quiet);
+}

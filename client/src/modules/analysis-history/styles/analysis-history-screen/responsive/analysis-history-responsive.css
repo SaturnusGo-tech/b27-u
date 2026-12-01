@@ -1,0 +1,9 @@
+@media (max-width: 720px) {
+  .analysis-history-screen__workspace {
+    padding: 30px 0 40px;
+  }
+
+  .analysis-history-screen__load-more {
+    width: 100%;
+  }
+}

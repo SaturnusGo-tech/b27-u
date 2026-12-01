@@ -1,0 +1,332 @@
+   .requirements-review-scope-context {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 18px;
+    padding-top: 2px;
+  }
+  
+  .requirements-review-scope-context__header {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .requirements-review-scope-context__eyebrow,
+  .requirements-review-scope-context__tracker-key,
+  .requirements-review-scope-context__tracker-title,
+  .requirements-review-scope-context__panel-title,
+  .requirements-review-scope-context__empty {
+    margin: 0;
+  }
+  
+  .requirements-review-scope-context__heading {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 5px;
+  }
+  
+  .requirements-review-scope-context__tracker-key {
+    color: var(--g-color-text-primary);
+    letter-spacing: -0.03em;
+  }
+  
+  .requirements-review-scope-context__tracker-title {
+    max-width: 920px;
+    line-height: 22px;
+  }
+  
+  .requirements-review-scope-context__grid {
+    display: grid;
+    min-width: 0;
+    grid-template-columns: minmax(0, 1.2fr) minmax(320px, 0.8fr);
+    gap: 16px;
+  }
+  
+  .requirements-review-scope-context__panel {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 14px;
+    padding: 18px 18px 17px;
+    border-radius: 20px;
+    background: var(--g-color-base-background);
+    box-shadow: var(--sova-shadow-panel-structured);
+  }
+  
+  .requirements-review-scope-context__panel-title {
+    color: var(--g-color-text-primary);
+    letter-spacing: -0.02em;
+  }
+  
+  .requirements-review-scope-context__documentation-list,
+  .requirements-review-scope-context__tasks-list {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .requirements-review-scope-context__documentation-link {
+    display: flex;
+    width: 100%;
+    min-width: 0;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 13px 8px 11px;
+    border: 0;
+    border-radius: 15px;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+    font: inherit;
+    text-align: left;
+    text-decoration: none;
+    transition:
+      background-color 160ms ease,
+      transform 160ms ease;
+  }
+  
+  .requirements-review-scope-context__documentation-link:hover {
+    background: var(--sova-color-brand-quiet-soft);
+    transform: translateX(1px);
+  }
+  
+  .requirements-review-scope-context__documentation-link:focus-visible {
+    outline: 2px solid var(--sova-color-brand-quiet-focus);
+    outline-offset: 2px;
+  }
+  
+  .requirements-review-scope-context__documentation-logo {
+    display: block;
+    width: 30px;
+    min-width: 30px;
+    height: 30px;
+    flex: 0 0 auto;
+    object-fit: contain;
+  }
+
+  .requirements-review-scope-context__documentation-preview {
+    display: block;
+    width: 34px;
+    min-width: 34px;
+    height: 34px;
+    flex: 0 0 auto;
+    border: 1px solid var(--g-color-line-generic);
+    border-radius: 9px;
+    object-fit: cover;
+    background: var(--g-color-base-generic);
+    box-sizing: border-box;
+  }
+
+  .requirements-review-scope-context__documentation-file-badge {
+    display: grid;
+    width: 34px;
+    min-width: 34px;
+    height: 34px;
+    flex: 0 0 auto;
+    place-items: center;
+    border: 1px solid color-mix(in srgb, var(--sova-color-brand-quiet) 24%, transparent);
+    border-radius: 9px;
+    background:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.86), rgba(255, 255, 255, 0.58)),
+      var(--sova-color-brand-quiet-soft);
+    color: var(--sova-color-brand-primary);
+    font-size: 9px;
+    font-weight: 750;
+    letter-spacing: 0;
+    line-height: 1;
+    text-transform: uppercase;
+  }
+  
+  .requirements-review-scope-context__documentation-fallback-icon {
+    flex: 0 0 auto;
+    color: var(--sova-color-brand-quiet);
+  }
+  
+  .requirements-review-scope-context__documentation-copy {
+    display: flex;
+    min-width: 0;
+    flex: 1 1 auto;
+    flex-direction: column;
+    gap: 3px;
+  }
+  
+  .requirements-review-scope-context__documentation-title,
+  .requirements-review-scope-context__documentation-url {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  
+  .requirements-review-scope-context__documentation-title {
+    color: var(--g-color-text-primary);
+  }
+  
+  .requirements-review-scope-context__documentation-url {
+    color: var(--g-color-text-secondary);
+  }
+  
+  .requirements-review-scope-context__documentation-chevron {
+    display: block;
+    width: 8px;
+    min-width: 8px;
+    height: 8px;
+    margin-right: 2px;
+    flex: 0 0 auto;
+    border-top: 1.8px solid var(--g-color-text-secondary);
+    border-right: 1.8px solid var(--g-color-text-secondary);
+    opacity: 0.78;
+    transform: rotate(45deg);
+    transition:
+      opacity 160ms ease,
+      transform 160ms ease;
+  }
+  
+  .requirements-review-scope-context__documentation-link:hover
+    .requirements-review-scope-context__documentation-chevron {
+    opacity: 1;
+    transform: translateX(1px) rotate(45deg);
+  }
+  
+  .requirements-review-scope-context__task-row {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 4px;
+    padding: 8px 0;
+  }
+  
+  .requirements-review-scope-context__task-key,
+  .requirements-review-scope-context__task-title {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  
+  .requirements-review-scope-context__task-key {
+    color: var(--g-color-text-primary);
+    letter-spacing: -0.01em;
+  }
+  
+  .requirements-review-scope-context__empty {
+    max-width: 42ch;
+    line-height: 21px;
+  }
+
+  .requirements-review-scope-context__reader-overlay {
+    position: fixed;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    padding: 28px;
+    z-index: 90;
+  }
+
+  .requirements-review-scope-context__reader-backdrop {
+    position: absolute;
+    inset: 0;
+    border: 0;
+    background: rgba(18, 24, 38, 0.58);
+    cursor: default;
+  }
+
+  .requirements-review-scope-context__reader-dialog {
+    position: relative;
+    display: grid;
+    width: min(1180px, calc(100vw - 56px));
+    height: min(780px, calc(100vh - 56px));
+    min-width: 0;
+    grid-template-rows: auto minmax(0, 1fr);
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.72);
+    border-radius: 22px;
+    background: var(--g-color-base-background);
+    box-shadow: 0 28px 80px rgba(18, 24, 38, 0.32);
+  }
+
+  .requirements-review-scope-context__reader-header {
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 15px 16px 14px 20px;
+    border-bottom: 1px solid var(--g-color-line-generic);
+    background: color-mix(in srgb, var(--g-color-base-background) 94%, white);
+  }
+
+  .requirements-review-scope-context__reader-heading {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .requirements-review-scope-context__reader-title,
+  .requirements-review-scope-context__reader-url {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .requirements-review-scope-context__reader-title {
+    color: var(--g-color-text-primary);
+  }
+
+  .requirements-review-scope-context__reader-close {
+    display: grid;
+    width: 34px;
+    min-width: 34px;
+    height: 34px;
+    place-items: center;
+    border: 0;
+    border-radius: 10px;
+    background: transparent;
+    color: var(--g-color-text-secondary);
+    cursor: pointer;
+    transition:
+      background-color 160ms ease,
+      color 160ms ease;
+  }
+
+  .requirements-review-scope-context__reader-close:hover,
+  .requirements-review-scope-context__reader-close:focus-visible {
+    background: var(--g-color-base-simple-hover);
+    color: var(--g-color-text-primary);
+  }
+
+  .requirements-review-scope-context__reader-close:focus-visible {
+    outline: 2px solid var(--sova-color-brand-quiet-focus);
+    outline-offset: 2px;
+  }
+
+  .requirements-review-scope-context__reader-frame {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    background: var(--g-color-base-generic);
+  }
+  
+  @media (max-width: 1080px) {
+    .requirements-review-scope-context__grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 720px) {
+    .requirements-review-scope-context__reader-overlay {
+      padding: 12px;
+    }
+
+    .requirements-review-scope-context__reader-dialog {
+      width: calc(100vw - 24px);
+      height: calc(100vh - 24px);
+      border-radius: 16px;
+    }
+  }

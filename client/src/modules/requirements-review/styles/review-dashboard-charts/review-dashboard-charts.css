@@ -1,0 +1,185 @@
+.review-dashboard-charts {
+  display: flex;
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  align-self: stretch;
+  flex-direction: column;
+  gap: 26px;
+  padding: 0;
+  background: transparent;
+  box-sizing: border-box;
+}
+
+.review-dashboard-charts__header {
+  display: flex;
+  min-width: 0;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.review-dashboard-charts__copy,
+.review-dashboard-charts__row-copy,
+.review-dashboard-charts__row-content {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+}
+
+.review-dashboard-charts__copy {
+  gap: 6px;
+}
+
+.review-dashboard-charts__copy > *,
+.review-dashboard-charts__row-copy > * {
+  margin: 0;
+}
+
+.review-dashboard-charts__title {
+  color: var(--g-color-text-primary);
+  letter-spacing: -0.02em;
+}
+
+.review-dashboard-charts__description {
+  max-width: none;
+  line-height: 22px;
+}
+
+.review-dashboard-charts__rows {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 0;
+}
+
+.review-dashboard-charts__row {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: minmax(220px, 0.3fr) minmax(0, 1fr);
+  gap: 34px;
+  padding: 26px 0;
+  border-top: 1px solid var(--g-color-line-generic);
+}
+
+.review-dashboard-charts__row:last-child {
+  padding-bottom: 0;
+}
+
+.review-dashboard-charts__row-copy {
+  gap: 7px;
+}
+
+.review-dashboard-charts__row-title {
+  color: var(--g-color-text-primary);
+  letter-spacing: -0.015em;
+}
+
+.review-dashboard-charts__row-description {
+  max-width: 420px;
+  line-height: 21px;
+}
+
+.review-dashboard-charts__row-content {
+  gap: 16px;
+}
+
+.review-dashboard-charts__plot {
+  width: 100%;
+  min-width: 0;
+}
+
+.review-dashboard-charts__plot--wide {
+  height: 320px;
+  min-height: 320px;
+}
+
+.review-dashboard-charts__plot--pie {
+  height: 340px;
+  min-height: 340px;
+}
+
+.review-dashboard-charts__row-hint {
+  max-width: none;
+  margin: -2px 0 0;
+  font-size: 13px;
+  line-height: 19px;
+}
+
+.review-dashboard-charts__legend {
+  display: flex;
+  min-width: 0;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+
+.review-dashboard-charts__legend-item {
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+  gap: 8px;
+  color: var(--g-color-text-secondary);
+  font-size: 13px;
+  line-height: 18px;
+}
+
+.review-dashboard-charts__legend-dot {
+  width: 9px;
+  height: 9px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: var(--g-color-text-secondary);
+}
+
+.review-dashboard-charts__legend-item--critical .review-dashboard-charts__legend-dot {
+  background: var(--sova-color-status-danger);
+}
+
+.review-dashboard-charts__legend-item--high .review-dashboard-charts__legend-dot {
+  background: var(--sova-color-status-warning);
+}
+
+.review-dashboard-charts__legend-item--medium .review-dashboard-charts__legend-dot {
+  background: var(--sova-color-status-info);
+}
+
+.review-dashboard-charts__legend-item--low .review-dashboard-charts__legend-dot {
+  background: var(--sova-color-status-success);
+}
+
+.review-dashboard-charts__legend-label,
+.review-dashboard-charts__legend-value {
+  color: var(--g-color-text-secondary);
+}
+
+.review-dashboard-charts__legend-value {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 18px;
+}
+
+@media (max-width: 1120px) {
+  .review-dashboard-charts__row {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .review-dashboard-charts__row-description {
+    max-width: none;
+  }
+}
+
+@media (max-width: 720px) {
+  .review-dashboard-charts {
+    gap: 22px;
+  }
+
+  .review-dashboard-charts__row {
+    padding: 22px 0;
+  }
+
+  .review-dashboard-charts__plot--wide,
+  .review-dashboard-charts__plot--pie {
+    height: 300px;
+    min-height: 300px;
+  }
+}

@@ -1,0 +1,191 @@
+  .analysis-session-header {
+    display: grid;
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .analysis-session-header__task-link,
+  .analysis-session-header__placeholder {
+    display: grid;
+    min-width: 0;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 14px;
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .analysis-session-header__task-link {
+    width: fit-content;
+    max-width: 100%;
+    padding: 2px 0;
+    border-radius: 12px;
+    transition:
+      color 160ms ease,
+      background-color 160ms ease;
+  }
+
+  .analysis-session-header__task-link:hover {
+    color: var(--sova-color-brand-quiet);
+  }
+
+  .analysis-session-header__task-link:focus-visible {
+    outline: 2px solid var(--sova-color-brand-quiet-focus);
+    outline-offset: 4px;
+  }
+
+  .analysis-session-header__tracker-logo {
+    width: 46px;
+    height: 46px;
+    flex: 0 0 auto;
+    border-radius: 12px;
+    object-fit: contain;
+  }
+
+  .analysis-session-header__task-copy {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .analysis-session-header__task-title-row {
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .analysis-session-header__task-key {
+    min-width: 0;
+    margin: 0;
+    color: var(--g-color-text-primary);
+    letter-spacing: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .analysis-session-header__task-link:hover .analysis-session-header__task-key {
+    color: var(--sova-color-brand-quiet);
+  }
+
+  .analysis-session-header__task-subtitle {
+    min-width: 0;
+    max-width: min(760px, calc(100vw - 360px));
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    letter-spacing: 0;
+  }
+
+  .analysis-session-header__status {
+    flex: 0 0 auto;
+  }
+
+  .analysis-session-header__task-chevron {
+    width: 11px;
+    height: 11px;
+    flex: 0 0 auto;
+    border-top: 2px solid var(--g-color-text-secondary);
+    border-right: 2px solid var(--g-color-text-secondary);
+    opacity: 0.7;
+    transform: rotate(45deg);
+    transition:
+      opacity 160ms ease,
+      transform 160ms ease;
+  }
+
+  .analysis-session-header__task-link:hover .analysis-session-header__task-chevron {
+    opacity: 1;
+    transform: translateX(2px) rotate(45deg);
+  }
+
+  .analysis-session-header__meta {
+    display: flex;
+    align-items: center;
+    padding-top: 8px;
+  }
+
+  .analysis-session-header__help-mark {
+    flex: 0 0 auto;
+  }
+  
+  .analysis-session-header__help-content {
+    width: min(360px, calc(100vw - 48px));
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  .analysis-session-header__session-id-row {
+    display: grid;
+    min-width: 0;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .analysis-session-header__session-id-value {
+    min-width: 0;
+    color: var(--g-color-text-secondary);
+    font-family: var(--g-font-family-monospace);
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    overflow-wrap: anywhere;
+  }
+  
+  .analysis-session-header__session-id-copy {
+    flex: 0 0 auto;
+    --g-color-base-brand: var(--sova-color-brand-primary);
+    --g-color-base-brand-hover: var(--sova-color-brand-primary-hover);
+    --g-color-line-brand: var(--sova-color-brand-primary);
+    --g-color-text-brand: var(--sova-color-brand-primary);
+    --g-color-text-brand-contrast: rgb(255, 255, 255);
+  }
+  
+  @media (max-width: 1120px) {
+    .analysis-session-header {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .analysis-session-header__meta {
+      padding-top: 0;
+    }
+  }
+  
+  @media (max-width: 760px) {
+    .analysis-session-header__task-link,
+    .analysis-session-header__placeholder {
+      grid-template-columns: auto minmax(0, 1fr);
+    }
+
+    .analysis-session-header__task-chevron {
+      display: none;
+    }
+
+    .analysis-session-header__tracker-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+    }
+
+    .analysis-session-header__task-title-row {
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .analysis-session-header__task-subtitle {
+      max-width: 100%;
+    }
+  
+    .analysis-session-header__session-id-row {
+      grid-template-columns: 1fr auto;
+      row-gap: 8px;
+    }
+  
+    .analysis-session-header__session-id-row > :first-child {
+      grid-column: 1 / -1;
+    }
+  }
