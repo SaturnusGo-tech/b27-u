@@ -42,3 +42,7 @@ The workspace accepts issues from the configured project catalog. Attach a docum
 For production, serve `dist/` behind a web server that forwards `/api/` to the backend and supports streaming. The server must return `index.html` for application routes such as `/history`. Keep model keys and workspace credentials on the server. [Deployment and verification](docs/infra/README.md)
 
 [Client architecture](docs/README.md) · [Screens and session flow](docs/modules/README.md) · [Manual QA](docs/qa/README.md)
+
+## License
+
+Copyright (c) 2026 Mercury Rucks. Licensed under the [MIT License](LICENSE).
