@@ -43,6 +43,10 @@ For production, serve `dist/` behind a web server that forwards `/api/` to the b
 
 [Client architecture](docs/README.md) · [Screens and session flow](docs/modules/README.md) · [Manual QA](docs/qa/README.md)
 
+## Contact
+
+For questions about SOVA, integrations, or consulting, contact Mercury Rucks at [mercury@saturnusgo.com](mailto:mercury@saturnusgo.com).
+
 ## License
 
 Copyright (c) 2026 Mercury Rucks. Licensed under the [MIT License](LICENSE).
